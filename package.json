@@ -1,0 +1,18 @@
+{
+  "name": "sortsure",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Ask your city: which bin does this go in? Answers quote the city's official sorting rules, checked by code before they are shown.",
+  "license": "Apache-2.0",
+  "scripts": {
+    "import": "node scripts/import_toronto.mjs && node scripts/import_taipei.mjs",
+    "test": "node --test",
+    "dev": "node --use-system-ca scripts/serve-local.mjs",
+    "eval": "node --use-system-ca eval/run_eval.mjs"
+  },
+  "devDependencies": {
+    "puppeteer-core": "^26.0.0",
+    "wrangler": "^4.0.0"
+  }
+}

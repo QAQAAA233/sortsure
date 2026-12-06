@@ -1,0 +1,253 @@
+[
+ {
+  "label": "paper coffee cup",
+  "file": "paper_coffee_cup.jpg",
+  "title": "File:SJ mugg.jpg",
+  "lic": "CC BY-SA 4.0",
+  "author": "Unknown authorUnknown author",
+  "page": "https://commons.wikimedia.org/wiki/File:SJ_mugg.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/SJ_mugg.jpg/960px-SJ_mugg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "expect": [
+   "cup",
+   "coffee"
+  ]
+ },
+ {
+  "label": "foam takeout box",
+  "file": "foam_takeout_box.jpg",
+  "title": "File:Yummp hk lunchbox.jpg",
+  "lic": "CC BY 2.0",
+  "author": "thomas yuan",
+  "page": "https://commons.wikimedia.org/wiki/File:Yummp_hk_lunchbox.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Yummp_hk_lunchbox.jpg/960px-Yummp_hk_lunchbox.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "expect": [
+   "container",
+   "box",
+   "takeout",
+   "food"
+  ]
+ },
+ {
+  "label": "pizza box",
+  "file": "pizza_box.jpg",
+  "title": "File:Prime Pizza mole pizza box.jpg",
+  "lic": "CC BY-SA 4.0",
+  "author": "Josh Lim (Sky Harbor)",
+  "page": "https://commons.wikimedia.org/wiki/File:Prime_Pizza_mole_pizza_box.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Prime_Pizza_mole_pizza_box.jpg/960px-Prime_Pizza_mole_pizza_box.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "expect": [
+   "pizza",
+   "box"
+  ]
+ },
+ {
+  "label": "plastic bottle",
+  "file": "plastic_bottle.jpg",
+  "title": "File:An empty bottle water plastic.jpg",
+  "lic": "CC BY-SA 4.0",
+  "author": "Chic portfolios",
+  "page": "https://commons.wikimedia.org/wiki/File:An_empty_bottle_water_plastic.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/An_empty_bottle_water_plastic.jpg/960px-An_empty_bottle_water_plastic.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "expect": [
+   "bottle"
+  ]
+ },
+ {
+  "label": "glass jar",
+  "file": "glass_jar.jpg",
+  "title": "File:Empty Clear Jar (51330638811).jpg",
+  "lic": "CC0",
+  "author": "Alabama Extension",
+  "page": "https://commons.wikimedia.org/wiki/File:Empty_Clear_Jar_(51330638811).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Empty_Clear_Jar_%2851330638811%29.jpg/960px-Empty_Clear_Jar_%2851330638811%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "expect": [
+   "jar"
+  ]
+ },
+ {
+  "label": "aluminum can",
+  "file": "aluminum_can.jpg",
+  "title": "File:Drinking can ring-pull tab.jpg",
+  "lic": "CC BY 2.0",
+  "author": "Marcos André",
+  "page": "https://commons.wikimedia.org/wiki/File:Drinking_can_ring-pull_tab.jpg",
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Drinking_can_ring-pull_tab.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "expect": [
+   "can"
+  ]
+ },
+ {
+  "label": "banana peel",
+  "file": "banana_peel.jpg",
+  "title": "File:Banane-A-05 cropped.jpg",
+  "lic": "Public domain",
+  "author": "Priwo",
+  "page": "https://commons.wikimedia.org/wiki/File:Banane-A-05_cropped.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Banane-A-05_cropped.jpg/960px-Banane-A-05_cropped.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "expect": [
+   "banana",
+   "peel"
+  ]
+ },
+ {
+  "label": "lithium battery",
+  "file": "lithium_battery.jpg",
+  "title": "File:Panasonic LITHIUM-ION CR2032 BATTERY CHINA VERSION.jpg",
+  "lic": "CC BY-SA 4.0",
+  "author": "Dinkun Chen",
+  "page": "https://commons.wikimedia.org/wiki/File:Panasonic_LITHIUM-ION_CR2032_BATTERY_CHINA_VERSION.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Panasonic_LITHIUM-ION_CR2032_BATTERY_CHINA_VERSION.jpg/960px-Panasonic_LITHIUM-ION_CR2032_BATTERY_CHINA_VERSION.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "expect": [
+   "battery"
+  ]
+ },
+ {
+  "label": "power bank",
+  "file": "power_bank.jpg",
+  "title": "File:Power bank.JPG",
+  "lic": "CC BY-SA 3.0",
+  "author": "Ilya Plekhanov",
+  "page": "https://commons.wikimedia.org/wiki/File:Power_bank.JPG",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Power_bank.JPG/960px-Power_bank.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "expect": [
+   "power bank",
+   "charger",
+   "battery"
+  ]
+ },
+ {
+  "label": "light bulb",
+  "file": "light_bulb.jpg",
+  "title": "File:Defective compact fluorescent lamp x-ray.jpg",
+  "lic": "CC BY-SA 3.0",
+  "author": "SecretDisc",
+  "page": "https://commons.wikimedia.org/wiki/File:Defective_compact_fluorescent_lamp_x-ray.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Defective_compact_fluorescent_lamp_x-ray.jpg/960px-Defective_compact_fluorescent_lamp_x-ray.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "expect": [
+   "bulb",
+   "lamp",
+   "light"
+  ]
+ },
+ {
+  "label": "plastic bag",
+  "file": "plastic_bag.jpg",
+  "title": "File:Hemdchentuete.jpg",
+  "lic": "CC BY-SA 3.0",
+  "author": "Phrontis",
+  "page": "https://commons.wikimedia.org/wiki/File:Hemdchentuete.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Hemdchentuete.jpg/960px-Hemdchentuete.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "expect": [
+   "bag"
+  ]
+ },
+ {
+  "label": "newspaper",
+  "file": "newspaper.jpg",
+  "title": "File:A stack of newspapers.jpg",
+  "lic": "CC BY-SA 2.0",
+  "author": "Daniel R. Blume from Orange County,  California, USA",
+  "page": "https://commons.wikimedia.org/wiki/File:A_stack_of_newspapers.jpg",
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/1/10/A_stack_of_newspapers.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "expect": [
+   "newspaper",
+   "paper"
+  ]
+ },
+ {
+  "label": "yogurt cup",
+  "file": "yogurt_cup.jpg",
+  "title": "File:Yogurt parfait cups with fruit in an IGA store, Limoilou, Quebec City.jpg",
+  "lic": "CC BY-SA 4.0",
+  "author": "Wilfredo Rodríguez (Wilfredor)",
+  "page": "https://commons.wikimedia.org/wiki/File:Yogurt_parfait_cups_with_fruit_in_an_IGA_store,_Limoilou,_Quebec_City.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Yogurt_parfait_cups_with_fruit_in_an_IGA_store%2C_Limoilou%2C_Quebec_City.jpg/960px-Yogurt_parfait_cups_with_fruit_in_an_IGA_store%2C_Limoilou%2C_Quebec_City.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "expect": [
+   "cup",
+   "yogurt",
+   "parfait"
+  ]
+ },
+ {
+  "label": "chip bag",
+  "file": "chip_bag.jpg",
+  "title": "File:Opened bag of Ruffles All Dressed potato chips.jpg",
+  "lic": "CC BY-SA 4.0",
+  "author": "Ser Amantio di Nicolao",
+  "page": "https://commons.wikimedia.org/wiki/File:Opened_bag_of_Ruffles_All_Dressed_potato_chips.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Opened_bag_of_Ruffles_All_Dressed_potato_chips.jpg/960px-Opened_bag_of_Ruffles_All_Dressed_potato_chips.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "expect": [
+   "bag",
+   "chip"
+  ]
+ },
+ {
+  "label": "egg carton",
+  "file": "egg_carton.jpg",
+  "title": "File:Egg cartons with chicken eggs 02.jpg",
+  "lic": "CC BY-SA 4.0",
+  "author": "Krzysztof Golik",
+  "page": "https://commons.wikimedia.org/wiki/File:Egg_cartons_with_chicken_eggs_02.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Egg_cartons_with_chicken_eggs_02.jpg/960px-Egg_cartons_with_chicken_eggs_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "expect": [
+   "egg",
+   "carton"
+  ]
+ },
+ {
+  "label": "paper cup sleeve",
+  "file": "paper_cup_sleeve.jpg",
+  "title": "File:Coffee-cup-sleeve.jpg",
+  "lic": "CC BY-SA 4.0",
+  "author": "Nirzar",
+  "page": "https://commons.wikimedia.org/wiki/File:Coffee-cup-sleeve.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Coffee-cup-sleeve.jpg/960px-Coffee-cup-sleeve.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "expect": [
+   "sleeve",
+   "cup",
+   "coffee"
+  ]
+ },
+ {
+  "label": "takeout food container",
+  "file": "takeout_food_container.jpg",
+  "title": "File:Sliced Watermelon in Takeout Container.jpg",
+  "lic": "CC BY-SA 4.0",
+  "author": "Johnnybam",
+  "page": "https://commons.wikimedia.org/wiki/File:Sliced_Watermelon_in_Takeout_Container.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Sliced_Watermelon_in_Takeout_Container.jpg/960px-Sliced_Watermelon_in_Takeout_Container.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "expect": [
+   "container",
+   "foam",
+   "takeout",
+   "food",
+   "tray"
+  ]
+ },
+ {
+  "label": "chopsticks",
+  "file": "chopsticks.jpg",
+  "title": "File:Bafang Yunji packaged disposable chopstick 20161014.jpg",
+  "lic": "CC BY-SA 4.0",
+  "author": "Solomon203",
+  "page": "https://commons.wikimedia.org/wiki/File:Bafang_Yunji_packaged_disposable_chopstick_20161014.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Bafang_Yunji_packaged_disposable_chopstick_20161014.jpg/960px-Bafang_Yunji_packaged_disposable_chopstick_20161014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "expect": [
+   "chopstick"
+  ]
+ },
+ {
+  "label": "bubble tea cup",
+  "file": "bubble_tea_cup.jpg",
+  "title": "File:Bubble Tea Becher.jpg",
+  "lic": "CC BY-SA 3.0 de",
+  "author": "Liwe-photos Photography",
+  "page": "https://commons.wikimedia.org/wiki/File:Bubble_Tea_Becher.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Bubble_Tea_Becher.jpg/960px-Bubble_Tea_Becher.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "expect": [
+   "cup",
+   "tea",
+   "drink"
+  ]
+ }
+]

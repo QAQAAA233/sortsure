@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SortSure - how well does it work?</title>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header class="top"><div class="brand"><span class="logo" aria-hidden="true"></span><h1>SortSure</h1></div>
+<nav class="tabs"><a href="/">Check an item</a><a href="/eval.html" style="color:#fff;border-bottom:3px solid #95d5b2">Results</a></nav></header>
+<main>
+  <h2>The test</h2>
+  <p id="intro" class="muted">Results appear here after the frozen test run.</p>
+  <div id="out"></div>
+  <h2>How the test is built</h2>
+  <ul>
+    <li>Items come from the City of Toronto's official list (2,206 items), sampled across every bin, with household hazardous waste and electronics over-represented on purpose.</li>
+    <li>Each official item name was reworded into everyday speech by the AI before the run, so the text is not a copy of the city's list. The wording is saved in <a href="/eval/questions_test.json">questions_test.json</a>.</li>
+    <li>A bin counts as right when it is the bin the City lists for that item.</li>
+    <li>"The same AI on its own" is the same model asked the same thing directly, with no rules and no checks.</li>
+    <li>When SortSure asks a yes/no question, a second AI call answers it from the official item name, standing in for the person holding the item.</li>
+  </ul>
+  <p><a href="/eval/results.jsonl">Download every result (JSON lines)</a></p>
+</main>
+<script>
+const pct = (a, b) => b ? `${a} of ${b}` : '0';
+fetch('/eval/summary.json').then((r) => r.ok ? r.json() : null).then((s) => {
+  if (!s) return;
+  const n = s.questions; const t = document.getElementById('out');
+  document.getElementById('intro').textContent = `${n} items from Toronto's official list, reworded the way people say them.`;
+  const rows = [
+    ['Right bin shown', s.sortsure.correct, s.alone.correct],
+    ['Wrong bin shown', s.sortsure.wrongShown, s.alone.wrong + s.alone.invalid],
+    ['No answer (SortSure declines instead of guessing)', s.sortsure.noAnswer, 0],
+  ];
+  const haz = s.hazardous;
+  t.innerHTML = `<table><thead><tr><th></th><th class="num">SortSure</th><th class="num">Same AI on its own</th></tr></thead><tbody>${rows.map((r) => `<tr><td>${r[0]}</td><td class="num">${r[1]}</td><td class="num">${r[2]}</td></tr>`).join('')}</tbody></table>
+  <p class="sum">Of ${haz.questions} hazardous or electronic items (batteries, paint, bulbs, devices), ${haz.sortsureSentToCurbside} were sent to a curbside bin by SortSure and ${haz.aloneSentToCurbside} by the same AI on its own.</p>
+  <p class="muted small">Average per item: ${s.avgQuestionsAsked.toFixed(2)} follow-up questions, ${s.avgSeconds.toFixed(1)} seconds.</p>`;
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,3 @@
+[
+ { "id": "test_example", "steps": [ {"click": "#exampleList button:nth-child(2)", "pause": 2500}, {"scroll": 500, "pause": 2000} ] }
+]

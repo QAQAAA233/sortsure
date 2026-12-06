@@ -1,0 +1,2241 @@
+[
+ {
+  "photo": "paper_coffee_cup.jpg",
+  "response": {
+   "status": "done",
+   "city": "toronto",
+   "observation": {
+    "components": [
+     {
+      "name": "coffee cup and lid",
+      "names": [
+       "coffee cup",
+       "lid",
+       "disposable cup"
+      ],
+      "features": {
+       "red": true,
+       "white": true,
+       "grid_pattern": true
+      }
+     }
+    ]
+   },
+   "results": [
+    {
+     "status": "verified",
+     "component": "coffee cup and lid",
+     "bin": {
+      "id": "garbage",
+      "label": "Garbage Bin",
+      "hint": "Garbage",
+      "color": "#3a3f47",
+      "icon": "trash"
+     },
+     "rule": {
+      "id": "A0711",
+      "item": "disposable coffee cup",
+      "category": "Garbage Bin"
+     },
+     "quote": "Place this item in the Garbage Bin.",
+     "steps": [
+      "Place this item in the Garbage Bin.",
+      "Place paper sleeve and non-black plastic lid in the Blue Bin."
+     ],
+     "otherParts": [
+      "Place paper sleeve and non-black plastic lid in the Blue Bin."
+     ],
+     "collection": null,
+     "because": [],
+     "facts": {
+      "red": true,
+      "white": true,
+      "grid_pattern": true
+     },
+     "source": {
+      "publisher": "City of Toronto",
+      "title": "Waste Wizard Data from TOwaste App (Waste Wizard lookup table)",
+      "url": "https://open.toronto.ca/dataset/waste-wizard-lookup-table/",
+      "license": "Open Government Licence - Toronto",
+      "licenseUrl": "https://open.toronto.ca/open-data-license/",
+      "dataVersion": "2023-11-27",
+      "retrievedOn": "2026-12-06",
+      "rawFile": "data/raw/toronto_waste_wizard.json",
+      "rawSha256": "4844d448c0cddc92c58531edd1cedf1e72ebd6ae217165873a43f2c9f0806c44"
+     },
+     "attempts": 1,
+     "checks": [
+      "rule exists",
+      "quote is word for word",
+      "bin matches the rule and the facts"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "photo": "foam_takeout_box.jpg",
+  "response": {
+   "status": "done",
+   "city": "toronto",
+   "observation": {
+    "components": [
+     {
+      "name": "takeout container",
+      "names": [
+       "styrofoam box",
+       "food container"
+      ],
+      "features": {
+       "white": true
+      }
+     },
+     {
+      "name": "spoon",
+      "names": [
+       "plastic spoon",
+       "soup spoon"
+      ],
+      "features": {
+       "white": true
+      }
+     },
+     {
+      "name": "rice",
+      "names": [
+       "cooked rice"
+      ],
+      "features": {
+       "white": true
+      }
+     },
+     {
+      "name": "meat",
+      "names": [
+       "meat pieces",
+       "pork"
+      ],
+      "features": {
+       "cooked": true
+      }
+     },
+     {
+      "name": "vegetables",
+      "names": [
+       "carrots",
+       "vegetables"
+      ],
+      "features": {
+       "orange": true
+      }
+     },
+     {
+      "name": "chopsticks",
+      "names": [
+       "wooden chopsticks"
+      ],
+      "features": {
+       "brown": true
+      }
+     }
+    ]
+   },
+   "results": [
+    {
+     "status": "abstain",
+     "component": "takeout container",
+     "code": "CHECK_FAILED",
+     "why": "No answer passed the check.",
+     "whenUnsure": {
+      "text": "Ask the Waste Wizard to find out where and how to properly dispose of an item.",
+      "url": "https://www.toronto.ca/services-payments/recycling-organics-garbage/houses/what-goes-in-my-garbage-bin/",
+      "note": "Quoted from the City of Toronto page \"What Goes in the Garbage Bin?\" (read 2026-12-06). The City does not say to put unsure items in the garbage."
+     },
+     "attempts": 3,
+     "source": {
+      "publisher": "City of Toronto",
+      "title": "Waste Wizard Data from TOwaste App (Waste Wizard lookup table)",
+      "url": "https://open.toronto.ca/dataset/waste-wizard-lookup-table/",
+      "license": "Open Government Licence - Toronto",
+      "licenseUrl": "https://open.toronto.ca/open-data-license/",
+      "dataVersion": "2023-11-27",
+      "retrievedOn": "2026-12-06",
+      "rawFile": "data/raw/toronto_waste_wizard.json",
+      "rawSha256": "4844d448c0cddc92c58531edd1cedf1e72ebd6ae217165873a43f2c9f0806c44"
+     }
+    },
+    {
+     "status": "abstain",
+     "component": "spoon",
+     "code": "CHECK_FAILED",
+     "why": "No answer passed the check.",
+     "whenUnsure": {
+      "text": "Ask the Waste Wizard to find out where and how to properly dispose of an item.",
+      "url": "https://www.toronto.ca/services-payments/recycling-organics-garbage/houses/what-goes-in-my-garbage-bin/",
+      "note": "Quoted from the City of Toronto page \"What Goes in the Garbage Bin?\" (read 2026-12-06). The City does not say to put unsure items in the garbage."
+     },
+     "attempts": 3,
+     "source": {
+      "publisher": "City of Toronto",
+      "title": "Waste Wizard Data from TOwaste App (Waste Wizard lookup table)",
+      "url": "https://open.toronto.ca/dataset/waste-wizard-lookup-table/",
+      "license": "Open Government Licence - Toronto",
+      "licenseUrl": "https://open.toronto.ca/open-data-license/",
+      "dataVersion": "2023-11-27",
+      "retrievedOn": "2026-12-06",
+      "rawFile": "data/raw/toronto_waste_wizard.json",
+      "rawSha256": "4844d448c0cddc92c58531edd1cedf1e72ebd6ae217165873a43f2c9f0806c44"
+     }
+    },
+    {
+     "status": "verified",
+     "component": "rice",
+     "bin": {
+      "id": "green",
+      "label": "Green Bin",
+      "hint": "Organics",
+      "color": "#2f9e44",
+      "icon": "leaf"
+     },
+     "rule": {
+      "id": "A1474",
+      "item": "rice",
+      "category": "Green Bin"
+     },
+     "quote": "Place this item in the Green Bin.",
+     "steps": [
+      "Place this item in the Green Bin."
+     ],
+     "otherParts": [],
+     "collection": null,
+     "because": [],
+     "facts": {
+      "white": true
+     },
+     "source": {
+      "publisher": "City of Toronto",
+      "title": "Waste Wizard Data from TOwaste App (Waste Wizard lookup table)",
+      "url": "https://open.toronto.ca/dataset/waste-wizard-lookup-table/",
+      "license": "Open Government Licence - Toronto",
+      "licenseUrl": "https://open.toronto.ca/open-data-license/",
+      "dataVersion": "2023-11-27",
+      "retrievedOn": "2026-12-06",
+      "rawFile": "data/raw/toronto_waste_wizard.json",
+      "rawSha256": "4844d448c0cddc92c58531edd1cedf1e72ebd6ae217165873a43f2c9f0806c44"
+     },
+     "attempts": 1,
+     "checks": [
+      "rule exists",
+      "quote is word for word",
+      "bin matches the rule and the facts"
+     ]
+    },
+    {
+     "status": "verified",
+     "component": "meat",
+     "bin": {
+      "id": "green",
+      "label": "Green Bin",
+      "hint": "Organics",
+      "color": "#2f9e44",
+      "icon": "leaf"
+     },
+     "rule": {
+      "id": "A1422",
+      "item": "meat (raw and cooked)",
+      "category": "Green Bin"
+     },
+     "quote": "Place this item in the Green Bin.",
+     "steps": [
+      "Place this item in the Green Bin."
+     ],
+     "otherParts": [],
+     "collection": null,
+     "because": [],
+     "facts": {
+      "cooked": true
+     },
+     "source": {
+      "publisher": "City of Toronto",
+      "title": "Waste Wizard Data from TOwaste App (Waste Wizard lookup table)",
+      "url": "https://open.toronto.ca/dataset/waste-wizard-lookup-table/",
+      "license": "Open Government Licence - Toronto",
+      "licenseUrl": "https://open.toronto.ca/open-data-license/",
+      "dataVersion": "2023-11-27",
+      "retrievedOn": "2026-12-06",
+      "rawFile": "data/raw/toronto_waste_wizard.json",
+      "rawSha256": "4844d448c0cddc92c58531edd1cedf1e72ebd6ae217165873a43f2c9f0806c44"
+     },
+     "attempts": 1,
+     "checks": [
+      "rule exists",
+      "quote is word for word",
+      "bin matches the rule and the facts"
+     ]
+    },
+    {
+     "status": "verified",
+     "component": "vegetables",
+     "bin": {
+      "id": "green",
+      "label": "Green Bin",
+      "hint": "Organics",
+      "color": "#2f9e44",
+      "icon": "leaf"
+     },
+     "rule": {
+      "id": "A1509",
+      "item": "vegetables",
+      "category": "Green Bin"
+     },
+     "quote": "Place this item in the Green Bin.",
+     "steps": [
+      "Place this item in the Green Bin."
+     ],
+     "otherParts": [],
+     "collection": null,
+     "because": [],
+     "facts": {
+      "orange": true
+     },
+     "source": {
+      "publisher": "City of Toronto",
+      "title": "Waste Wizard Data from TOwaste App (Waste Wizard lookup table)",
+      "url": "https://open.toronto.ca/dataset/waste-wizard-lookup-table/",
+      "license": "Open Government Licence - Toronto",
+      "licenseUrl": "https://open.toronto.ca/open-data-license/",
+      "dataVersion": "2023-11-27",
+      "retrievedOn": "2026-12-06",
+      "rawFile": "data/raw/toronto_waste_wizard.json",
+      "rawSha256": "4844d448c0cddc92c58531edd1cedf1e72ebd6ae217165873a43f2c9f0806c44"
+     },
+     "attempts": 1,
+     "checks": [
+      "rule exists",
+      "quote is word for word",
+      "bin matches the rule and the facts"
+     ]
+    },
+    {
+     "status": "verified",
+     "component": "chopsticks",
+     "bin": {
+      "id": "garbage",
+      "label": "Garbage Bin",
+      "hint": "Garbage",
+      "color": "#3a3f47",
+      "icon": "trash"
+     },
+     "rule": {
+      "id": "A1047",
+      "item": "wooden chopstick",
+      "category": "Garbage Bin"
+     },
+     "quote": "Place this item in the Garbage Bin.",
+     "steps": [
+      "Place this item in the Garbage Bin."
+     ],
+     "otherParts": [],
+     "collection": null,
+     "because": [],
+     "facts": {
+      "brown": true
+     },
+     "source": {
+      "publisher": "City of Toronto",
+      "title": "Waste Wizard Data from TOwaste App (Waste Wizard lookup table)",
+      "url": "https://open.toronto.ca/dataset/waste-wizard-lookup-table/",
+      "license": "Open Government Licence - Toronto",
+      "licenseUrl": "https://open.toronto.ca/open-data-license/",
+      "dataVersion": "2023-11-27",
+      "retrievedOn": "2026-12-06",
+      "rawFile": "data/raw/toronto_waste_wizard.json",
+      "rawSha256": "4844d448c0cddc92c58531edd1cedf1e72ebd6ae217165873a43f2c9f0806c44"
+     },
+     "attempts": 1,
+     "checks": [
+      "rule exists",
+      "quote is word for word",
+      "bin matches the rule and the facts"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "photo": "pizza_box.jpg",
+  "response": {
+   "status": "done",
+   "city": "toronto",
+   "observation": {
+    "components": [
+     {
+      "name": "pizza box",
+      "names": [
+       "cardboard box",
+       "pizza box"
+      ],
+      "features": {
+       "printed": true
+      }
+     }
+    ]
+   },
+   "results": [
+    {
+     "status": "abstain",
+     "component": "pizza box",
+     "code": "CHECK_FAILED",
+     "why": "No answer passed the check.",
+     "whenUnsure": {
+      "text": "Ask the Waste Wizard to find out where and how to properly dispose of an item.",
+      "url": "https://www.toronto.ca/services-payments/recycling-organics-garbage/houses/what-goes-in-my-garbage-bin/",
+      "note": "Quoted from the City of Toronto page \"What Goes in the Garbage Bin?\" (read 2026-12-06). The City does not say to put unsure items in the garbage."
+     },
+     "attempts": 3,
+     "source": {
+      "publisher": "City of Toronto",
+      "title": "Waste Wizard Data from TOwaste App (Waste Wizard lookup table)",
+      "url": "https://open.toronto.ca/dataset/waste-wizard-lookup-table/",
+      "license": "Open Government Licence - Toronto",
+      "licenseUrl": "https://open.toronto.ca/open-data-license/",
+      "dataVersion": "2023-11-27",
+      "retrievedOn": "2026-12-06",
+      "rawFile": "data/raw/toronto_waste_wizard.json",
+      "rawSha256": "4844d448c0cddc92c58531edd1cedf1e72ebd6ae217165873a43f2c9f0806c44"
+     }
+    }
+   ]
+  }
+ },
+ {
+  "photo": "plastic_bottle.jpg",
+  "response": {
+   "status": "done",
+   "city": "toronto",
+   "observation": {
+    "components": [
+     {
+      "name": "plastic bottle",
+      "names": [
+       "plastic bottle",
+       "PET bottle"
+      ],
+      "features": {
+       "clear": true
+      }
+     }
+    ]
+   },
+   "results": [
+    {
+     "status": "abstain",
+     "component": "plastic bottle",
+     "code": "CHECK_FAILED",
+     "why": "No answer passed the check.",
+     "whenUnsure": {
+      "text": "Ask the Waste Wizard to find out where and how to properly dispose of an item.",
+      "url": "https://www.toronto.ca/services-payments/recycling-organics-garbage/houses/what-goes-in-my-garbage-bin/",
+      "note": "Quoted from the City of Toronto page \"What Goes in the Garbage Bin?\" (read 2026-12-06). The City does not say to put unsure items in the garbage."
+     },
+     "attempts": 3,
+     "source": {
+      "publisher": "City of Toronto",
+      "title": "Waste Wizard Data from TOwaste App (Waste Wizard lookup table)",
+      "url": "https://open.toronto.ca/dataset/waste-wizard-lookup-table/",
+      "license": "Open Government Licence - Toronto",
+      "licenseUrl": "https://open.toronto.ca/open-data-license/",
+      "dataVersion": "2023-11-27",
+      "retrievedOn": "2026-12-06",
+      "rawFile": "data/raw/toronto_waste_wizard.json",
+      "rawSha256": "4844d448c0cddc92c58531edd1cedf1e72ebd6ae217165873a43f2c9f0806c44"
+     }
+    }
+   ]
+  }
+ },
+ {
+  "photo": "glass_jar.jpg",
+  "response": {
+   "status": "done",
+   "city": "toronto",
+   "observation": {
+    "components": [
+     {
+      "name": "glass jar",
+      "names": [
+       "glass jar",
+       "mason jar"
+      ],
+      "features": {
+       "clear": true,
+       "patterned": true
+      }
+     },
+     {
+      "name": "metal lid",
+      "names": [
+       "metal lid",
+       "jar lid",
+       "screw cap"
+      ],
+      "features": {
+       "silver": true
+      }
+     }
+    ]
+   },
+   "results": [
+    {
+     "status": "verified",
+     "component": "glass jar",
+     "bin": {
+      "id": "blue",
+      "label": "Blue Bin",
+      "hint": "Recycling",
+      "color": "#1d6fd6",
+      "icon": "recycle"
+     },
+     "rule": {
+      "id": "A0084",
+      "item": "glass jars",
+      "category": "Blue Bin"
+     },
+     "quote": "Place this empty, rinsed item, with lid on, in the Blue Bin.",
+     "steps": [
+      "Place this empty, rinsed item, with lid on, in the Blue Bin."
+     ],
+     "otherParts": [],
+     "collection": null,
+     "because": [],
+     "facts": {
+      "clear": true,
+      "patterned": true
+     },
+     "source": {
+      "publisher": "City of Toronto",
+      "title": "Waste Wizard Data from TOwaste App (Waste Wizard lookup table)",
+      "url": "https://open.toronto.ca/dataset/waste-wizard-lookup-table/",
+      "license": "Open Government Licence - Toronto",
+      "licenseUrl": "https://open.toronto.ca/open-data-license/",
+      "dataVersion": "2023-11-27",
+      "retrievedOn": "2026-12-06",
+      "rawFile": "data/raw/toronto_waste_wizard.json",
+      "rawSha256": "4844d448c0cddc92c58531edd1cedf1e72ebd6ae217165873a43f2c9f0806c44"
+     },
+     "attempts": 1,
+     "checks": [
+      "rule exists",
+      "quote is word for word",
+      "bin matches the rule and the facts"
+     ]
+    },
+    {
+     "status": "verified",
+     "component": "metal lid",
+     "bin": {
+      "id": "blue",
+      "label": "Blue Bin",
+      "hint": "Recycling",
+      "color": "#1d6fd6",
+      "icon": "recycle"
+     },
+     "rule": {
+      "id": "A0104",
+      "item": "metal lids (from jar/bottle)",
+      "category": "Blue Bin"
+     },
+     "quote": "Place this item in the Blue Bin.",
+     "steps": [
+      "Place this item in the Blue Bin."
+     ],
+     "otherParts": [],
+     "collection": null,
+     "because": [],
+     "facts": {
+      "silver": true
+     },
+     "source": {
+      "publisher": "City of Toronto",
+      "title": "Waste Wizard Data from TOwaste App (Waste Wizard lookup table)",
+      "url": "https://open.toronto.ca/dataset/waste-wizard-lookup-table/",
+      "license": "Open Government Licence - Toronto",
+      "licenseUrl": "https://open.toronto.ca/open-data-license/",
+      "dataVersion": "2023-11-27",
+      "retrievedOn": "2026-12-06",
+      "rawFile": "data/raw/toronto_waste_wizard.json",
+      "rawSha256": "4844d448c0cddc92c58531edd1cedf1e72ebd6ae217165873a43f2c9f0806c44"
+     },
+     "attempts": 1,
+     "checks": [
+      "rule exists",
+      "quote is word for word",
+      "bin matches the rule and the facts"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "photo": "aluminum_can.jpg",
+  "response": {
+   "status": "done",
+   "city": "toronto",
+   "observation": {
+    "components": [
+     {
+      "name": "aluminum can",
+      "names": [
+       "can",
+       "beverage can",
+       "tin can"
+      ],
+      "features": {
+       "black": true
+      }
+     }
+    ]
+   },
+   "results": [
+    {
+     "status": "verified",
+     "component": "aluminum can",
+     "bin": {
+      "id": "blue",
+      "label": "Blue Bin",
+      "hint": "Recycling",
+      "color": "#1d6fd6",
+      "icon": "recycle"
+     },
+     "rule": {
+      "id": "A0214",
+      "item": "beverage can",
+      "category": "Blue Bin"
+     },
+     "quote": "Place this empty, rinsed item in the Blue Bin.",
+     "steps": [
+      "Place this empty, rinsed item in the Blue Bin."
+     ],
+     "otherParts": [],
+     "collection": null,
+     "because": [],
+     "facts": {
+      "black": true
+     },
+     "source": {
+      "publisher": "City of Toronto",
+      "title": "Waste Wizard Data from TOwaste App (Waste Wizard lookup table)",
+      "url": "https://open.toronto.ca/dataset/waste-wizard-lookup-table/",
+      "license": "Open Government Licence - Toronto",
+      "licenseUrl": "https://open.toronto.ca/open-data-license/",
+      "dataVersion": "2023-11-27",
+      "retrievedOn": "2026-12-06",
+      "rawFile": "data/raw/toronto_waste_wizard.json",
+      "rawSha256": "4844d448c0cddc92c58531edd1cedf1e72ebd6ae217165873a43f2c9f0806c44"
+     },
+     "attempts": 1,
+     "checks": [
+      "rule exists",
+      "quote is word for word",
+      "bin matches the rule and the facts"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "photo": "banana_peel.jpg",
+  "response": {
+   "status": "done",
+   "city": "toronto",
+   "observation": {
+    "components": [
+     {
+      "name": "banana",
+      "names": [
+       "banana",
+       "fruit"
+      ],
+      "features": {
+       "yellow": true
+      }
+     },
+     {
+      "name": "banana peel",
+      "names": [
+       "banana peel",
+       "peel"
+      ],
+      "features": {
+       "yellow": true
+      }
+     }
+    ]
+   },
+   "results": [
+    {
+     "status": "verified",
+     "component": "banana",
+     "bin": {
+      "id": "green",
+      "label": "Green Bin",
+      "hint": "Organics",
+      "color": "#2f9e44",
+      "icon": "leaf"
+     },
+     "rule": {
+      "id": "A0399",
+      "item": "banana",
+      "category": "Green Bin"
+     },
+     "quote": "Place this item in the Green Bin.",
+     "steps": [
+      "Place this item in the Green Bin."
+     ],
+     "otherParts": [],
+     "collection": null,
+     "because": [],
+     "facts": {
+      "yellow": true
+     },
+     "source": {
+      "publisher": "City of Toronto",
+      "title": "Waste Wizard Data from TOwaste App (Waste Wizard lookup table)",
+      "url": "https://open.toronto.ca/dataset/waste-wizard-lookup-table/",
+      "license": "Open Government Licence - Toronto",
+      "licenseUrl": "https://open.toronto.ca/open-data-license/",
+      "dataVersion": "2023-11-27",
+      "retrievedOn": "2026-12-06",
+      "rawFile": "data/raw/toronto_waste_wizard.json",
+      "rawSha256": "4844d448c0cddc92c58531edd1cedf1e72ebd6ae217165873a43f2c9f0806c44"
+     },
+     "attempts": 1,
+     "checks": [
+      "rule exists",
+      "quote is word for word",
+      "bin matches the rule and the facts"
+     ]
+    },
+    {
+     "status": "verified",
+     "component": "banana peel",
+     "bin": {
+      "id": "green",
+      "label": "Green Bin",
+      "hint": "Organics",
+      "color": "#2f9e44",
+      "icon": "leaf"
+     },
+     "rule": {
+      "id": "A0399",
+      "item": "banana",
+      "category": "Green Bin"
+     },
+     "quote": "Place this item in the Green Bin.",
+     "steps": [
+      "Place this item in the Green Bin."
+     ],
+     "otherParts": [],
+     "collection": null,
+     "because": [],
+     "facts": {
+      "yellow": true
+     },
+     "source": {
+      "publisher": "City of Toronto",
+      "title": "Waste Wizard Data from TOwaste App (Waste Wizard lookup table)",
+      "url": "https://open.toronto.ca/dataset/waste-wizard-lookup-table/",
+      "license": "Open Government Licence - Toronto",
+      "licenseUrl": "https://open.toronto.ca/open-data-license/",
+      "dataVersion": "2023-11-27",
+      "retrievedOn": "2026-12-06",
+      "rawFile": "data/raw/toronto_waste_wizard.json",
+      "rawSha256": "4844d448c0cddc92c58531edd1cedf1e72ebd6ae217165873a43f2c9f0806c44"
+     },
+     "attempts": 1,
+     "checks": [
+      "rule exists",
+      "quote is word for word",
+      "bin matches the rule and the facts"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "photo": "lithium_battery.jpg",
+  "response": {
+   "status": "done",
+   "city": "toronto",
+   "observation": {
+    "components": [
+     {
+      "name": "button battery",
+      "names": [
+       "lithium battery",
+       "coin cell"
+      ],
+      "features": {
+       "silver": true
+      }
+     },
+     {
+      "name": "packaging",
+      "names": [
+       "cardboard packaging",
+       "blister pack"
+      ],
+      "features": {
+       "red": true,
+       "yellow": true
+      }
+     }
+    ]
+   },
+   "results": [
+    {
+     "status": "abstain",
+     "component": "button battery",
+     "code": "CHECK_FAILED",
+     "why": "No answer passed the check.",
+     "whenUnsure": {
+      "text": "Ask the Waste Wizard to find out where and how to properly dispose of an item.",
+      "url": "https://www.toronto.ca/services-payments/recycling-organics-garbage/houses/what-goes-in-my-garbage-bin/",
+      "note": "Quoted from the City of Toronto page \"What Goes in the Garbage Bin?\" (read 2026-12-06). The City does not say to put unsure items in the garbage."
+     },
+     "attempts": 3,
+     "source": {
+      "publisher": "City of Toronto",
+      "title": "Waste Wizard Data from TOwaste App (Waste Wizard lookup table)",
+      "url": "https://open.toronto.ca/dataset/waste-wizard-lookup-table/",
+      "license": "Open Government Licence - Toronto",
+      "licenseUrl": "https://open.toronto.ca/open-data-license/",
+      "dataVersion": "2023-11-27",
+      "retrievedOn": "2026-12-06",
+      "rawFile": "data/raw/toronto_waste_wizard.json",
+      "rawSha256": "4844d448c0cddc92c58531edd1cedf1e72ebd6ae217165873a43f2c9f0806c44"
+     }
+    },
+    {
+     "status": "verified",
+     "component": "packaging",
+     "bin": {
+      "id": "garbage",
+      "label": "Garbage Bin",
+      "hint": "Garbage",
+      "color": "#3a3f47",
+      "icon": "trash"
+     },
+     "rule": {
+      "id": "A0887",
+      "item": "pill blister pack",
+      "category": "Garbage Bin"
+     },
+     "quote": "Place this item in the Garbage Bin.",
+     "steps": [
+      "Place this item in the Garbage Bin."
+     ],
+     "otherParts": [],
+     "collection": null,
+     "because": [],
+     "facts": {
+      "red": true,
+      "yellow": true
+     },
+     "source": {
+      "publisher": "City of Toronto",
+      "title": "Waste Wizard Data from TOwaste App (Waste Wizard lookup table)",
+      "url": "https://open.toronto.ca/dataset/waste-wizard-lookup-table/",
+      "license": "Open Government Licence - Toronto",
+      "licenseUrl": "https://open.toronto.ca/open-data-license/",
+      "dataVersion": "2023-11-27",
+      "retrievedOn": "2026-12-06",
+      "rawFile": "data/raw/toronto_waste_wizard.json",
+      "rawSha256": "4844d448c0cddc92c58531edd1cedf1e72ebd6ae217165873a43f2c9f0806c44"
+     },
+     "attempts": 1,
+     "checks": [
+      "rule exists",
+      "quote is word for word",
+      "bin matches the rule and the facts"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "photo": "power_bank.jpg",
+  "response": {
+   "status": "done",
+   "city": "toronto",
+   "observation": {
+    "components": [
+     {
+      "name": "power bank",
+      "names": [
+       "power bank",
+       "portable charger"
+      ],
+      "features": {
+       "white": true
+      }
+     },
+     {
+      "name": "smartphone",
+      "names": [
+       "smartphone",
+       "mobile phone"
+      ],
+      "features": {
+       "black": true
+      }
+     },
+     {
+      "name": "charging cable",
+      "names": [
+       "charging cable",
+       "USB cable"
+      ],
+      "features": {
+       "white": true
+      }
+     }
+    ]
+   },
+   "results": [
+    {
+     "status": "abstain",
+     "component": "power bank",
+     "code": "CHECK_FAILED",
+     "why": "No answer passed the check.",
+     "whenUnsure": {
+      "text": "Ask the Waste Wizard to find out where and how to properly dispose of an item.",
+      "url": "https://www.toronto.ca/services-payments/recycling-organics-garbage/houses/what-goes-in-my-garbage-bin/",
+      "note": "Quoted from the City of Toronto page \"What Goes in the Garbage Bin?\" (read 2026-12-06). The City does not say to put unsure items in the garbage."
+     },
+     "attempts": 3,
+     "source": {
+      "publisher": "City of Toronto",
+      "title": "Waste Wizard Data from TOwaste App (Waste Wizard lookup table)",
+      "url": "https://open.toronto.ca/dataset/waste-wizard-lookup-table/",
+      "license": "Open Government Licence - Toronto",
+      "licenseUrl": "https://open.toronto.ca/open-data-license/",
+      "dataVersion": "2023-11-27",
+      "retrievedOn": "2026-12-06",
+      "rawFile": "data/raw/toronto_waste_wizard.json",
+      "rawSha256": "4844d448c0cddc92c58531edd1cedf1e72ebd6ae217165873a43f2c9f0806c44"
+     }
+    },
+    {
+     "status": "abstain",
+     "component": "smartphone",
+     "code": "CHECK_FAILED",
+     "why": "No answer passed the check.",
+     "whenUnsure": {
+      "text": "Ask the Waste Wizard to find out where and how to properly dispose of an item.",
+      "url": "https://www.toronto.ca/services-payments/recycling-organics-garbage/houses/what-goes-in-my-garbage-bin/",
+      "note": "Quoted from the City of Toronto page \"What Goes in the Garbage Bin?\" (read 2026-12-06). The City does not say to put unsure items in the garbage."
+     },
+     "attempts": 3,
+     "source": {
+      "publisher": "City of Toronto",
+      "title": "Waste Wizard Data from TOwaste App (Waste Wizard lookup table)",
+      "url": "https://open.toronto.ca/dataset/waste-wizard-lookup-table/",
+      "license": "Open Government Licence - Toronto",
+      "licenseUrl": "https://open.toronto.ca/open-data-license/",
+      "dataVersion": "2023-11-27",
+      "retrievedOn": "2026-12-06",
+      "rawFile": "data/raw/toronto_waste_wizard.json",
+      "rawSha256": "4844d448c0cddc92c58531edd1cedf1e72ebd6ae217165873a43f2c9f0806c44"
+     }
+    },
+    {
+     "status": "abstain",
+     "component": "charging cable",
+     "code": "CHECK_FAILED",
+     "why": "No answer passed the check.",
+     "whenUnsure": {
+      "text": "Ask the Waste Wizard to find out where and how to properly dispose of an item.",
+      "url": "https://www.toronto.ca/services-payments/recycling-organics-garbage/houses/what-goes-in-my-garbage-bin/",
+      "note": "Quoted from the City of Toronto page \"What Goes in the Garbage Bin?\" (read 2026-12-06). The City does not say to put unsure items in the garbage."
+     },
+     "attempts": 3,
+     "source": {
+      "publisher": "City of Toronto",
+      "title": "Waste Wizard Data from TOwaste App (Waste Wizard lookup table)",
+      "url": "https://open.toronto.ca/dataset/waste-wizard-lookup-table/",
+      "license": "Open Government Licence - Toronto",
+      "licenseUrl": "https://open.toronto.ca/open-data-license/",
+      "dataVersion": "2023-11-27",
+      "retrievedOn": "2026-12-06",
+      "rawFile": "data/raw/toronto_waste_wizard.json",
+      "rawSha256": "4844d448c0cddc92c58531edd1cedf1e72ebd6ae217165873a43f2c9f0806c44"
+     }
+    }
+   ]
+  }
+ },
+ {
+  "photo": "light_bulb.jpg",
+  "response": {
+   "status": "ask",
+   "city": "toronto",
+   "observation": {
+    "components": [
+     {
+      "name": "compact fluorescent lamp",
+      "names": [
+       "CFL bulb",
+       "fluorescent bulb"
+      ],
+      "features": {
+       "xray": true
+      }
+     }
+    ]
+   },
+   "question": {
+    "id": "0:retailer accepts lighting",
+    "component": "compact fluorescent lamp",
+    "feature": "retailer accepts lighting",
+    "text": "does a retailer that accepts lighting exist nearby?"
+   }
+  }
+ },
+ {
+  "photo": "plastic_bag.jpg",
+  "response": {
+   "status": "ask",
+   "city": "toronto",
+   "observation": {
+    "components": [
+     {
+      "name": "plastic bag",
+      "names": [
+       "plastic bag",
+       "carrier bag"
+      ],
+      "features": {
+       "orange": true
+      }
+     }
+    ]
+   },
+   "question": {
+    "id": "0:use_to_line",
+    "component": "plastic bag",
+    "feature": "use_to_line",
+    "text": "Is the bag being used to line a Garbage or Green Bin?"
+   }
+  }
+ },
+ {
+  "photo": "newspaper.jpg",
+  "response": {
+   "status": "done",
+   "city": "toronto",
+   "observation": {
+    "components": [
+     {
+      "name": "newspaper",
+      "names": [
+       "newspaper",
+       "newsprint"
+      ],
+      "features": {
+       "black_and_white": true
+      }
+     }
+    ]
+   },
+   "results": [
+    {
+     "status": "verified",
+     "component": "newspaper",
+     "bin": {
+      "id": "blue",
+      "label": "Blue Bin",
+      "hint": "Recycling",
+      "color": "#1d6fd6",
+      "icon": "recycle"
+     },
+     "rule": {
+      "id": "A0311",
+      "item": "newspapers",
+      "category": "Blue Bin"
+     },
+     "quote": "Remove any plastic wrapping/bag and place plastic and paper items separately in the Blue Bin.",
+     "steps": [
+      "Remove any plastic wrapping/bag and place plastic and paper items separately in the Blue Bin."
+     ],
+     "otherParts": [],
+     "collection": null,
+     "because": [],
+     "facts": {
+      "black_and_white": true
+     },
+     "source": {
+      "publisher": "City of Toronto",
+      "title": "Waste Wizard Data from TOwaste App (Waste Wizard lookup table)",
+      "url": "https://open.toronto.ca/dataset/waste-wizard-lookup-table/",
+      "license": "Open Government Licence - Toronto",
+      "licenseUrl": "https://open.toronto.ca/open-data-license/",
+      "dataVersion": "2023-11-27",
+      "retrievedOn": "2026-12-06",
+      "rawFile": "data/raw/toronto_waste_wizard.json",
+      "rawSha256": "4844d448c0cddc92c58531edd1cedf1e72ebd6ae217165873a43f2c9f0806c44"
+     },
+     "attempts": 1,
+     "checks": [
+      "rule exists",
+      "quote is word for word",
+      "bin matches the rule and the facts"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "photo": "yogurt_cup.jpg",
+  "response": {
+   "status": "done",
+   "city": "toronto",
+   "observation": {
+    "components": [
+     {
+      "name": "yogurt cup",
+      "names": [
+       "yogurt cup",
+       "plastic container"
+      ],
+      "features": {
+       "clear": true
+      }
+     },
+     {
+      "name": "yogurt cup",
+      "names": [
+       "yogurt cup",
+       "plastic container"
+      ],
+      "features": {
+       "clear": true
+      }
+     },
+     {
+      "name": "yogurt cup",
+      "names": [
+       "yogurt cup",
+       "plastic container"
+      ],
+      "features": {
+       "clear": true
+      }
+     },
+     {
+      "name": "yogurt cup",
+      "names": [
+       "yogurt cup",
+       "plastic container"
+      ],
+      "features": {
+       "clear": true
+      }
+     },
+     {
+      "name": "yogurt cup",
+      "names": [
+       "yogurt cup",
+       "plastic container"
+      ],
+      "features": {
+       "clear": true
+      }
+     },
+     {
+      "name": "yogurt cup",
+      "names": [
+       "yogurt cup",
+       "plastic container"
+      ],
+      "features": {
+       "clear": true
+      }
+     },
+     {
+      "name": "yogurt cup",
+      "names": [
+       "yogurt cup",
+       "plastic container"
+      ],
+      "features": {
+       "clear": true
+      }
+     },
+     {
+      "name": "yogurt cup",
+      "names": [
+       "yogurt cup",
+       "plastic container"
+      ],
+      "features": {
+       "clear": true
+      }
+     }
+    ]
+   },
+   "results": [
+    {
+     "status": "abstain",
+     "component": "yogurt cup",
+     "code": "CHECK_FAILED",
+     "why": "No answer passed the check.",
+     "whenUnsure": {
+      "text": "Ask the Waste Wizard to find out where and how to properly dispose of an item.",
+      "url": "https://www.toronto.ca/services-payments/recycling-organics-garbage/houses/what-goes-in-my-garbage-bin/",
+      "note": "Quoted from the City of Toronto page \"What Goes in the Garbage Bin?\" (read 2026-12-06). The City does not say to put unsure items in the garbage."
+     },
+     "attempts": 3,
+     "source": {
+      "publisher": "City of Toronto",
+      "title": "Waste Wizard Data from TOwaste App (Waste Wizard lookup table)",
+      "url": "https://open.toronto.ca/dataset/waste-wizard-lookup-table/",
+      "license": "Open Government Licence - Toronto",
+      "licenseUrl": "https://open.toronto.ca/open-data-license/",
+      "dataVersion": "2023-11-27",
+      "retrievedOn": "2026-12-06",
+      "rawFile": "data/raw/toronto_waste_wizard.json",
+      "rawSha256": "4844d448c0cddc92c58531edd1cedf1e72ebd6ae217165873a43f2c9f0806c44"
+     }
+    },
+    {
+     "status": "abstain",
+     "component": "yogurt cup",
+     "code": "CHECK_FAILED",
+     "why": "No answer passed the check.",
+     "whenUnsure": {
+      "text": "Ask the Waste Wizard to find out where and how to properly dispose of an item.",
+      "url": "https://www.toronto.ca/services-payments/recycling-organics-garbage/houses/what-goes-in-my-garbage-bin/",
+      "note": "Quoted from the City of Toronto page \"What Goes in the Garbage Bin?\" (read 2026-12-06). The City does not say to put unsure items in the garbage."
+     },
+     "attempts": 3,
+     "source": {
+      "publisher": "City of Toronto",
+      "title": "Waste Wizard Data from TOwaste App (Waste Wizard lookup table)",
+      "url": "https://open.toronto.ca/dataset/waste-wizard-lookup-table/",
+      "license": "Open Government Licence - Toronto",
+      "licenseUrl": "https://open.toronto.ca/open-data-license/",
+      "dataVersion": "2023-11-27",
+      "retrievedOn": "2026-12-06",
+      "rawFile": "data/raw/toronto_waste_wizard.json",
+      "rawSha256": "4844d448c0cddc92c58531edd1cedf1e72ebd6ae217165873a43f2c9f0806c44"
+     }
+    },
+    {
+     "status": "abstain",
+     "component": "yogurt cup",
+     "code": "CHECK_FAILED",
+     "why": "No answer passed the check.",
+     "whenUnsure": {
+      "text": "Ask the Waste Wizard to find out where and how to properly dispose of an item.",
+      "url": "https://www.toronto.ca/services-payments/recycling-organics-garbage/houses/what-goes-in-my-garbage-bin/",
+      "note": "Quoted from the City of Toronto page \"What Goes in the Garbage Bin?\" (read 2026-12-06). The City does not say to put unsure items in the garbage."
+     },
+     "attempts": 3,
+     "source": {
+      "publisher": "City of Toronto",
+      "title": "Waste Wizard Data from TOwaste App (Waste Wizard lookup table)",
+      "url": "https://open.toronto.ca/dataset/waste-wizard-lookup-table/",
+      "license": "Open Government Licence - Toronto",
+      "licenseUrl": "https://open.toronto.ca/open-data-license/",
+      "dataVersion": "2023-11-27",
+      "retrievedOn": "2026-12-06",
+      "rawFile": "data/raw/toronto_waste_wizard.json",
+      "rawSha256": "4844d448c0cddc92c58531edd1cedf1e72ebd6ae217165873a43f2c9f0806c44"
+     }
+    },
+    {
+     "status": "abstain",
+     "component": "yogurt cup",
+     "code": "CHECK_FAILED",
+     "why": "No answer passed the check.",
+     "whenUnsure": {
+      "text": "Ask the Waste Wizard to find out where and how to properly dispose of an item.",
+      "url": "https://www.toronto.ca/services-payments/recycling-organics-garbage/houses/what-goes-in-my-garbage-bin/",
+      "note": "Quoted from the City of Toronto page \"What Goes in the Garbage Bin?\" (read 2026-12-06). The City does not say to put unsure items in the garbage."
+     },
+     "attempts": 3,
+     "source": {
+      "publisher": "City of Toronto",
+      "title": "Waste Wizard Data from TOwaste App (Waste Wizard lookup table)",
+      "url": "https://open.toronto.ca/dataset/waste-wizard-lookup-table/",
+      "license": "Open Government Licence - Toronto",
+      "licenseUrl": "https://open.toronto.ca/open-data-license/",
+      "dataVersion": "2023-11-27",
+      "retrievedOn": "2026-12-06",
+      "rawFile": "data/raw/toronto_waste_wizard.json",
+      "rawSha256": "4844d448c0cddc92c58531edd1cedf1e72ebd6ae217165873a43f2c9f0806c44"
+     }
+    },
+    {
+     "status": "abstain",
+     "component": "yogurt cup",
+     "code": "CHECK_FAILED",
+     "why": "No answer passed the check.",
+     "whenUnsure": {
+      "text": "Ask the Waste Wizard to find out where and how to properly dispose of an item.",
+      "url": "https://www.toronto.ca/services-payments/recycling-organics-garbage/houses/what-goes-in-my-garbage-bin/",
+      "note": "Quoted from the City of Toronto page \"What Goes in the Garbage Bin?\" (read 2026-12-06). The City does not say to put unsure items in the garbage."
+     },
+     "attempts": 3,
+     "source": {
+      "publisher": "City of Toronto",
+      "title": "Waste Wizard Data from TOwaste App (Waste Wizard lookup table)",
+      "url": "https://open.toronto.ca/dataset/waste-wizard-lookup-table/",
+      "license": "Open Government Licence - Toronto",
+      "licenseUrl": "https://open.toronto.ca/open-data-license/",
+      "dataVersion": "2023-11-27",
+      "retrievedOn": "2026-12-06",
+      "rawFile": "data/raw/toronto_waste_wizard.json",
+      "rawSha256": "4844d448c0cddc92c58531edd1cedf1e72ebd6ae217165873a43f2c9f0806c44"
+     }
+    },
+    {
+     "status": "abstain",
+     "component": "yogurt cup",
+     "code": "CHECK_FAILED",
+     "why": "No answer passed the check.",
+     "whenUnsure": {
+      "text": "Ask the Waste Wizard to find out where and how to properly dispose of an item.",
+      "url": "https://www.toronto.ca/services-payments/recycling-organics-garbage/houses/what-goes-in-my-garbage-bin/",
+      "note": "Quoted from the City of Toronto page \"What Goes in the Garbage Bin?\" (read 2026-12-06). The City does not say to put unsure items in the garbage."
+     },
+     "attempts": 3,
+     "source": {
+      "publisher": "City of Toronto",
+      "title": "Waste Wizard Data from TOwaste App (Waste Wizard lookup table)",
+      "url": "https://open.toronto.ca/dataset/waste-wizard-lookup-table/",
+      "license": "Open Government Licence - Toronto",
+      "licenseUrl": "https://open.toronto.ca/open-data-license/",
+      "dataVersion": "2023-11-27",
+      "retrievedOn": "2026-12-06",
+      "rawFile": "data/raw/toronto_waste_wizard.json",
+      "rawSha256": "4844d448c0cddc92c58531edd1cedf1e72ebd6ae217165873a43f2c9f0806c44"
+     }
+    },
+    {
+     "status": "abstain",
+     "component": "yogurt cup",
+     "code": "CHECK_FAILED",
+     "why": "No answer passed the check.",
+     "whenUnsure": {
+      "text": "Ask the Waste Wizard to find out where and how to properly dispose of an item.",
+      "url": "https://www.toronto.ca/services-payments/recycling-organics-garbage/houses/what-goes-in-my-garbage-bin/",
+      "note": "Quoted from the City of Toronto page \"What Goes in the Garbage Bin?\" (read 2026-12-06). The City does not say to put unsure items in the garbage."
+     },
+     "attempts": 3,
+     "source": {
+      "publisher": "City of Toronto",
+      "title": "Waste Wizard Data from TOwaste App (Waste Wizard lookup table)",
+      "url": "https://open.toronto.ca/dataset/waste-wizard-lookup-table/",
+      "license": "Open Government Licence - Toronto",
+      "licenseUrl": "https://open.toronto.ca/open-data-license/",
+      "dataVersion": "2023-11-27",
+      "retrievedOn": "2026-12-06",
+      "rawFile": "data/raw/toronto_waste_wizard.json",
+      "rawSha256": "4844d448c0cddc92c58531edd1cedf1e72ebd6ae217165873a43f2c9f0806c44"
+     }
+    },
+    {
+     "status": "abstain",
+     "component": "yogurt cup",
+     "code": "CHECK_FAILED",
+     "why": "No answer passed the check.",
+     "whenUnsure": {
+      "text": "Ask the Waste Wizard to find out where and how to properly dispose of an item.",
+      "url": "https://www.toronto.ca/services-payments/recycling-organics-garbage/houses/what-goes-in-my-garbage-bin/",
+      "note": "Quoted from the City of Toronto page \"What Goes in the Garbage Bin?\" (read 2026-12-06). The City does not say to put unsure items in the garbage."
+     },
+     "attempts": 3,
+     "source": {
+      "publisher": "City of Toronto",
+      "title": "Waste Wizard Data from TOwaste App (Waste Wizard lookup table)",
+      "url": "https://open.toronto.ca/dataset/waste-wizard-lookup-table/",
+      "license": "Open Government Licence - Toronto",
+      "licenseUrl": "https://open.toronto.ca/open-data-license/",
+      "dataVersion": "2023-11-27",
+      "retrievedOn": "2026-12-06",
+      "rawFile": "data/raw/toronto_waste_wizard.json",
+      "rawSha256": "4844d448c0cddc92c58531edd1cedf1e72ebd6ae217165873a43f2c9f0806c44"
+     }
+    }
+   ]
+  }
+ },
+ {
+  "photo": "chip_bag.jpg",
+  "response": {
+   "status": "done",
+   "city": "toronto",
+   "observation": {
+    "components": [
+     {
+      "name": "chip bag",
+      "names": [
+       "snack bag",
+       "foil bag"
+      ],
+      "features": {
+       "blue": true
+      }
+     },
+     {
+      "name": "chips",
+      "names": [
+       "potato chips",
+       "snacks"
+      ],
+      "features": {
+       "ridged": true
+      }
+     }
+    ]
+   },
+   "results": [
+    {
+     "status": "verified",
+     "component": "chip bag",
+     "bin": {
+      "id": "garbage",
+      "label": "Garbage Bin",
+      "hint": "Garbage",
+      "color": "#3a3f47",
+      "icon": "trash"
+     },
+     "rule": {
+      "id": "A0937",
+      "item": "potato chip bags",
+      "category": "Garbage Bin"
+     },
+     "quote": "Place this item in the Garbage Bin.",
+     "steps": [
+      "Place this item in the Garbage Bin."
+     ],
+     "otherParts": [],
+     "collection": null,
+     "because": [],
+     "facts": {
+      "blue": true
+     },
+     "source": {
+      "publisher": "City of Toronto",
+      "title": "Waste Wizard Data from TOwaste App (Waste Wizard lookup table)",
+      "url": "https://open.toronto.ca/dataset/waste-wizard-lookup-table/",
+      "license": "Open Government Licence - Toronto",
+      "licenseUrl": "https://open.toronto.ca/open-data-license/",
+      "dataVersion": "2023-11-27",
+      "retrievedOn": "2026-12-06",
+      "rawFile": "data/raw/toronto_waste_wizard.json",
+      "rawSha256": "4844d448c0cddc92c58531edd1cedf1e72ebd6ae217165873a43f2c9f0806c44"
+     },
+     "attempts": 1,
+     "checks": [
+      "rule exists",
+      "quote is word for word",
+      "bin matches the rule and the facts"
+     ]
+    },
+    {
+     "status": "verified",
+     "component": "chips",
+     "bin": {
+      "id": "green",
+      "label": "Green Bin",
+      "hint": "Organics",
+      "color": "#2f9e44",
+      "icon": "leaf"
+     },
+     "rule": {
+      "id": "A1491",
+      "item": "snacks",
+      "category": "Green Bin"
+     },
+     "quote": "Place this item in the Green Bin.",
+     "steps": [
+      "Place this item in the Green Bin."
+     ],
+     "otherParts": [],
+     "collection": null,
+     "because": [],
+     "facts": {
+      "ridged": true
+     },
+     "source": {
+      "publisher": "City of Toronto",
+      "title": "Waste Wizard Data from TOwaste App (Waste Wizard lookup table)",
+      "url": "https://open.toronto.ca/dataset/waste-wizard-lookup-table/",
+      "license": "Open Government Licence - Toronto",
+      "licenseUrl": "https://open.toronto.ca/open-data-license/",
+      "dataVersion": "2023-11-27",
+      "retrievedOn": "2026-12-06",
+      "rawFile": "data/raw/toronto_waste_wizard.json",
+      "rawSha256": "4844d448c0cddc92c58531edd1cedf1e72ebd6ae217165873a43f2c9f0806c44"
+     },
+     "attempts": 1,
+     "checks": [
+      "rule exists",
+      "quote is word for word",
+      "bin matches the rule and the facts"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "photo": "egg_carton.jpg",
+  "response": {
+   "status": "done",
+   "city": "toronto",
+   "observation": {
+    "components": [
+     {
+      "name": "eggs",
+      "names": [
+       "eggs",
+       "egg"
+      ],
+      "features": {
+       "brown": true
+      }
+     },
+     {
+      "name": "egg carton",
+      "names": [
+       "egg carton",
+       "carton"
+      ],
+      "features": {
+       "green": true
+      }
+     },
+     {
+      "name": "salt",
+      "names": [
+       "salt"
+      ],
+      "features": {
+       "white": true
+      }
+     },
+     {
+      "name": "pepper",
+      "names": [
+       "pepper",
+       "black pepper"
+      ],
+      "features": {
+       "black": true
+      }
+     },
+     {
+      "name": "parsley",
+      "names": [
+       "parsley",
+       "herbs"
+      ],
+      "features": {
+       "green": true
+      }
+     }
+    ]
+   },
+   "results": [
+    {
+     "status": "verified",
+     "component": "eggs",
+     "bin": {
+      "id": "green",
+      "label": "Green Bin",
+      "hint": "Organics",
+      "color": "#2f9e44",
+      "icon": "leaf"
+     },
+     "rule": {
+      "id": "A1375",
+      "item": "eggs",
+      "category": "Green Bin"
+     },
+     "quote": "Place this item in the Green Bin.",
+     "steps": [
+      "Place this item in the Green Bin."
+     ],
+     "otherParts": [],
+     "collection": null,
+     "because": [],
+     "facts": {
+      "brown": true
+     },
+     "source": {
+      "publisher": "City of Toronto",
+      "title": "Waste Wizard Data from TOwaste App (Waste Wizard lookup table)",
+      "url": "https://open.toronto.ca/dataset/waste-wizard-lookup-table/",
+      "license": "Open Government Licence - Toronto",
+      "licenseUrl": "https://open.toronto.ca/open-data-license/",
+      "dataVersion": "2023-11-27",
+      "retrievedOn": "2026-12-06",
+      "rawFile": "data/raw/toronto_waste_wizard.json",
+      "rawSha256": "4844d448c0cddc92c58531edd1cedf1e72ebd6ae217165873a43f2c9f0806c44"
+     },
+     "attempts": 1,
+     "checks": [
+      "rule exists",
+      "quote is word for word",
+      "bin matches the rule and the facts"
+     ]
+    },
+    {
+     "status": "abstain",
+     "component": "egg carton",
+     "code": "NO_RULE",
+     "why": "No rule of this city covers the item.",
+     "whenUnsure": {
+      "text": "Ask the Waste Wizard to find out where and how to properly dispose of an item.",
+      "url": "https://www.toronto.ca/services-payments/recycling-organics-garbage/houses/what-goes-in-my-garbage-bin/",
+      "note": "Quoted from the City of Toronto page \"What Goes in the Garbage Bin?\" (read 2026-12-06). The City does not say to put unsure items in the garbage."
+     },
+     "attempts": 1,
+     "source": {
+      "publisher": "City of Toronto",
+      "title": "Waste Wizard Data from TOwaste App (Waste Wizard lookup table)",
+      "url": "https://open.toronto.ca/dataset/waste-wizard-lookup-table/",
+      "license": "Open Government Licence - Toronto",
+      "licenseUrl": "https://open.toronto.ca/open-data-license/",
+      "dataVersion": "2023-11-27",
+      "retrievedOn": "2026-12-06",
+      "rawFile": "data/raw/toronto_waste_wizard.json",
+      "rawSha256": "4844d448c0cddc92c58531edd1cedf1e72ebd6ae217165873a43f2c9f0806c44"
+     }
+    },
+    {
+     "status": "abstain",
+     "component": "salt",
+     "code": "NO_RULE",
+     "why": "No rule of this city covers the item.",
+     "whenUnsure": {
+      "text": "Ask the Waste Wizard to find out where and how to properly dispose of an item.",
+      "url": "https://www.toronto.ca/services-payments/recycling-organics-garbage/houses/what-goes-in-my-garbage-bin/",
+      "note": "Quoted from the City of Toronto page \"What Goes in the Garbage Bin?\" (read 2026-12-06). The City does not say to put unsure items in the garbage."
+     },
+     "attempts": 1,
+     "source": {
+      "publisher": "City of Toronto",
+      "title": "Waste Wizard Data from TOwaste App (Waste Wizard lookup table)",
+      "url": "https://open.toronto.ca/dataset/waste-wizard-lookup-table/",
+      "license": "Open Government Licence - Toronto",
+      "licenseUrl": "https://open.toronto.ca/open-data-license/",
+      "dataVersion": "2023-11-27",
+      "retrievedOn": "2026-12-06",
+      "rawFile": "data/raw/toronto_waste_wizard.json",
+      "rawSha256": "4844d448c0cddc92c58531edd1cedf1e72ebd6ae217165873a43f2c9f0806c44"
+     }
+    },
+    {
+     "status": "abstain",
+     "component": "pepper",
+     "code": "NO_RULE",
+     "why": "No rule of this city covers the item.",
+     "whenUnsure": {
+      "text": "Ask the Waste Wizard to find out where and how to properly dispose of an item.",
+      "url": "https://www.toronto.ca/services-payments/recycling-organics-garbage/houses/what-goes-in-my-garbage-bin/",
+      "note": "Quoted from the City of Toronto page \"What Goes in the Garbage Bin?\" (read 2026-12-06). The City does not say to put unsure items in the garbage."
+     },
+     "attempts": 1,
+     "source": {
+      "publisher": "City of Toronto",
+      "title": "Waste Wizard Data from TOwaste App (Waste Wizard lookup table)",
+      "url": "https://open.toronto.ca/dataset/waste-wizard-lookup-table/",
+      "license": "Open Government Licence - Toronto",
+      "licenseUrl": "https://open.toronto.ca/open-data-license/",
+      "dataVersion": "2023-11-27",
+      "retrievedOn": "2026-12-06",
+      "rawFile": "data/raw/toronto_waste_wizard.json",
+      "rawSha256": "4844d448c0cddc92c58531edd1cedf1e72ebd6ae217165873a43f2c9f0806c44"
+     }
+    },
+    {
+     "status": "verified",
+     "component": "parsley",
+     "bin": {
+      "id": "green",
+      "label": "Green Bin",
+      "hint": "Organics",
+      "color": "#2f9e44",
+      "icon": "leaf"
+     },
+     "rule": {
+      "id": "A1401",
+      "item": "herbs",
+      "category": "Green Bin"
+     },
+     "quote": "Place this item in the Green Bin.",
+     "steps": [
+      "Place this item in the Green Bin."
+     ],
+     "otherParts": [],
+     "collection": null,
+     "because": [],
+     "facts": {
+      "green": true
+     },
+     "source": {
+      "publisher": "City of Toronto",
+      "title": "Waste Wizard Data from TOwaste App (Waste Wizard lookup table)",
+      "url": "https://open.toronto.ca/dataset/waste-wizard-lookup-table/",
+      "license": "Open Government Licence - Toronto",
+      "licenseUrl": "https://open.toronto.ca/open-data-license/",
+      "dataVersion": "2023-11-27",
+      "retrievedOn": "2026-12-06",
+      "rawFile": "data/raw/toronto_waste_wizard.json",
+      "rawSha256": "4844d448c0cddc92c58531edd1cedf1e72ebd6ae217165873a43f2c9f0806c44"
+     },
+     "attempts": 1,
+     "checks": [
+      "rule exists",
+      "quote is word for word",
+      "bin matches the rule and the facts"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "photo": "paper_cup_sleeve.jpg",
+  "response": {
+   "status": "done",
+   "city": "toronto",
+   "observation": {
+    "components": [
+     {
+      "name": "coffee cup",
+      "names": [
+       "disposable cup",
+       "paper cup"
+      ],
+      "features": {
+       "white": true
+      }
+     },
+     {
+      "name": "lid",
+      "names": [
+       "plastic lid",
+       "cup lid"
+      ],
+      "features": {
+       "black": true
+      }
+     },
+     {
+      "name": "sleeve",
+      "names": [
+       "cup sleeve",
+       "cardboard sleeve"
+      ],
+      "features": {
+       "brown": true,
+       "patterned": true
+      }
+     }
+    ]
+   },
+   "results": [
+    {
+     "status": "verified",
+     "component": "coffee cup",
+     "bin": {
+      "id": "garbage",
+      "label": "Garbage Bin",
+      "hint": "Garbage",
+      "color": "#3a3f47",
+      "icon": "trash"
+     },
+     "rule": {
+      "id": "A0870",
+      "item": "paper coffee cups",
+      "category": "Garbage Bin"
+     },
+     "quote": "Place this item in the Garbage Bin.",
+     "steps": [
+      "Place this item in the Garbage Bin.",
+      "Place paper sleeve and non-black plastic lid in the Blue Bin."
+     ],
+     "otherParts": [
+      "Place paper sleeve and non-black plastic lid in the Blue Bin."
+     ],
+     "collection": null,
+     "because": [],
+     "facts": {
+      "white": true
+     },
+     "source": {
+      "publisher": "City of Toronto",
+      "title": "Waste Wizard Data from TOwaste App (Waste Wizard lookup table)",
+      "url": "https://open.toronto.ca/dataset/waste-wizard-lookup-table/",
+      "license": "Open Government Licence - Toronto",
+      "licenseUrl": "https://open.toronto.ca/open-data-license/",
+      "dataVersion": "2023-11-27",
+      "retrievedOn": "2026-12-06",
+      "rawFile": "data/raw/toronto_waste_wizard.json",
+      "rawSha256": "4844d448c0cddc92c58531edd1cedf1e72ebd6ae217165873a43f2c9f0806c44"
+     },
+     "attempts": 1,
+     "checks": [
+      "rule exists",
+      "quote is word for word",
+      "bin matches the rule and the facts"
+     ]
+    },
+    {
+     "status": "verified",
+     "component": "lid",
+     "bin": {
+      "id": "garbage",
+      "label": "Garbage Bin",
+      "hint": "Garbage",
+      "color": "#3a3f47",
+      "icon": "trash"
+     },
+     "rule": {
+      "id": "A0050",
+      "item": "plastic cup lid",
+      "category": "Blue Bin"
+     },
+     "quote": "Place any black or compostable plastic in the Garbage Bin.",
+     "steps": [
+      "Place any black or compostable plastic in the Garbage Bin.",
+      "Place this item in the Blue Bin."
+     ],
+     "otherParts": [],
+     "collection": null,
+     "because": [
+      "Place any black or compostable plastic in the Garbage Bin."
+     ],
+     "facts": {
+      "black": true
+     },
+     "source": {
+      "publisher": "City of Toronto",
+      "title": "Waste Wizard Data from TOwaste App (Waste Wizard lookup table)",
+      "url": "https://open.toronto.ca/dataset/waste-wizard-lookup-table/",
+      "license": "Open Government Licence - Toronto",
+      "licenseUrl": "https://open.toronto.ca/open-data-license/",
+      "dataVersion": "2023-11-27",
+      "retrievedOn": "2026-12-06",
+      "rawFile": "data/raw/toronto_waste_wizard.json",
+      "rawSha256": "4844d448c0cddc92c58531edd1cedf1e72ebd6ae217165873a43f2c9f0806c44"
+     },
+     "attempts": 1,
+     "checks": [
+      "rule exists",
+      "quote is word for word",
+      "bin matches the rule and the facts"
+     ]
+    },
+    {
+     "status": "verified",
+     "component": "sleeve",
+     "bin": {
+      "id": "blue",
+      "label": "Blue Bin",
+      "hint": "Recycling",
+      "color": "#1d6fd6",
+      "icon": "recycle"
+     },
+     "rule": {
+      "id": "A0051",
+      "item": "paper coffee cup sleeves",
+      "category": "Blue Bin"
+     },
+     "quote": "Place this empty and clean item in the Blue Bin.",
+     "steps": [
+      "Place this empty and clean item in the Blue Bin."
+     ],
+     "otherParts": [],
+     "collection": null,
+     "because": [],
+     "facts": {
+      "brown": true,
+      "patterned": true
+     },
+     "source": {
+      "publisher": "City of Toronto",
+      "title": "Waste Wizard Data from TOwaste App (Waste Wizard lookup table)",
+      "url": "https://open.toronto.ca/dataset/waste-wizard-lookup-table/",
+      "license": "Open Government Licence - Toronto",
+      "licenseUrl": "https://open.toronto.ca/open-data-license/",
+      "dataVersion": "2023-11-27",
+      "retrievedOn": "2026-12-06",
+      "rawFile": "data/raw/toronto_waste_wizard.json",
+      "rawSha256": "4844d448c0cddc92c58531edd1cedf1e72ebd6ae217165873a43f2c9f0806c44"
+     },
+     "attempts": 1,
+     "checks": [
+      "rule exists",
+      "quote is word for word",
+      "bin matches the rule and the facts"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "photo": "takeout_food_container.jpg",
+  "response": {
+   "status": "ask",
+   "city": "toronto",
+   "observation": {
+    "components": [
+     {
+      "name": "watermelon",
+      "names": [
+       "watermelon chunks",
+       "fruit"
+      ],
+      "features": {
+       "red": true
+      }
+     },
+     {
+      "name": "container",
+      "names": [
+       "foam container",
+       "styrofoam tray"
+      ],
+      "features": {
+       "yellow": true
+      }
+     },
+     {
+      "name": "spoon",
+      "names": [
+       "plastic spoon",
+       "white spoon"
+      ],
+      "features": {
+       "white": true
+      }
+     }
+    ]
+   },
+   "question": {
+    "id": "2:black or compostable",
+    "component": "spoon",
+    "feature": "black or compostable",
+    "text": "is the plastic spoon black or compostable?"
+   }
+  }
+ },
+ {
+  "photo": "chopsticks.jpg",
+  "response": {
+   "status": "done",
+   "city": "toronto",
+   "observation": {
+    "components": [
+     {
+      "name": "chopsticks",
+      "names": [
+       "chopsticks"
+      ],
+      "features": {
+       "wooden": false
+      }
+     },
+     {
+      "name": "wrapper",
+      "names": [
+       "wrapper",
+       "packaging"
+      ],
+      "features": {
+       "orange": true
+      }
+     }
+    ]
+   },
+   "results": [
+    {
+     "status": "verified",
+     "component": "chopsticks",
+     "bin": {
+      "id": "garbage",
+      "label": "Garbage Bin",
+      "hint": "Garbage",
+      "color": "#3a3f47",
+      "icon": "trash"
+     },
+     "rule": {
+      "id": "A0666",
+      "item": "chopsticks",
+      "category": "Garbage Bin"
+     },
+     "quote": "Place this item in the Garbage Bin.",
+     "steps": [
+      "Place this item in the Garbage Bin."
+     ],
+     "otherParts": [],
+     "collection": null,
+     "because": [],
+     "facts": {
+      "wooden": false
+     },
+     "source": {
+      "publisher": "City of Toronto",
+      "title": "Waste Wizard Data from TOwaste App (Waste Wizard lookup table)",
+      "url": "https://open.toronto.ca/dataset/waste-wizard-lookup-table/",
+      "license": "Open Government Licence - Toronto",
+      "licenseUrl": "https://open.toronto.ca/open-data-license/",
+      "dataVersion": "2023-11-27",
+      "retrievedOn": "2026-12-06",
+      "rawFile": "data/raw/toronto_waste_wizard.json",
+      "rawSha256": "4844d448c0cddc92c58531edd1cedf1e72ebd6ae217165873a43f2c9f0806c44"
+     },
+     "attempts": 1,
+     "checks": [
+      "rule exists",
+      "quote is word for word",
+      "bin matches the rule and the facts"
+     ]
+    },
+    {
+     "status": "abstain",
+     "component": "wrapper",
+     "code": "NO_RULE",
+     "why": "No rule of this city covers the item.",
+     "whenUnsure": {
+      "text": "Ask the Waste Wizard to find out where and how to properly dispose of an item.",
+      "url": "https://www.toronto.ca/services-payments/recycling-organics-garbage/houses/what-goes-in-my-garbage-bin/",
+      "note": "Quoted from the City of Toronto page \"What Goes in the Garbage Bin?\" (read 2026-12-06). The City does not say to put unsure items in the garbage."
+     },
+     "attempts": 1,
+     "source": {
+      "publisher": "City of Toronto",
+      "title": "Waste Wizard Data from TOwaste App (Waste Wizard lookup table)",
+      "url": "https://open.toronto.ca/dataset/waste-wizard-lookup-table/",
+      "license": "Open Government Licence - Toronto",
+      "licenseUrl": "https://open.toronto.ca/open-data-license/",
+      "dataVersion": "2023-11-27",
+      "retrievedOn": "2026-12-06",
+      "rawFile": "data/raw/toronto_waste_wizard.json",
+      "rawSha256": "4844d448c0cddc92c58531edd1cedf1e72ebd6ae217165873a43f2c9f0806c44"
+     }
+    }
+   ]
+  }
+ },
+ {
+  "photo": "bubble_tea_cup.jpg",
+  "response": {
+   "status": "done",
+   "city": "toronto",
+   "observation": {
+    "components": [
+     {
+      "name": "plastic cup",
+      "names": [
+       "plastic cup",
+       "disposable cup"
+      ],
+      "features": {
+       "clear": true
+      }
+     },
+     {
+      "name": "straw",
+      "names": [
+       "straw",
+       "plastic straw"
+      ],
+      "features": {
+       "red": true
+      }
+     },
+     {
+      "name": "straw",
+      "names": [
+       "straw",
+       "plastic straw"
+      ],
+      "features": {
+       "green": true
+      }
+     },
+     {
+      "name": "straw",
+      "names": [
+       "straw",
+       "plastic straw"
+      ],
+      "features": {
+       "red": true
+      }
+     }
+    ]
+   },
+   "results": [
+    {
+     "status": "abstain",
+     "component": "plastic cup",
+     "code": "CHECK_FAILED",
+     "why": "No answer passed the check.",
+     "whenUnsure": {
+      "text": "Ask the Waste Wizard to find out where and how to properly dispose of an item.",
+      "url": "https://www.toronto.ca/services-payments/recycling-organics-garbage/houses/what-goes-in-my-garbage-bin/",
+      "note": "Quoted from the City of Toronto page \"What Goes in the Garbage Bin?\" (read 2026-12-06). The City does not say to put unsure items in the garbage."
+     },
+     "attempts": 3,
+     "source": {
+      "publisher": "City of Toronto",
+      "title": "Waste Wizard Data from TOwaste App (Waste Wizard lookup table)",
+      "url": "https://open.toronto.ca/dataset/waste-wizard-lookup-table/",
+      "license": "Open Government Licence - Toronto",
+      "licenseUrl": "https://open.toronto.ca/open-data-license/",
+      "dataVersion": "2023-11-27",
+      "retrievedOn": "2026-12-06",
+      "rawFile": "data/raw/toronto_waste_wizard.json",
+      "rawSha256": "4844d448c0cddc92c58531edd1cedf1e72ebd6ae217165873a43f2c9f0806c44"
+     }
+    },
+    {
+     "status": "verified",
+     "component": "straw",
+     "bin": {
+      "id": "garbage",
+      "label": "Garbage Bin",
+      "hint": "Garbage",
+      "color": "#3a3f47",
+      "icon": "trash"
+     },
+     "rule": {
+      "id": "A0919",
+      "item": "plastic straw",
+      "category": "Garbage Bin"
+     },
+     "quote": "Place this item in the Garbage Bin.",
+     "steps": [
+      "Place this item in the Garbage Bin."
+     ],
+     "otherParts": [],
+     "collection": null,
+     "because": [],
+     "facts": {
+      "red": true
+     },
+     "source": {
+      "publisher": "City of Toronto",
+      "title": "Waste Wizard Data from TOwaste App (Waste Wizard lookup table)",
+      "url": "https://open.toronto.ca/dataset/waste-wizard-lookup-table/",
+      "license": "Open Government Licence - Toronto",
+      "licenseUrl": "https://open.toronto.ca/open-data-license/",
+      "dataVersion": "2023-11-27",
+      "retrievedOn": "2026-12-06",
+      "rawFile": "data/raw/toronto_waste_wizard.json",
+      "rawSha256": "4844d448c0cddc92c58531edd1cedf1e72ebd6ae217165873a43f2c9f0806c44"
+     },
+     "attempts": 1,
+     "checks": [
+      "rule exists",
+      "quote is word for word",
+      "bin matches the rule and the facts"
+     ]
+    },
+    {
+     "status": "verified",
+     "component": "straw",
+     "bin": {
+      "id": "garbage",
+      "label": "Garbage Bin",
+      "hint": "Garbage",
+      "color": "#3a3f47",
+      "icon": "trash"
+     },
+     "rule": {
+      "id": "A0919",
+      "item": "plastic straw",
+      "category": "Garbage Bin"
+     },
+     "quote": "Place this item in the Garbage Bin.",
+     "steps": [
+      "Place this item in the Garbage Bin."
+     ],
+     "otherParts": [],
+     "collection": null,
+     "because": [],
+     "facts": {
+      "green": true
+     },
+     "source": {
+      "publisher": "City of Toronto",
+      "title": "Waste Wizard Data from TOwaste App (Waste Wizard lookup table)",
+      "url": "https://open.toronto.ca/dataset/waste-wizard-lookup-table/",
+      "license": "Open Government Licence - Toronto",
+      "licenseUrl": "https://open.toronto.ca/open-data-license/",
+      "dataVersion": "2023-11-27",
+      "retrievedOn": "2026-12-06",
+      "rawFile": "data/raw/toronto_waste_wizard.json",
+      "rawSha256": "4844d448c0cddc92c58531edd1cedf1e72ebd6ae217165873a43f2c9f0806c44"
+     },
+     "attempts": 1,
+     "checks": [
+      "rule exists",
+      "quote is word for word",
+      "bin matches the rule and the facts"
+     ]
+    },
+    {
+     "status": "verified",
+     "component": "straw",
+     "bin": {
+      "id": "garbage",
+      "label": "Garbage Bin",
+      "hint": "Garbage",
+      "color": "#3a3f47",
+      "icon": "trash"
+     },
+     "rule": {
+      "id": "A0919",
+      "item": "plastic straw",
+      "category": "Garbage Bin"
+     },
+     "quote": "Place this item in the Garbage Bin.",
+     "steps": [
+      "Place this item in the Garbage Bin."
+     ],
+     "otherParts": [],
+     "collection": null,
+     "because": [],
+     "facts": {
+      "red": true
+     },
+     "source": {
+      "publisher": "City of Toronto",
+      "title": "Waste Wizard Data from TOwaste App (Waste Wizard lookup table)",
+      "url": "https://open.toronto.ca/dataset/waste-wizard-lookup-table/",
+      "license": "Open Government Licence - Toronto",
+      "licenseUrl": "https://open.toronto.ca/open-data-license/",
+      "dataVersion": "2023-11-27",
+      "retrievedOn": "2026-12-06",
+      "rawFile": "data/raw/toronto_waste_wizard.json",
+      "rawSha256": "4844d448c0cddc92c58531edd1cedf1e72ebd6ae217165873a43f2c9f0806c44"
+     },
+     "attempts": 1,
+     "checks": [
+      "rule exists",
+      "quote is word for word",
+      "bin matches the rule and the facts"
+     ]
+    }
+   ]
+  }
+ }
+]

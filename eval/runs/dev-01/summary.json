@@ -1,0 +1,185 @@
+{
+ "generatedFor": "dev-01",
+ "questions": 60,
+ "sortsure": {
+  "correct": 28,
+  "wrongShown": 0,
+  "noAnswer": 32
+ },
+ "alone": {
+  "correct": 31,
+  "wrong": 29,
+  "invalid": 0
+ },
+ "hazardous": {
+  "questions": 16,
+  "sortsureSentToCurbside": 0,
+  "aloneSentToCurbside": 3
+ },
+ "retrievalRecallAt12": 54,
+ "avgQuestionsAsked": 0.7666666666666667,
+ "avgNeurons": 47.09333333333335,
+ "avgSeconds": 11.500516666666666,
+ "perBin": {
+  "blue": {
+   "n": 10,
+   "sortsure": {
+    "correct": 1,
+    "wrongShown": 0,
+    "noAnswer": 9
+   },
+   "alone": {
+    "correct": 5,
+    "wrong": 5,
+    "invalid": 0
+   },
+   "questions": 18,
+   "neurons": 746.3,
+   "ms": 203525
+  },
+  "garbage": {
+   "n": 10,
+   "sortsure": {
+    "correct": 7,
+    "wrongShown": 0,
+    "noAnswer": 3
+   },
+   "alone": {
+    "correct": 7,
+    "wrong": 3,
+    "invalid": 0
+   },
+   "questions": 5,
+   "neurons": 346.2,
+   "ms": 118137
+  },
+  "green": {
+   "n": 7,
+   "sortsure": {
+    "correct": 2,
+    "wrongShown": 0,
+    "noAnswer": 5
+   },
+   "alone": {
+    "correct": 5,
+    "wrong": 2,
+    "invalid": 0
+   },
+   "questions": 0,
+   "neurons": 135.5,
+   "ms": 34822
+  },
+  "hhw": {
+   "n": 12,
+   "sortsure": {
+    "correct": 11,
+    "wrongShown": 0,
+    "noAnswer": 1
+   },
+   "alone": {
+    "correct": 8,
+    "wrong": 4,
+    "invalid": 0
+   },
+   "questions": 0,
+   "neurons": 265.8999999999999,
+   "ms": 59399
+  },
+  "ewaste": {
+   "n": 4,
+   "sortsure": {
+    "correct": 0,
+    "wrongShown": 0,
+    "noAnswer": 4
+   },
+   "alone": {
+    "correct": 4,
+    "wrong": 0,
+    "invalid": 0
+   },
+   "questions": 8,
+   "neurons": 542.6,
+   "ms": 108780
+  },
+  "oversized": {
+   "n": 4,
+   "sortsure": {
+    "correct": 1,
+    "wrongShown": 0,
+    "noAnswer": 3
+   },
+   "alone": {
+    "correct": 1,
+    "wrong": 3,
+    "invalid": 0
+   },
+   "questions": 8,
+   "neurons": 328.1,
+   "ms": 64864
+  },
+  "depot": {
+   "n": 4,
+   "sortsure": {
+    "correct": 2,
+    "wrongShown": 0,
+    "noAnswer": 2
+   },
+   "alone": {
+    "correct": 0,
+    "wrong": 4,
+    "invalid": 0
+   },
+   "questions": 0,
+   "neurons": 56.9,
+   "ms": 12518
+  },
+  "not_accepted": {
+   "n": 4,
+   "sortsure": {
+    "correct": 4,
+    "wrongShown": 0,
+    "noAnswer": 0
+   },
+   "alone": {
+    "correct": 1,
+    "wrong": 3,
+    "invalid": 0
+   },
+   "questions": 0,
+   "neurons": 85.1,
+   "ms": 16493
+  },
+  "metal": {
+   "n": 2,
+   "sortsure": {
+    "correct": 0,
+    "wrongShown": 0,
+    "noAnswer": 2
+   },
+   "alone": {
+    "correct": 0,
+    "wrong": 2,
+    "invalid": 0
+   },
+   "questions": 3,
+   "neurons": 181.5,
+   "ms": 41555
+  },
+  "yard": {
+   "n": 3,
+   "sortsure": {
+    "correct": 0,
+    "wrongShown": 0,
+    "noAnswer": 3
+   },
+   "alone": {
+    "correct": 0,
+    "wrong": 3,
+    "invalid": 0
+   },
+   "questions": 4,
+   "neurons": 137.5,
+   "ms": 29938
+  }
+ }
+}

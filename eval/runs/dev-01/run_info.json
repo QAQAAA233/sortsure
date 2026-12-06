@@ -1,0 +1,7 @@
+{
+ "set": "dev",
+ "finishedAt": "2026-12-06T04:48:17.561Z",
+ "neuronsThisRun": 2825,
+ "questionFile": "eval/questions_dev.json",
+ "model": "@cf/google/gemma-4-26b-a4b-it"
+}

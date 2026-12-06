@@ -1,0 +1,32 @@
+[
+ { "id": "toronto_photo", "steps": [
+   {"upload": ["#photo", "data/photos/paper_coffee_cup.jpg"], "pause": 1800},
+   {"click": "#go", "pause": 500},
+   {"waitFor": "#results .card, #question:not([hidden])", "pause": 2500}
+ ]},
+ { "id": "toronto_type", "steps": [
+   {"type": ["#text", "plastic lid from my coffee"], "pause": 800},
+   {"click": "#go", "pause": 500},
+   {"waitFor": "#results .card, #question:not([hidden])", "pause": 2500}
+ ]},
+ { "id": "taipei_type", "steps": [
+   {"select": ["#city", "taipei"], "pause": 1500},
+   {"type": ["#text", "乾淨的保麗龍餐盒"], "pause": 800},
+   {"click": "#go", "pause": 500},
+   {"waitFor": "#results .card", "pause": 3500}
+ ]},
+ { "id": "taipei_battery", "steps": [
+   {"select": ["#city", "taipei"], "pause": 1200},
+   {"type": ["#text", "power bank"], "pause": 800},
+   {"click": "#go", "pause": 500},
+   {"waitFor": "#results .card", "pause": 3500}
+ ]},
+ { "id": "bincheck", "steps": [
+   {"click": "#tab-bin", "pause": 1200},
+   {"type": ["#binRows .binrow:nth-child(1) input", "banana peel"], "pause": 400},
+   {"type": ["#binRows .binrow:nth-child(2) input", "pizza box"], "pause": 400},
+   {"type": ["#binRows .binrow:nth-child(3) input", "AA batteries"], "pause": 400},
+   {"click": "#binForm .btn:not(.secondary)", "pause": 500},
+   {"waitFor": "#binResults .sum, #binQuestion:not([hidden])", "pause": 3000}
+ ]}
+]

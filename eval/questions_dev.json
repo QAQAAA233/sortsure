@@ -1,0 +1,422 @@
+[
+ {
+  "ruleId": "A1312",
+  "official": "barbecue/BBQ charcoal paper bags",
+  "bin": "blue",
+  "category": "Blue Bin",
+  "phrase": "barbecue"
+ },
+ {
+  "ruleId": "A0139",
+  "official": "plastic bags (soft and stretchy)",
+  "bin": "blue",
+  "category": "Blue Bin",
+  "phrase": "stretchy plastic bags"
+ },
+ {
+  "ruleId": "A0293",
+  "official": "single-serve fruit cups",
+  "bin": "blue",
+  "category": "Blue Bin",
+  "phrase": "small fruit cups"
+ },
+ {
+  "ruleId": "A0138",
+  "official": "pizza boxes (unsoiled)",
+  "bin": "blue",
+  "category": "Blue Bin",
+  "phrase": "clean pizza box"
+ },
+ {
+  "ruleId": "A0274",
+  "official": "cardboard coffee cans",
+  "bin": "blue",
+  "category": "Blue Bin",
+  "phrase": "cardboard coffee can"
+ },
+ {
+  "ruleId": "A0059",
+  "official": "polyethylene dry cleaning bags",
+  "bin": "blue",
+  "category": "Blue Bin",
+  "phrase": "plastic dry cleaning bags"
+ },
+ {
+  "ruleId": "A0066",
+  "official": "sardines cans",
+  "bin": "blue",
+  "category": "Blue Bin",
+  "phrase": "sardine can"
+ },
+ {
+  "ruleId": "A0186",
+  "official": "plastic soda bottles",
+  "bin": "blue",
+  "category": "Blue Bin",
+  "phrase": "empty soda bottles"
+ },
+ {
+  "ruleId": "A0263",
+  "official": "polycarbonate food containers",
+  "bin": "blue",
+  "category": "Blue Bin",
+  "phrase": "plastic food containers"
+ },
+ {
+  "ruleId": "A0161",
+  "official": "plastic food tub lids",
+  "bin": "blue",
+  "category": "Blue Bin",
+  "phrase": "plastic food container lids"
+ },
+ {
+  "ruleId": "A0768",
+  "official": "frozen vegetable bag (stand-up pouch)",
+  "bin": "garbage",
+  "category": "Garbage Bin",
+  "phrase": "bag of frozen vegetables"
+ },
+ {
+  "ruleId": "A0613",
+  "official": "baby wipes",
+  "bin": "garbage",
+  "category": "Garbage Bin",
+  "phrase": "baby wipes"
+ },
+ {
+  "ruleId": "A2205",
+  "official": "black foam",
+  "bin": "garbage",
+  "category": "Garbage Bin",
+  "phrase": "black foam"
+ },
+ {
+  "ruleId": "A0731",
+  "official": "elastic band",
+  "bin": "garbage",
+  "category": "Garbage Bin",
+  "phrase": "rubber band"
+ },
+ {
+  "ruleId": "A0809",
+  "official": "juice drink pouch",
+  "bin": "garbage",
+  "category": "Garbage Bin",
+  "phrase": "juice pouch"
+ },
+ {
+  "ruleId": "A1155",
+  "official": "jewellery",
+  "bin": "garbage",
+  "category": "Garbage Bin",
+  "phrase": "old jewellery"
+ },
+ {
+  "ruleId": "A0750",
+  "official": "flashlights (with removable batteries)",
+  "bin": "garbage",
+  "category": "Garbage Bin",
+  "phrase": "flashlights with batteries"
+ },
+ {
+  "ruleId": "A1132",
+  "official": "fabric",
+  "bin": "garbage",
+  "category": "Garbage Bin",
+  "phrase": "scrap fabric"
+ },
+ {
+  "ruleId": "A1244",
+  "official": "tie clips",
+  "bin": "garbage",
+  "category": "Garbage Bin",
+  "phrase": "tie clips"
+ },
+ {
+  "ruleId": "A0744",
+  "official": "false teeth",
+  "bin": "garbage",
+  "category": "Garbage Bin",
+  "phrase": "dentures"
+ },
+ {
+  "ruleId": "A1313",
+  "official": "beef",
+  "bin": "green",
+  "category": "Green Bin",
+  "phrase": "beef"
+ },
+ {
+  "ruleId": "A1350",
+  "official": "cornmeal",
+  "bin": "green",
+  "category": "Green Bin",
+  "phrase": "cornmeal"
+ },
+ {
+  "ruleId": "A1437",
+  "official": "Pampers",
+  "bin": "green",
+  "category": "Green Bin",
+  "phrase": "used Pampers diapers"
+ },
+ {
+  "ruleId": "A1461",
+  "official": "pizza boxes (food-soiled)",
+  "bin": "green",
+  "category": "Green Bin",
+  "phrase": "greasy pizza box"
+ },
+ {
+  "ruleId": "A1340",
+  "official": "clam",
+  "bin": "green",
+  "category": "Green Bin",
+  "phrase": "clams"
+ },
+ {
+  "ruleId": "A1339",
+  "official": "chocolate",
+  "bin": "green",
+  "category": "Green Bin",
+  "phrase": "chocolate"
+ },
+ {
+  "ruleId": "A1476",
+  "official": "salad",
+  "bin": "green",
+  "category": "Green Bin",
+  "phrase": "leftover salad"
+ },
+ {
+  "ruleId": "A1710",
+  "official": "water-based paints",
+  "bin": "hhw",
+  "category": "HHW",
+  "phrase": "leftover water based paint"
+ },
+ {
+  "ruleId": "A1707",
+  "official": "vehicle battery/batteries",
+  "bin": "hhw",
+  "category": "HHW",
+  "phrase": "car battery"
+ },
+ {
+  "ruleId": "A1700",
+  "official": "Super Glue",
+  "bin": "hhw",
+  "category": "HHW",
+  "phrase": "a tube of Super Glue"
+ },
+ {
+  "ruleId": "A0471",
+  "official": "deep fryer oil",
+  "bin": "hhw",
+  "category": "HHW",
+  "phrase": "used fryer oil"
+ },
+ {
+  "ruleId": "A1604",
+  "official": "gel packs",
+  "bin": "hhw",
+  "category": "HHW",
+  "phrase": "gel ice packs"
+ },
+ {
+  "ruleId": "A1633",
+  "official": "liquid paper",
+  "bin": "hhw",
+  "category": "HHW",
+  "phrase": "whiteout"
+ },
+ {
+  "ruleId": "A1647",
+  "official": "watch battery/batteries",
+  "bin": "hhw",
+  "category": "HHW",
+  "phrase": "watch battery"
+ },
+ {
+  "ruleId": "A1748",
+  "official": "vitamins",
+  "bin": "hhw",
+  "category": "HHW",
+  "phrase": "some vitamins"
+ },
+ {
+  "ruleId": "A1655",
+  "official": "oil filters",
+  "bin": "hhw",
+  "category": "HHW",
+  "phrase": "old oil filter"
+ },
+ {
+  "ruleId": "A0225",
+  "official": "flashlights (with non-removable batteries)",
+  "bin": "hhw",
+  "category": "HHW",
+  "phrase": "flashlight with built in battery"
+ },
+ {
+  "ruleId": "A1690",
+  "official": "shoe cream/polish",
+  "bin": "hhw",
+  "category": "HHW",
+  "phrase": "shoe cream"
+ },
+ {
+  "ruleId": "A1590",
+  "official": "ethylene glycol",
+  "bin": "hhw",
+  "category": "HHW",
+  "phrase": "antifreeze"
+ },
+ {
+  "ruleId": "A0512",
+  "official": "hands-free accessories",
+  "bin": "ewaste",
+  "category": "Electronic Waste",
+  "phrase": "hands-free accessories"
+ },
+ {
+  "ruleId": "A0492",
+  "official": "computer accessories/peripherals",
+  "bin": "ewaste",
+  "category": "Electronic Waste",
+  "phrase": "computer accessories"
+ },
+ {
+  "ruleId": "A0541",
+  "official": "VCR (Video Cassette Recorder) players",
+  "bin": "ewaste",
+  "category": "Electronic Waste",
+  "phrase": "old VCR player"
+ },
+ {
+  "ruleId": "A0472",
+  "official": "TV remote controls",
+  "bin": "ewaste",
+  "category": "Electronic Waste",
+  "phrase": "the TV remote"
+ },
+ {
+  "ruleId": "A2042",
+  "official": "wooden shelf",
+  "bin": "oversized",
+  "category": "Oversized Item",
+  "phrase": "wooden shelf"
+ },
+ {
+  "ruleId": "A1548",
+  "official": "air conditioner (wall)",
+  "bin": "oversized",
+  "category": "Oversized Item",
+  "phrase": "wall air conditioner"
+ },
+ {
+  "ruleId": "A1940",
+  "official": "wicker furniture",
+  "bin": "oversized",
+  "category": "Oversized Item",
+  "phrase": "wicker chair"
+ },
+ {
+  "ruleId": "A1923",
+  "official": "snowboard",
+  "bin": "oversized",
+  "category": "Oversized Item",
+  "phrase": "my snowboard"
+ },
+ {
+  "ruleId": "A0460",
+  "official": "pool blanket",
+  "bin": "depot",
+  "category": "Depot",
+  "phrase": "pool cover"
+ },
+ {
+  "ruleId": "A0394",
+  "official": "floor tiles",
+  "bin": "depot",
+  "category": "Depot",
+  "phrase": "floor tiles"
+ },
+ {
+  "ruleId": "A0422",
+  "official": "fencing",
+  "bin": "depot",
+  "category": "Depot",
+  "phrase": "old fencing"
+ },
+ {
+  "ruleId": "A0431",
+  "official": "vinyl siding",
+  "bin": "depot",
+  "category": "Depot",
+  "phrase": "old vinyl siding"
+ },
+ {
+  "ruleId": "A1905",
+  "official": "carcass (large)",
+  "bin": "not_accepted",
+  "category": "Not Accepted",
+  "phrase": "large carcass"
+ },
+ {
+  "ruleId": "A1955",
+  "official": "explosives",
+  "bin": "not_accepted",
+  "category": "Not Accepted",
+  "phrase": "explosives"
+ },
+ {
+  "ruleId": "A0440",
+  "official": "vermiculite insulation",
+  "bin": "not_accepted",
+  "category": "Not Accepted",
+  "phrase": "vermiculite insulation"
+ },
+ {
+  "ruleId": "A1756",
+  "official": "dead coyote",
+  "bin": "not_accepted",
+  "category": "Not Accepted",
+  "phrase": "dead coyote"
+ },
+ {
+  "ruleId": "A1818",
+  "official": "dryer",
+  "bin": "metal",
+  "category": "Metal",
+  "phrase": "old dryer"
+ },
+ {
+  "ruleId": "A1784",
+  "official": "treadmill",
+  "bin": "metal",
+  "category": "Metal",
+  "phrase": "old treadmill"
+ },
+ {
+  "ruleId": "A2213",
+  "official": "rhubarb leaves",
+  "bin": "yard",
+  "category": "Yard Waste",
+  "phrase": "rhubarb leaves"
+ },
+ {
+  "ruleId": "A2121",
+  "official": "ganja",
+  "bin": "yard",
+  "category": "Yard Waste",
+  "phrase": "marijuana"
+ },
+ {
+  "ruleId": "A2115",
+  "official": "indicia",
+  "bin": "yard",
+  "category": "Yard Waste",
+  "phrase": "postage stamp or mark"
+ }
+]

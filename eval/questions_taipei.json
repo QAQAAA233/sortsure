@@ -1,0 +1,482 @@
+[
+ {
+  "city": "taipei",
+  "ruleId": "TPE11",
+  "official": "電風扇",
+  "bin": "bulky",
+  "category": "大型家具、家電暨四機類／大型家具、家電暨四機類",
+  "phrase": "電風扇"
+ },
+ {
+  "city": "taipei",
+  "ruleId": "TPE10",
+  "official": "咖啡渣",
+  "bin": "food",
+  "category": "其他類／廚餘類",
+  "phrase": "咖啡渣"
+ },
+ {
+  "city": "taipei",
+  "ruleId": "TPE01",
+  "official": "廢金屬",
+  "bin": "general",
+  "category": "立體類／一般類資源物",
+  "phrase": "廢金屬"
+ },
+ {
+  "city": "taipei",
+  "ruleId": "TPE08",
+  "official": "床單",
+  "bin": "notrecyclable",
+  "category": "平面類／不可回收",
+  "phrase": "床單"
+ },
+ {
+  "city": "taipei",
+  "ruleId": "TPE09",
+  "official": "行動電源",
+  "bin": "hazard",
+  "category": "其他類／照明燈管、電池、廢油類",
+  "phrase": "行動電源"
+ },
+ {
+  "city": "taipei",
+  "ruleId": "TPE10",
+  "official": "蔬菜",
+  "bin": "food",
+  "category": "其他類／廚餘類",
+  "phrase": "蔬菜"
+ },
+ {
+  "city": "taipei",
+  "ruleId": "TPE08",
+  "official": "紙尿褲",
+  "bin": "notrecyclable",
+  "category": "平面類／不可回收",
+  "phrase": "紙尿褲"
+ },
+ {
+  "city": "taipei",
+  "ruleId": "TPE11",
+  "official": "彈簧床墊",
+  "bin": "bulky",
+  "category": "大型家具、家電暨四機類／大型家具、家電暨四機類",
+  "phrase": "彈簧床墊"
+ },
+ {
+  "city": "taipei",
+  "ruleId": "TPE09",
+  "official": "感應式螢光燈",
+  "bin": "hazard",
+  "category": "其他類／照明燈管、電池、廢油類",
+  "phrase": "感應式螢光燈"
+ },
+ {
+  "city": "taipei",
+  "ruleId": "TPE09",
+  "official": "潤滑油",
+  "bin": "hazard",
+  "category": "其他類／照明燈管、電池、廢油類",
+  "phrase": "潤滑油"
+ },
+ {
+  "city": "taipei",
+  "ruleId": "TPE09",
+  "official": "環境衛生用藥廢容器",
+  "bin": "hazard",
+  "category": "其他類／照明燈管、電池、廢油類",
+  "phrase": "環境衛生用藥廢容器"
+ },
+ {
+  "city": "taipei",
+  "ruleId": "TPE11",
+  "official": "電冰箱",
+  "bin": "bulky",
+  "category": "大型家具、家電暨四機類／大型家具、家電暨四機類",
+  "phrase": "電冰箱"
+ },
+ {
+  "city": "taipei",
+  "ruleId": "TPE08",
+  "official": "複合材質塑膠袋",
+  "bin": "notrecyclable",
+  "category": "平面類／不可回收",
+  "phrase": "複合材質塑膠袋"
+ },
+ {
+  "city": "taipei",
+  "ruleId": "TPE10",
+  "official": "花材",
+  "bin": "food",
+  "category": "其他類／廚餘類",
+  "phrase": "花材"
+ },
+ {
+  "city": "taipei",
+  "ruleId": "TPE09",
+  "official": "各式燈泡",
+  "bin": "hazard",
+  "category": "其他類／照明燈管、電池、廢油類",
+  "phrase": "各式燈泡"
+ },
+ {
+  "city": "taipei",
+  "ruleId": "TPE09",
+  "official": "光碟片",
+  "bin": "hazard",
+  "category": "其他類／照明燈管、電池、廢油類",
+  "phrase": "光碟片"
+ },
+ {
+  "city": "taipei",
+  "ruleId": "TPE10",
+  "official": "樹葉",
+  "bin": "food",
+  "category": "其他類／廚餘類",
+  "phrase": "樹葉"
+ },
+ {
+  "city": "taipei",
+  "ruleId": "TPE03",
+  "official": "木片餐盒",
+  "bin": "notrecyclable",
+  "category": "立體類／不可回收",
+  "phrase": "木片餐盒"
+ },
+ {
+  "city": "taipei",
+  "ruleId": "TPE10",
+  "official": "茶渣",
+  "bin": "food",
+  "category": "其他類／廚餘類",
+  "phrase": "茶渣"
+ },
+ {
+  "city": "taipei",
+  "ruleId": "TPE11",
+  "official": "洗衣機",
+  "bin": "bulky",
+  "category": "大型家具、家電暨四機類／大型家具、家電暨四機類",
+  "phrase": "洗衣機"
+ },
+ {
+  "city": "taipei",
+  "ruleId": "TPE08",
+  "official": "踏墊",
+  "bin": "notrecyclable",
+  "category": "平面類／不可回收",
+  "phrase": "踏墊"
+ },
+ {
+  "city": "taipei",
+  "ruleId": "TPE09",
+  "official": "食用油",
+  "bin": "hazard",
+  "category": "其他類／照明燈管、電池、廢油類",
+  "phrase": "食用油"
+ },
+ {
+  "city": "taipei",
+  "ruleId": "TPE11",
+  "official": "腳踏車",
+  "bin": "bulky",
+  "category": "大型家具、家電暨四機類／大型家具、家電暨四機類",
+  "phrase": "腳踏車"
+ },
+ {
+  "city": "taipei",
+  "ruleId": "TPE08",
+  "official": "毛巾",
+  "bin": "notrecyclable",
+  "category": "平面類／不可回收",
+  "phrase": "毛巾"
+ },
+ {
+  "city": "taipei",
+  "ruleId": "TPE01",
+  "official": "電腦主機",
+  "bin": "general",
+  "category": "立體類／一般類資源物",
+  "phrase": "電腦主機"
+ },
+ {
+  "city": "taipei",
+  "ruleId": "TPE08",
+  "official": "帽子",
+  "bin": "notrecyclable",
+  "category": "平面類／不可回收",
+  "phrase": "帽子"
+ },
+ {
+  "city": "taipei",
+  "ruleId": "TPE08",
+  "official": "照片紙",
+  "bin": "notrecyclable",
+  "category": "平面類／不可回收",
+  "phrase": "照片紙"
+ },
+ {
+  "city": "taipei",
+  "ruleId": "TPE01",
+  "official": "平板電腦",
+  "bin": "general",
+  "category": "立體類／一般類資源物",
+  "phrase": "平板電腦"
+ },
+ {
+  "city": "taipei",
+  "ruleId": "TPE08",
+  "official": "圍裙及泡水",
+  "bin": "notrecyclable",
+  "category": "平面類／不可回收",
+  "phrase": "圍裙及泡水"
+ },
+ {
+  "city": "taipei",
+  "ruleId": "TPE11",
+  "official": "床組",
+  "bin": "bulky",
+  "category": "大型家具、家電暨四機類／大型家具、家電暨四機類",
+  "phrase": "床組"
+ },
+ {
+  "city": "taipei",
+  "ruleId": "TPE05",
+  "official": "雜誌",
+  "bin": "paper",
+  "category": "平面類／廢紙類",
+  "phrase": "雜誌"
+ },
+ {
+  "city": "taipei",
+  "ruleId": "TPE02",
+  "official": "保麗龍餐具類",
+  "bin": "foam",
+  "category": "立體類／乾淨保麗龍類",
+  "phrase": "保麗龍餐具類"
+ },
+ {
+  "city": "taipei",
+  "ruleId": "TPE10",
+  "official": "水果",
+  "bin": "food",
+  "category": "其他類／廚餘類",
+  "phrase": "水果"
+ },
+ {
+  "city": "taipei",
+  "ruleId": "TPE01",
+  "official": "電話",
+  "bin": "general",
+  "category": "立體類／一般類資源物",
+  "phrase": "電話"
+ },
+ {
+  "city": "taipei",
+  "ruleId": "TPE03",
+  "official": "填充材質",
+  "bin": "notrecyclable",
+  "category": "立體類／不可回收",
+  "phrase": "填充材質"
+ },
+ {
+  "city": "taipei",
+  "ruleId": "TPE08",
+  "official": "地毯",
+  "bin": "notrecyclable",
+  "category": "平面類／不可回收",
+  "phrase": "地毯"
+ },
+ {
+  "city": "taipei",
+  "ruleId": "TPE10",
+  "official": "果核",
+  "bin": "food",
+  "category": "其他類／廚餘類",
+  "phrase": "果核"
+ },
+ {
+  "city": "taipei",
+  "ruleId": "TPE08",
+  "official": "浴巾",
+  "bin": "notrecyclable",
+  "category": "平面類／不可回收",
+  "phrase": "浴巾"
+ },
+ {
+  "city": "taipei",
+  "ruleId": "TPE11",
+  "official": "抽油煙機",
+  "bin": "bulky",
+  "category": "大型家具、家電暨四機類／大型家具、家電暨四機類",
+  "phrase": "抽油煙機"
+ },
+ {
+  "city": "taipei",
+  "ruleId": "TPE11",
+  "official": "冷氣機",
+  "bin": "bulky",
+  "category": "大型家具、家電暨四機類／大型家具、家電暨四機類",
+  "phrase": "冷氣機"
+ },
+ {
+  "city": "taipei",
+  "ruleId": "TPE09",
+  "official": "乾電池",
+  "bin": "hazard",
+  "category": "其他類／照明燈管、電池、廢油類",
+  "phrase": "乾電池"
+ },
+ {
+  "city": "taipei",
+  "ruleId": "TPE08",
+  "official": "棉被",
+  "bin": "notrecyclable",
+  "category": "平面類／不可回收",
+  "phrase": "棉被"
+ },
+ {
+  "city": "taipei",
+  "ruleId": "TPE01",
+  "official": "電子遊樂器",
+  "bin": "general",
+  "category": "立體類／一般類資源物",
+  "phrase": "電子遊樂器"
+ },
+ {
+  "city": "taipei",
+  "ruleId": "TPE01",
+  "official": "手機",
+  "bin": "general",
+  "category": "立體類／一般類資源物",
+  "phrase": "手機"
+ },
+ {
+  "city": "taipei",
+  "ruleId": "TPE09",
+  "official": "其他含汞燈",
+  "bin": "hazard",
+  "category": "其他類／照明燈管、電池、廢油類",
+  "phrase": "其他含汞燈"
+ },
+ {
+  "city": "taipei",
+  "ruleId": "TPE08",
+  "official": "布料",
+  "bin": "notrecyclable",
+  "category": "平面類／不可回收",
+  "phrase": "布料"
+ },
+ {
+  "city": "taipei",
+  "ruleId": "TPE01",
+  "official": "吹風機",
+  "bin": "general",
+  "category": "立體類／一般類資源物",
+  "phrase": "吹風機"
+ },
+ {
+  "city": "taipei",
+  "ruleId": "TPE01",
+  "official": "檯燈",
+  "bin": "general",
+  "category": "立體類／一般類資源物",
+  "phrase": "檯燈"
+ },
+ {
+  "city": "taipei",
+  "ruleId": "TPE11",
+  "official": "沙發",
+  "bin": "bulky",
+  "category": "大型家具、家電暨四機類／大型家具、家電暨四機類",
+  "phrase": "沙發"
+ },
+ {
+  "city": "taipei",
+  "ruleId": "TPE01",
+  "official": "電蚊拍",
+  "bin": "general",
+  "category": "立體類／一般類資源物",
+  "phrase": "電蚊拍"
+ },
+ {
+  "city": "taipei",
+  "ruleId": "TPE09",
+  "official": "水銀體溫計",
+  "bin": "hazard",
+  "category": "其他類／照明燈管、電池、廢油類",
+  "phrase": "水銀體溫計"
+ },
+ {
+  "city": "taipei",
+  "ruleId": "TPE06",
+  "official": "乾淨塑膠袋",
+  "bin": "bags",
+  "category": "平面類／塑膠袋類",
+  "phrase": "乾淨塑膠袋"
+ },
+ {
+  "city": "taipei",
+  "ruleId": "TPE01",
+  "official": "錄放影機",
+  "bin": "general",
+  "category": "立體類／一般類資源物",
+  "phrase": "錄放影機"
+ },
+ {
+  "city": "taipei",
+  "ruleId": "TPE05",
+  "official": "影印紙",
+  "bin": "paper",
+  "category": "平面類／廢紙類",
+  "phrase": "影印紙"
+ },
+ {
+  "city": "taipei",
+  "ruleId": "TPE08",
+  "official": "上膜",
+  "bin": "notrecyclable",
+  "category": "平面類／不可回收",
+  "phrase": "上膜"
+ },
+ {
+  "city": "taipei",
+  "ruleId": "TPE10",
+  "official": "冷凍食品及調味料",
+  "bin": "food",
+  "category": "其他類／廚餘類",
+  "phrase": "冷凍食品及調味料"
+ },
+ {
+  "city": "taipei",
+  "ruleId": "TPE08",
+  "official": "複寫紙",
+  "bin": "notrecyclable",
+  "category": "平面類／不可回收",
+  "phrase": "複寫紙"
+ },
+ {
+  "city": "taipei",
+  "ruleId": "TPE01",
+  "official": "吸塵器",
+  "bin": "general",
+  "category": "立體類／一般類資源物",
+  "phrase": "吸塵器"
+ },
+ {
+  "city": "taipei",
+  "ruleId": "TPE01",
+  "official": "各類瓶罐",
+  "bin": "general",
+  "category": "立體類／一般類資源物",
+  "phrase": "各類瓶罐"
+ },
+ {
+  "city": "taipei",
+  "ruleId": "TPE11",
+  "official": "瓦斯爐",
+  "bin": "bulky",
+  "category": "大型家具、家電暨四機類／大型家具、家電暨四機類",
+  "phrase": "瓦斯爐"
+ }
+]

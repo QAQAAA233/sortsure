@@ -1,0 +1,1 @@
+[ { "id": "dry", "steps": [ {"upload": ["#photo", "data/photos/paper_coffee_cup.jpg"], "pause": 1500}, {"select": ["#city", "taipei"], "pause": 800}, {"click": "#tab-bin", "pause": 800}, {"type": ["#binRows .binrow:nth-child(1) input", "banana peel"], "pause": 500} ] } ]

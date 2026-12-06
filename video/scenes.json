@@ -1,0 +1,6 @@
+[
+ { "id": "s1_problem", "visual": { "kind": "slide", "file": "slide_problem.png" }, "narration": "Recycling rules change from city to city. In Toronto, a paper coffee cup goes in the garbage, even when it says recyclable. In Taipei, a clean foam takeout box is recycled, but only on Tuesday, Thursday and Saturday. So the right answer depends on where you live." },
+ { "id": "s2_demo", "visual": { "kind": "phone", "file": "clip_test_example.webm" }, "narration": "This is SortSure. Test narration for the pipeline only." },
+ { "id": "s3_check", "visual": { "kind": "slide", "file": "slide_check.png" }, "narration": "Before an answer appears, plain code checks it. If the AI quotes a sentence the rule does not contain, the check sends it back." },
+ { "id": "s4_close", "visual": { "kind": "slide", "file": "slide_close.png" }, "narration": "It runs in any phone browser, needs no account, and keeps no photos." }
+]
