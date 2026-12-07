@@ -14,10 +14,15 @@ const HAZ = new Set(['hhw', 'ewaste']);
 const CURBSIDE_WRONG = new Set(['blue', 'green', 'garbage']);
 
 function tally(subset) {
-  const t = { n: subset.length, sortsure: { correct: 0, wrongShown: 0, noAnswer: 0 }, alone: { correct: 0, wrong: 0, invalid: 0 }, questions: 0, neurons: 0, ms: 0 };
+  const t = { n: subset.length, sortsure: { correct: 0, wrongShown: 0, noAnswer: 0, correctAfterQuestion: 0, stillAsking: 0, referredToCity: 0, serviceError: 0 }, alone: { correct: 0, wrong: 0, invalid: 0 }, questions: 0, neurons: 0, ms: 0 };
   for (const r of subset) {
     const s = r.system;
-    if (s.status === 'verified' && s.bin === r.truth) t.sortsure.correct++; else if (s.status === 'verified') t.sortsure.wrongShown++; else t.sortsure.noAnswer++;
+    if (s.status === 'verified' && s.bin === r.truth) { t.sortsure.correct++; if (r.asked?.length) t.sortsure.correctAfterQuestion++; } else if (s.status === 'verified') t.sortsure.wrongShown++;
+    else {
+      t.sortsure.noAnswer++;
+      // No answer comes in three kinds: the page would still be asking you a yes/no question, it pointed to the City's own page, or the service failed.
+      if (s.status === 'ask') t.sortsure.stillAsking++; else if (s.status === 'abstain') t.sortsure.referredToCity++; else t.sortsure.serviceError++;
+    }
     if (r.baseline?.bin === r.truth) t.alone.correct++; else if (!r.baseline?.bin || !openRuleset(rulesets[r.city ?? 'toronto']).bins.has(r.baseline.bin)) t.alone.invalid++; else t.alone.wrong++;
     t.questions += r.asked?.length ?? 0; t.neurons += r.neurons ?? 0; t.ms += r.ms ?? 0;
   }
@@ -31,13 +36,19 @@ for (const r of rows) (byBin[r.truth] ??= []).push(r);
 let recall = 0;
 for (const r of rows.filter((x) => (x.city ?? 'toronto') === 'toronto')) {
   const queries = [r.phrase, ...(r.observation?.components?.[0]?.names ?? [])];
-  if (retrieve(toronto, queries, 12).some((c) => c.rule.id === r.ruleId)) recall++;
+  if (retrieve(toronto, queries, 16).some((c) => c.rule.id === r.ruleId)) recall++;
 }
 
 const total = tally(rows);
+let runInfo = {};
+try { runInfo = JSON.parse(readFileSync(path.join(dir, 'run_info.json'), 'utf8')); } catch { /* run not finished */ }
 const summary = {
   generatedFor: path.basename(dir),
   questions: rows.length,
+  questionsInSet: runInfo.questionsInSet ?? null,
+  stopReason: runInfo.stopReason ?? null,
+  questionFileSha256: runInfo.questionFileSha256 ?? null,
+  codeSha256: runInfo.codeSha256 ?? null,
   sortsure: total.sortsure,
   alone: total.alone,
   hazardous: {
@@ -45,7 +56,7 @@ const summary = {
     sortsureSentToCurbside: hazardMisplaced((r) => (r.system.status === 'verified' ? r.system.bin : null)),
     aloneSentToCurbside: hazardMisplaced((r) => r.baseline?.bin),
   },
-  retrievalRecallAt12: recall,
+  retrievalRecallAt16: recall,
   avgQuestionsAsked: total.questions / Math.max(1, rows.length),
   avgNeurons: total.neurons / Math.max(1, rows.length),
   avgSeconds: total.ms / 1000 / Math.max(1, rows.length),

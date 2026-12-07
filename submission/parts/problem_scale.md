@@ -1,0 +1,1 @@
+In Toronto's blue bins, the City's audits put the contamination rate for 2025 at 35.4 percent: about a third of what was collected was material that is not meant for recycling ([City of Toronto committee background file, data from Circular Materials](https://www.toronto.ca/legdocs/mmis/2026/ie/bgrd/backgroundfile-286376.pdf)).

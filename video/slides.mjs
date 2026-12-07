@@ -6,6 +6,8 @@ import { fileURLToPath } from 'node:url';
 import puppeteer from 'puppeteer-core';
 import { openRuleset } from '../core/ruleset.js';
 import { verify } from '../core/verifier.js';
+import { links } from '../scripts/links.mjs';
+import { phrases } from '../scripts/numbers.mjs';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const arg = (n, d) => { const i = process.argv.indexOf(`--${n}`); return i > 0 ? process.argv[i + 1] : d; };
@@ -27,6 +29,8 @@ const tRule = toronto.byId.get('A0800');
 const tpeRule = taipei.byId.get('TPE02');
 const slides = {};
 
+slides.scale = page(`<h2>The problem, in numbers</h2><div style="display:flex;align-items:center;gap:56px"><div style="font-size:190px;font-weight:700;line-height:1;color:#95d5b2">35.4%</div><div style="font-size:38px;line-height:1.35">of what went into Toronto's blue bins in 2025 was material not meant for recycling.<p class="small" style="margin-top:18px">City of Toronto audits, 2025 weighted average. Source: City committee background file, data from Circular Materials.</p></div></div>`);
+
 slides.problem = page(`<h2>Same question, different answer</h2><h1>Where does it go? It depends on your city.</h1>
 <div class="row"><div class="card"><div class="t">Toronto, official rule ${esc(tRule.id)}</div><div class="bin">${esc(tRule.item)}</div><div class="q">${esc(tRule.official)}</div><p class="small" style="color:#5b666d">Even when the cup says "recyclable".</p></div>
 <div class="card"><div class="t">臺北 Taipei, official rule ${esc(tpeRule.id)}</div><div class="bin">${esc(tpeRule.category)}</div><div class="q">${esc(tpeRule.names.slice(0, 2).join('、'))}，${esc(tpeRule.collection.text)}</div><p class="small" style="color:#5b666d">Clean foam is recycled, on three days a week.</p></div></div>`);
@@ -43,18 +47,27 @@ let numbers = page(`<h2>Measured</h2><h1>Results appear here after the test run<
 const sumPath = arg('summary', null);
 if (sumPath && existsSync(path.resolve(sumPath))) {
   const s = JSON.parse(readFileSync(path.resolve(sumPath), 'utf8'));
-  const alone = s.alone;
-  numbers = page(`<h2>Measured on ${s.questions} items from Toronto's official list</h2><h1>Right bin, wrong bin, no answer</h1>
+  const ph = phrases(s);
+  const sc = s.sortsure; const alone = s.alone;
+  const partial = s.questionsInSet && s.questions < s.questionsInSet;
+  const isDraft = process.argv.includes('--draft');
+  const headline = ph.shown === 0 ? 'No bin was shown in this run' : ph.w === 0 ? `Every bin it showed was right: ${ph.c} of ${ph.c}` : `Right bin shown ${ph.c} times out of ${ph.shown}`;
+  const na = '<td class="n" style="color:#8fb3a2">n/a</td>';
+  const rows = sc.stillAsking !== undefined
+    ? `<tr><td>Asked a question it could not settle</td><td class="n">${sc.stillAsking}</td>${na}</tr><tr><td>Pointed to the City's own page</td><td class="n">${sc.referredToCity}</td>${na}</tr>${sc.serviceError ? `<tr><td>Service error</td><td class="n">${sc.serviceError}</td>${na}</tr>` : ''}`
+    : `<tr><td>No answer (pointed to the City's page)</td><td class="n">${sc.noAnswer}</td>${na}</tr>`;
+  numbers = page(`<h2>${isDraft ? 'DRAFT, development set, not the frozen test: ' : ''}Measured on ${s.questions}${partial ? ' of ' + s.questionsInSet : ''} items from Toronto's official list</h2><h1>${esc(headline)}</h1>
 <table><tr><th></th><th class="n">SortSure</th><th class="n">Same AI on its own</th></tr>
-<tr><td>Right bin shown</td><td class="n ok">${s.sortsure.correct}</td><td class="n">${alone.correct}</td></tr>
-<tr><td>Wrong bin shown</td><td class="n">${s.sortsure.wrongShown}</td><td class="n bad">${alone.wrong + alone.invalid}</td></tr>
-<tr><td>No answer (declines to guess)</td><td class="n">${s.sortsure.noAnswer}</td><td class="n">0</td></tr></table>
-<p class="small">Hazardous items (batteries, bulbs, paint, devices): ${s.hazardous.questions} tested; sent to a curbside bin by SortSure ${s.hazardous.sortsureSentToCurbside}, by the same AI on its own ${s.hazardous.aloneSentToCurbside}.</p>`);
+<tr><td>Wrong bin shown</td><td class="n ok">${sc.wrongShown}</td><td class="n bad">${alone.wrong + alone.invalid}</td></tr>
+<tr><td>Right bin shown</td><td class="n">${sc.correct}</td><td class="n">${alone.correct}</td></tr>
+${rows}</table>
+<p class="small">SortSure showed a bin for ${ph.shown} of ${s.questions} items (${ph.rate}%). The same AI answered every item, with no rules and no check.</p>
+<p class="small">Hazardous items (batteries, bulbs, paint, devices): ${s.hazardous.questions} tested; sent to a curbside bin by SortSure ${s.hazardous.sortsureSentToCurbside}, by the same AI on its own ${s.hazardous.aloneSentToCurbside}.${partial ? ` Run stopped at ${s.questions} items: the daily AI cap was reached.` : ''}</p>`);
 }
 slides.numbers = numbers;
 
 slides.close = page(`<h2>SortSure</h2><h1>Your city's own rule, quoted and checked.</h1>
-<p style="font-size:34px;margin:0 0 18px">${esc(arg('url', 'https://sortsure.example'))}</p><p class="small">Code: ${esc(arg('repo', 'github.com/…/sortsure'))} (Apache-2.0)<br>
+<p style="font-size:34px;margin:0 0 18px">${esc(arg('url', links.url ?? ''))}</p><p class="small">Code: ${esc(arg('repo', (links.repo ?? '').replace('https://', '')))} (Apache-2.0)<br>
 Rules: City of Toronto Open Data (Open Government Licence - Toronto); Taipei City Government Department of Environmental Protection (Open Government Data License v1.0)<br>
 Photos: Wikimedia Commons, see data/photos/ATTRIBUTION.md. Narration: synthetic voice.</p>`);
 

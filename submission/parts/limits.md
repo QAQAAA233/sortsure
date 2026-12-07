@@ -1,0 +1,8 @@
+- Two cities so far.
+- The AI can misread a photo or pick the wrong rule. The check catches wrong quotes, wrong bins and unsupported conditions, but it cannot know whether a rule is the best match for your object.
+- SortSure shows a bin for part of the items, and declines or asks a question for the rest. The Results section gives the share.
+- The data can lag behind what a city currently says on its website.
+- The public demo runs on a daily cap on AI use, set in the server (9,000 units a day normally, more during the judging periods). When the cap is reached, saved examples still work and the page says so.
+- Each answer takes about {{seconds}} seconds on average, and the AI runs in the cloud, so it needs a connection. It does not run on the phone.
+- The test items were reworded by the same family of AI that SortSure uses, and the person answering follow-up questions in the test is also an AI call.
+- Photos are processed in memory for one request and are not stored. No account, no tracking.

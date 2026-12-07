@@ -1,1 +1,476 @@
-{"city":"taipei","name":"臺北市 Taipei, Taiwan","language":"zh","source":{"publisher":"臺北市政府環境保護局 Taipei City Government, Department of Environmental Protection","title":"臺北市資源回收分類方式","url":"https://data.gov.tw/dataset/121240","license":"政府資料開放授權條款－第1版 Open Government Data License, version 1.0","licenseUrl":"https://data.gov.tw/license","dataVersion":"2026-11-26 (data.gov.tw modifiedDate)","retrievedOn":"2026-12-06","rawFile":"data/raw/taipei_raw.csv","rawSha256":"71d2a7bc17d71d2611a1274656f3bbb5a96339bb4b697ccfc8eddee06d850c04"},"whenUnsure":{"text":"本資料集沒有收錄這個品項。請向臺北市政府環境保護局查詢。 This item is not in the City data set; ask the Taipei Department of Environmental Protection.","url":"https://data.gov.tw/dataset/121240","note":"Our wording; the data set itself gives no instruction for unlisted items."},"bins":[{"id":"general","label":"一般類資源物 (General recyclables)","color":"#1d6fd6","icon":"recycle","hint":"立體類"},{"id":"foam","label":"乾淨保麗龍類 (Clean foam)","color":"#0b7285","icon":"recycle","hint":"立體類"},{"id":"notrecyclable","label":"不可回收 (Not recyclable)","color":"#3a3f47","icon":"trash","hint":"平面類"},{"id":"clothes","label":"乾淨舊衣類 (Clean used clothes)","color":"#a5712e","icon":"recycle","hint":"平面類"},{"id":"paper","label":"廢紙類 (Paper)","color":"#2b6cb0","icon":"recycle","hint":"平面類"},{"id":"bags","label":"塑膠袋類 (Plastic bags)","color":"#364fc7","icon":"recycle","hint":"平面類"},{"id":"books","label":"舊書 (Used books)","color":"#862e9c","icon":"recycle","hint":"平面類"},{"id":"hazard","label":"照明燈管、電池、廢油類 (Lamps, batteries, waste oil)","color":"#d9480f","icon":"alert","hint":"其他類"},{"id":"food","label":"廚餘類 (Food waste)","color":"#2f9e44","icon":"leaf","hint":"其他類"},{"id":"bulky","label":"大型家具、家電暨四機類 (Furniture and large appliances)","color":"#868e96","icon":"box","hint":"大型家具、家電暨四機類"}],"binPhrases":{},"ruleCount":11,"rules":[{"id":"TPE01","bin":"general","item":"立體類／一般類資源物","names":["各類瓶罐","容器","餐盒","手機","吹風機","檯燈","電話","傳真機","錄放影機","隨身碟","吸塵器","手提式收錄音機","捕蚊燈","電蚊拍","電子遊樂器","塑膠外殼燈具","電腦主機","螢幕","滑鼠","鍵盤","印表機","掃描機","平板電腦","外接硬碟","廢塑膠","廢金屬","壓克力","塑膠軟管","馬桶蓋","廢輪胎","錄音","影","帶","請抽除磁帶"],"category":"立體類／一般類資源物","instructions":["各類瓶罐、容器、餐盒、手機、吹風機、檯燈、電話、傳真機、錄放影機、隨身碟、吸塵器、手提式收錄音機、捕蚊燈、電蚊拍、電子遊樂器、塑膠外殼燈具、電腦主機、螢幕、滑鼠、鍵盤、印表機、掃描機、平板電腦、外接硬碟、廢塑膠、廢金屬、壓克力、塑膠軟管、馬桶蓋、廢輪胎、錄音(影)帶(請抽除磁帶)。"],"official":"各類瓶罐、容器、餐盒、手機、吹風機、檯燈、電話、傳真機、錄放影機、隨身碟、吸塵器、手提式收錄音機、捕蚊燈、電蚊拍、電子遊樂器、塑膠外殼燈具、電腦主機、螢幕、滑鼠、鍵盤、印表機、掃描機、平板電腦、外接硬碟、廢塑膠、廢金屬、壓克力、塑膠軟管、馬桶蓋、廢輪胎、錄音(影)帶(請抽除磁帶)。 星期二、四、六回收","collection":{"text":"星期二、四、六回收","days":[2,4,6],"recyclable":true}},{"id":"TPE02","bin":"foam","item":"立體類／乾淨保麗龍類","names":["保麗龍餐具類","工業用保麗龍","緩衝材","包水果的網狀塑膠材質"],"category":"立體類／乾淨保麗龍類","instructions":["保麗龍餐具類、工業用保麗龍(緩衝材)、包水果的網狀塑膠材質。"],"official":"保麗龍餐具類、工業用保麗龍(緩衝材)、包水果的網狀塑膠材質。 星期二、四、六回收","collection":{"text":"星期二、四、六回收","days":[2,4,6],"recyclable":true}},{"id":"TPE03","bin":"notrecyclable","item":"立體類／不可回收","names":["布偶","絨毛玩具","腳踏墊","泡棉","填充材質","海棉","各種鞋類","白板","各種球類","木片餐盒","輪胎內胎","機車車殼及座墊"],"category":"立體類／不可回收","instructions":["布偶、絨毛玩具、腳踏墊、泡棉(填充材質、海棉)、各種鞋類、白板、各種球類、木片餐盒、輪胎內胎、機車車殼及座墊。"],"official":"布偶、絨毛玩具、腳踏墊、泡棉(填充材質、海棉)、各種鞋類、白板、各種球類、木片餐盒、輪胎內胎、機車車殼及座墊。 不可回收","collection":{"text":"不可回收","days":[],"recyclable":false}},{"id":"TPE04","bin":"clothes","item":"平面類／乾淨舊衣類","names":["各種乾淨舊衣類","含乾淨且彈性完整的女性內衣"],"category":"平面類／乾淨舊衣類","instructions":["各種乾淨舊衣類(含乾淨且彈性完整的女性內衣)。"],"official":"各種乾淨舊衣類(含乾淨且彈性完整的女性內衣)。 星期一、五回收","collection":{"text":"星期一、五回收","days":[1,5],"recyclable":true}},{"id":"TPE05","bin":"paper","item":"平面類／廢紙類","names":["各種可攤平之純紙漿成品","如報紙","影印紙","雜誌","紙袋","再生紙等"],"category":"平面類／廢紙類","instructions":["各種可攤平之純紙漿成品，如報紙、影印紙、雜誌、紙袋、再生紙等。"],"official":"各種可攤平之純紙漿成品，如報紙、影印紙、雜誌、紙袋、再生紙等。 星期一、五回收","collection":{"text":"星期一、五回收","days":[1,5],"recyclable":true}},{"id":"TPE06","bin":"bags","item":"平面類／塑膠袋類","names":["乾淨塑膠袋","不含油漬","湯汁","血水等"],"category":"平面類／塑膠袋類","instructions":["乾淨塑膠袋(不含油漬、湯汁、血水等)。"],"official":"乾淨塑膠袋(不含油漬、湯汁、血水等)。 星期一、五回收","collection":{"text":"星期一、五回收","days":[1,5],"recyclable":true}},{"id":"TPE07","bin":"books","item":"平面類／舊書","names":["與其它廢紙分開包紮後攜出","200本以上與各區清潔隊約定時間收受"],"category":"平面類／舊書","instructions":["與其它廢紙分開包紮後攜出；200本以上與各區清潔隊約定時間收受。"],"official":"與其它廢紙分開包紮後攜出；200本以上與各區清潔隊約定時間收受。 星期一、五回收","collection":{"text":"星期一、五回收","days":[1,5],"recyclable":true}},{"id":"TPE08","bin":"notrecyclable","item":"平面類／不可回收","names":["地毯","踏墊","浴巾","毛巾","帽子","棉被","枕頭","床單","床罩","內褲","布料","含碎布","襪子","窗簾","桌布","圍裙及泡水","髒污","破舊","發臭等不具回收價值之舊衣","塑膠光面廢紙","上膜","複寫紙","護具及離心紙","貼紙底襯","衛生紙","棉","紙尿褲","片","照片紙","沾油漬","湯汁","血水等塑膠袋","複合材質塑膠袋","餅乾","零食之包裝袋"],"category":"平面類／不可回收","instructions":["地毯、踏墊、浴巾、毛巾、帽子、棉被、枕頭、床單、床罩、內褲、布料(含碎布)、襪子、窗簾、桌布、圍裙及泡水、髒污、破舊、發臭等不具回收價值之舊衣。塑膠光面廢紙(上膜)、複寫紙、護具及離心紙(貼紙底襯)、衛生紙(棉)、紙尿褲(片)、照片紙。沾油漬、湯汁、血水等塑膠袋、複合材質塑膠袋(餅乾、零食之包裝袋)。"],"official":"地毯、踏墊、浴巾、毛巾、帽子、棉被、枕頭、床單、床罩、內褲、布料(含碎布)、襪子、窗簾、桌布、圍裙及泡水、髒污、破舊、發臭等不具回收價值之舊衣。塑膠光面廢紙(上膜)、複寫紙、護具及離心紙(貼紙底襯)、衛生紙(棉)、紙尿褲(片)、照片紙。沾油漬、湯汁、血水等塑膠袋、複合材質塑膠袋(餅乾、零食之包裝袋)。 不可回收","collection":{"text":"不可回收","days":[],"recyclable":false}},{"id":"TPE09","bin":"hazard","item":"其他類／照明燈管、電池、廢油類","names":["各式燈管","冷陰極燈","感應式螢光燈","其他含汞燈","各式燈泡","HID燈","乾電池","行動電源","環境衛生用藥廢容器","光碟片","水銀體溫計","潤滑油","食用油","*請確實包裝並分開攜出"],"category":"其他類／照明燈管、電池、廢油類","instructions":["各式燈管(冷陰極燈、感應式螢光燈、其他含汞燈)，各式燈泡、HID燈、乾電池、行動電源、環境衛生用藥廢容器、光碟片、水銀體溫計、潤滑油、食用油。*請確實包裝並分開攜出。"],"official":"各式燈管(冷陰極燈、感應式螢光燈、其他含汞燈)，各式燈泡、HID燈、乾電池、行動電源、環境衛生用藥廢容器、光碟片、水銀體溫計、潤滑油、食用油。*請確實包裝並分開攜出。 星期一、二、四、五、六回收","collection":{"text":"星期一、二、四、五、六回收","days":[1,2,4,5,6],"recyclable":true}},{"id":"TPE10","bin":"food","item":"其他類／廚餘類","names":["果皮","食材外殼","果核","花材","樹葉","茶渣","咖啡渣","肉類","內臟","蔬菜","水果","冷凍食品及調味料","備註：椰子殼","榴槤殼請勿混在廚餘內","另收集後交回收車"],"category":"其他類／廚餘類","instructions":["果皮、食材外殼、果核、花材、樹葉、茶渣、咖啡渣、肉類、內臟、蔬菜、水果、冷凍食品及調味料。備註：椰子殼、榴槤殼請勿混在廚餘內，另收集後交回收車。"],"official":"果皮、食材外殼、果核、花材、樹葉、茶渣、咖啡渣、肉類、內臟、蔬菜、水果、冷凍食品及調味料。備註：椰子殼、榴槤殼請勿混在廚餘內，另收集後交回收車。 星期一、二、四、五、六回收","collection":{"text":"星期一、二、四、五、六回收","days":[1,2,4,5,6],"recyclable":true}},{"id":"TPE11","bin":"bulky","item":"大型家具、家電暨四機類／大型家具、家電暨四機類","names":["抽油煙機","彈簧床墊","床組","手推車","腳踏車","電風扇","瓦斯爐","大型飲水機","沙發","桌椅","櫥櫃","電視機","電冰箱","洗衣機","冷氣機"],"category":"大型家具、家電暨四機類／大型家具、家電暨四機類","instructions":["抽油煙機、彈簧床墊、床組、手推車、腳踏車、電風扇、瓦斯爐、大型飲水機、沙發、桌椅、櫥櫃、電視機、電冰箱、洗衣機、冷氣機。"],"official":"抽油煙機、彈簧床墊、床組、手推車、腳踏車、電風扇、瓦斯爐、大型飲水機、沙發、桌椅、櫥櫃、電視機、電冰箱、洗衣機、冷氣機。 星期一、二、四、五、六回收","collection":{"text":"星期一、二、四、五、六回收","days":[1,2,4,5,6],"recyclable":true}}]}
+{
+ "city": "taipei",
+ "name": "臺北市 Taipei, Taiwan",
+ "language": "zh",
+ "source": {
+  "publisher": "臺北市政府環境保護局 Taipei City Government, Department of Environmental Protection",
+  "title": "臺北市資源回收分類方式",
+  "url": "https://data.gov.tw/dataset/121240",
+  "license": "政府資料開放授權條款－第1版 Open Government Data License, version 1.0",
+  "licenseUrl": "https://data.gov.tw/license",
+  "dataVersion": "2026-11-26 (data.gov.tw modifiedDate)",
+  "retrievedOn": "2026-12-06",
+  "rawFile": "data/raw/taipei_raw.csv",
+  "rawSha256": "71d2a7bc17d71d2611a1274656f3bbb5a96339bb4b697ccfc8eddee06d850c04"
+ },
+ "whenUnsure": {
+  "text": "本資料集沒有收錄這個品項。請向臺北市政府環境保護局查詢。 This item is not in the City data set; ask the Taipei Department of Environmental Protection.",
+  "url": "https://data.gov.tw/dataset/121240",
+  "note": "Our wording; the data set itself gives no instruction for unlisted items."
+ },
+ "bins": [
+  {
+   "id": "general",
+   "label": "一般類資源物 (General recyclables)",
+   "color": "#1d6fd6",
+   "icon": "recycle",
+   "hint": "立體類"
+  },
+  {
+   "id": "foam",
+   "label": "乾淨保麗龍類 (Clean foam)",
+   "color": "#0b7285",
+   "icon": "recycle",
+   "hint": "立體類"
+  },
+  {
+   "id": "notrecyclable",
+   "label": "不可回收 (Not recyclable)",
+   "color": "#3a3f47",
+   "icon": "trash",
+   "hint": "平面類"
+  },
+  {
+   "id": "clothes",
+   "label": "乾淨舊衣類 (Clean used clothes)",
+   "color": "#a5712e",
+   "icon": "recycle",
+   "hint": "平面類"
+  },
+  {
+   "id": "paper",
+   "label": "廢紙類 (Paper)",
+   "color": "#2b6cb0",
+   "icon": "recycle",
+   "hint": "平面類"
+  },
+  {
+   "id": "bags",
+   "label": "塑膠袋類 (Plastic bags)",
+   "color": "#364fc7",
+   "icon": "recycle",
+   "hint": "平面類"
+  },
+  {
+   "id": "books",
+   "label": "舊書 (Used books)",
+   "color": "#862e9c",
+   "icon": "recycle",
+   "hint": "平面類"
+  },
+  {
+   "id": "hazard",
+   "label": "照明燈管、電池、廢油類 (Lamps, batteries, waste oil)",
+   "color": "#d9480f",
+   "icon": "alert",
+   "hint": "其他類"
+  },
+  {
+   "id": "food",
+   "label": "廚餘類 (Food waste)",
+   "color": "#2f9e44",
+   "icon": "leaf",
+   "hint": "其他類"
+  },
+  {
+   "id": "bulky",
+   "label": "大型家具、家電暨四機類 (Furniture and large appliances)",
+   "color": "#868e96",
+   "icon": "box",
+   "hint": "大型家具、家電暨四機類"
+  }
+ ],
+ "binPhrases": {},
+ "ruleCount": 11,
+ "rules": [
+  {
+   "id": "TPE01",
+   "bin": "general",
+   "item": "立體類／一般類資源物",
+   "names": [
+    "各類瓶罐",
+    "容器",
+    "餐盒",
+    "手機",
+    "吹風機",
+    "檯燈",
+    "電話",
+    "傳真機",
+    "錄放影機",
+    "隨身碟",
+    "吸塵器",
+    "手提式收錄音機",
+    "捕蚊燈",
+    "電蚊拍",
+    "電子遊樂器",
+    "塑膠外殼燈具",
+    "電腦主機",
+    "螢幕",
+    "滑鼠",
+    "鍵盤",
+    "印表機",
+    "掃描機",
+    "平板電腦",
+    "外接硬碟",
+    "廢塑膠",
+    "廢金屬",
+    "壓克力",
+    "塑膠軟管",
+    "馬桶蓋",
+    "廢輪胎",
+    "錄音",
+    "影",
+    "帶",
+    "請抽除磁帶"
+   ],
+   "category": "立體類／一般類資源物",
+   "instructions": [
+    "各類瓶罐、容器、餐盒、手機、吹風機、檯燈、電話、傳真機、錄放影機、隨身碟、吸塵器、手提式收錄音機、捕蚊燈、電蚊拍、電子遊樂器、塑膠外殼燈具、電腦主機、螢幕、滑鼠、鍵盤、印表機、掃描機、平板電腦、外接硬碟、廢塑膠、廢金屬、壓克力、塑膠軟管、馬桶蓋、廢輪胎、錄音(影)帶(請抽除磁帶)。"
+   ],
+   "official": "各類瓶罐、容器、餐盒、手機、吹風機、檯燈、電話、傳真機、錄放影機、隨身碟、吸塵器、手提式收錄音機、捕蚊燈、電蚊拍、電子遊樂器、塑膠外殼燈具、電腦主機、螢幕、滑鼠、鍵盤、印表機、掃描機、平板電腦、外接硬碟、廢塑膠、廢金屬、壓克力、塑膠軟管、馬桶蓋、廢輪胎、錄音(影)帶(請抽除磁帶)。 星期二、四、六回收",
+   "collection": {
+    "text": "星期二、四、六回收",
+    "days": [
+     2,
+     4,
+     6
+    ],
+    "recyclable": true
+   },
+   "gloss": "General recyclables (3D items): bottles and cans, containers, takeout boxes, phones, hair dryers, lamps, telephones, fax machines, video recorders, USB drives, vacuum cleaners, portable radio recorders, mosquito-killing lamps, electric mosquito swatters, game consoles, lamps with plastic housings, computer cases, monitors, mice, keyboards, printers, scanners, tablets, external hard drives, waste plastic, waste metal, acrylic, plastic hoses, toilet seats, waste tires, audio and video tapes (take out the tape). Collected on Tuesday, Thursday and Saturday."
+  },
+  {
+   "id": "TPE02",
+   "bin": "foam",
+   "item": "立體類／乾淨保麗龍類",
+   "names": [
+    "保麗龍餐具類",
+    "工業用保麗龍",
+    "緩衝材",
+    "包水果的網狀塑膠材質"
+   ],
+   "category": "立體類／乾淨保麗龍類",
+   "instructions": [
+    "保麗龍餐具類、工業用保麗龍(緩衝材)、包水果的網狀塑膠材質。"
+   ],
+   "official": "保麗龍餐具類、工業用保麗龍(緩衝材)、包水果的網狀塑膠材質。 星期二、四、六回收",
+   "collection": {
+    "text": "星期二、四、六回收",
+    "days": [
+     2,
+     4,
+     6
+    ],
+    "recyclable": true
+   },
+   "gloss": "Clean foam: foam tableware, industrial foam (cushioning), plastic netting that wraps fruit. Collected on Tuesday, Thursday and Saturday."
+  },
+  {
+   "id": "TPE03",
+   "bin": "notrecyclable",
+   "item": "立體類／不可回收",
+   "names": [
+    "布偶",
+    "絨毛玩具",
+    "腳踏墊",
+    "泡棉",
+    "填充材質",
+    "海棉",
+    "各種鞋類",
+    "白板",
+    "各種球類",
+    "木片餐盒",
+    "輪胎內胎",
+    "機車車殼及座墊"
+   ],
+   "category": "立體類／不可回收",
+   "instructions": [
+    "布偶、絨毛玩具、腳踏墊、泡棉(填充材質、海棉)、各種鞋類、白板、各種球類、木片餐盒、輪胎內胎、機車車殼及座墊。"
+   ],
+   "official": "布偶、絨毛玩具、腳踏墊、泡棉(填充材質、海棉)、各種鞋類、白板、各種球類、木片餐盒、輪胎內胎、機車車殼及座墊。 不可回收",
+   "collection": {
+    "text": "不可回收",
+    "days": [],
+    "recyclable": false
+   },
+   "gloss": "Not recyclable: stuffed and plush toys, foot mats, foam padding (filling, sponge), all kinds of shoes, whiteboards, all kinds of balls, wooden-chip meal boxes, inner tubes, motorcycle shells and seat cushions."
+  },
+  {
+   "id": "TPE04",
+   "bin": "clothes",
+   "item": "平面類／乾淨舊衣類",
+   "names": [
+    "各種乾淨舊衣類",
+    "含乾淨且彈性完整的女性內衣"
+   ],
+   "category": "平面類／乾淨舊衣類",
+   "instructions": [
+    "各種乾淨舊衣類(含乾淨且彈性完整的女性內衣)。"
+   ],
+   "official": "各種乾淨舊衣類(含乾淨且彈性完整的女性內衣)。 星期一、五回收",
+   "collection": {
+    "text": "星期一、五回收",
+    "days": [
+     1,
+     5
+    ],
+    "recyclable": true
+   },
+   "gloss": "Clean used clothes, including clean women's underwear with intact elastic. Collected on Monday and Friday."
+  },
+  {
+   "id": "TPE05",
+   "bin": "paper",
+   "item": "平面類／廢紙類",
+   "names": [
+    "各種可攤平之純紙漿成品",
+    "如報紙",
+    "影印紙",
+    "雜誌",
+    "紙袋",
+    "再生紙等"
+   ],
+   "category": "平面類／廢紙類",
+   "instructions": [
+    "各種可攤平之純紙漿成品，如報紙、影印紙、雜誌、紙袋、再生紙等。"
+   ],
+   "official": "各種可攤平之純紙漿成品，如報紙、影印紙、雜誌、紙袋、再生紙等。 星期一、五回收",
+   "collection": {
+    "text": "星期一、五回收",
+    "days": [
+     1,
+     5
+    ],
+    "recyclable": true
+   },
+   "gloss": "Paper: pure-pulp paper products that can be flattened, such as newspaper, copy paper, magazines, paper bags and recycled paper. Collected on Monday and Friday."
+  },
+  {
+   "id": "TPE06",
+   "bin": "bags",
+   "item": "平面類／塑膠袋類",
+   "names": [
+    "乾淨塑膠袋",
+    "不含油漬",
+    "湯汁",
+    "血水等"
+   ],
+   "category": "平面類／塑膠袋類",
+   "instructions": [
+    "乾淨塑膠袋(不含油漬、湯汁、血水等)。"
+   ],
+   "official": "乾淨塑膠袋(不含油漬、湯汁、血水等)。 星期一、五回收",
+   "collection": {
+    "text": "星期一、五回收",
+    "days": [
+     1,
+     5
+    ],
+    "recyclable": true
+   },
+   "gloss": "Plastic bags: clean plastic bags, with no oil, soup or blood on them. Collected on Monday and Friday."
+  },
+  {
+   "id": "TPE07",
+   "bin": "books",
+   "item": "平面類／舊書",
+   "names": [
+    "與其它廢紙分開包紮後攜出",
+    "200本以上與各區清潔隊約定時間收受"
+   ],
+   "category": "平面類／舊書",
+   "instructions": [
+    "與其它廢紙分開包紮後攜出；200本以上與各區清潔隊約定時間收受。"
+   ],
+   "official": "與其它廢紙分開包紮後攜出；200本以上與各區清潔隊約定時間收受。 星期一、五回收",
+   "collection": {
+    "text": "星期一、五回收",
+    "days": [
+     1,
+     5
+    ],
+    "recyclable": true
+   },
+   "gloss": "Old books: bundle them apart from other paper and bring them out. For 200 books or more, arrange a time with the district cleaning squad. Collected on Monday and Friday."
+  },
+  {
+   "id": "TPE08",
+   "bin": "notrecyclable",
+   "item": "平面類／不可回收",
+   "names": [
+    "地毯",
+    "踏墊",
+    "浴巾",
+    "毛巾",
+    "帽子",
+    "棉被",
+    "枕頭",
+    "床單",
+    "床罩",
+    "內褲",
+    "布料",
+    "含碎布",
+    "襪子",
+    "窗簾",
+    "桌布",
+    "圍裙及泡水",
+    "髒污",
+    "破舊",
+    "發臭等不具回收價值之舊衣",
+    "塑膠光面廢紙",
+    "上膜",
+    "複寫紙",
+    "護具及離心紙",
+    "貼紙底襯",
+    "衛生紙",
+    "棉",
+    "紙尿褲",
+    "片",
+    "照片紙",
+    "沾油漬",
+    "湯汁",
+    "血水等塑膠袋",
+    "複合材質塑膠袋",
+    "餅乾",
+    "零食之包裝袋"
+   ],
+   "category": "平面類／不可回收",
+   "instructions": [
+    "地毯、踏墊、浴巾、毛巾、帽子、棉被、枕頭、床單、床罩、內褲、布料(含碎布)、襪子、窗簾、桌布、圍裙及泡水、髒污、破舊、發臭等不具回收價值之舊衣。塑膠光面廢紙(上膜)、複寫紙、護具及離心紙(貼紙底襯)、衛生紙(棉)、紙尿褲(片)、照片紙。沾油漬、湯汁、血水等塑膠袋、複合材質塑膠袋(餅乾、零食之包裝袋)。"
+   ],
+   "official": "地毯、踏墊、浴巾、毛巾、帽子、棉被、枕頭、床單、床罩、內褲、布料(含碎布)、襪子、窗簾、桌布、圍裙及泡水、髒污、破舊、發臭等不具回收價值之舊衣。塑膠光面廢紙(上膜)、複寫紙、護具及離心紙(貼紙底襯)、衛生紙(棉)、紙尿褲(片)、照片紙。沾油漬、湯汁、血水等塑膠袋、複合材質塑膠袋(餅乾、零食之包裝袋)。 不可回收",
+   "collection": {
+    "text": "不可回收",
+    "days": [],
+    "recyclable": false
+   },
+   "gloss": "Not recyclable: carpets, mats, bath towels, towels, hats, quilts, pillows, bed sheets, bed covers, underwear, fabric (including scraps), socks, curtains, tablecloths, aprons, and old clothes that are soaked, dirty, worn or smelly. Glossy plastic-coated paper, carbon paper, protective gear, release-liner paper (sticker backing), tissue paper, diapers, photo paper. Plastic bags with oil, soup or blood on them, and composite plastic bags (biscuit and snack wrappers)."
+  },
+  {
+   "id": "TPE09",
+   "bin": "hazard",
+   "item": "其他類／照明燈管、電池、廢油類",
+   "names": [
+    "各式燈管",
+    "冷陰極燈",
+    "感應式螢光燈",
+    "其他含汞燈",
+    "各式燈泡",
+    "HID燈",
+    "乾電池",
+    "行動電源",
+    "環境衛生用藥廢容器",
+    "光碟片",
+    "水銀體溫計",
+    "潤滑油",
+    "食用油",
+    "*請確實包裝並分開攜出"
+   ],
+   "category": "其他類／照明燈管、電池、廢油類",
+   "instructions": [
+    "各式燈管(冷陰極燈、感應式螢光燈、其他含汞燈)，各式燈泡、HID燈、乾電池、行動電源、環境衛生用藥廢容器、光碟片、水銀體溫計、潤滑油、食用油。*請確實包裝並分開攜出。"
+   ],
+   "official": "各式燈管(冷陰極燈、感應式螢光燈、其他含汞燈)，各式燈泡、HID燈、乾電池、行動電源、環境衛生用藥廢容器、光碟片、水銀體溫計、潤滑油、食用油。*請確實包裝並分開攜出。 星期一、二、四、五、六回收",
+   "collection": {
+    "text": "星期一、二、四、五、六回收",
+    "days": [
+     1,
+     2,
+     4,
+     5,
+     6
+    ],
+    "recyclable": true
+   },
+   "gloss": "Hazardous and special items: all kinds of lamp tubes (cold cathode, induction fluorescent, other mercury-containing lamps), all kinds of bulbs, HID lamps, dry batteries, power banks, empty containers of public-health pesticides, discs, mercury thermometers, lubricating oil, cooking oil. Pack them securely and bring them out separately. Collected on Monday, Tuesday, Thursday, Friday and Saturday."
+  },
+  {
+   "id": "TPE10",
+   "bin": "food",
+   "item": "其他類／廚餘類",
+   "names": [
+    "果皮",
+    "食材外殼",
+    "果核",
+    "花材",
+    "樹葉",
+    "茶渣",
+    "咖啡渣",
+    "肉類",
+    "內臟",
+    "蔬菜",
+    "水果",
+    "冷凍食品及調味料",
+    "備註：椰子殼",
+    "榴槤殼請勿混在廚餘內",
+    "另收集後交回收車"
+   ],
+   "category": "其他類／廚餘類",
+   "instructions": [
+    "果皮、食材外殼、果核、花材、樹葉、茶渣、咖啡渣、肉類、內臟、蔬菜、水果、冷凍食品及調味料。備註：椰子殼、榴槤殼請勿混在廚餘內，另收集後交回收車。"
+   ],
+   "official": "果皮、食材外殼、果核、花材、樹葉、茶渣、咖啡渣、肉類、內臟、蔬菜、水果、冷凍食品及調味料。備註：椰子殼、榴槤殼請勿混在廚餘內，另收集後交回收車。 星期一、二、四、五、六回收",
+   "collection": {
+    "text": "星期一、二、四、五、六回收",
+    "days": [
+     1,
+     2,
+     4,
+     5,
+     6
+    ],
+    "recyclable": true
+   },
+   "gloss": "Food waste: fruit peel, food shells, fruit pits, flower material, leaves, tea grounds, coffee grounds, meat, offal, vegetables, fruit, frozen food and seasonings. Note: do not mix coconut or durian shells into food waste; give them separately to the recycling truck. Collected on Monday, Tuesday, Thursday, Friday and Saturday."
+  },
+  {
+   "id": "TPE11",
+   "bin": "bulky",
+   "item": "大型家具、家電暨四機類／大型家具、家電暨四機類",
+   "names": [
+    "抽油煙機",
+    "彈簧床墊",
+    "床組",
+    "手推車",
+    "腳踏車",
+    "電風扇",
+    "瓦斯爐",
+    "大型飲水機",
+    "沙發",
+    "桌椅",
+    "櫥櫃",
+    "電視機",
+    "電冰箱",
+    "洗衣機",
+    "冷氣機"
+   ],
+   "category": "大型家具、家電暨四機類／大型家具、家電暨四機類",
+   "instructions": [
+    "抽油煙機、彈簧床墊、床組、手推車、腳踏車、電風扇、瓦斯爐、大型飲水機、沙發、桌椅、櫥櫃、電視機、電冰箱、洗衣機、冷氣機。"
+   ],
+   "official": "抽油煙機、彈簧床墊、床組、手推車、腳踏車、電風扇、瓦斯爐、大型飲水機、沙發、桌椅、櫥櫃、電視機、電冰箱、洗衣機、冷氣機。 星期一、二、四、五、六回收",
+   "collection": {
+    "text": "星期一、二、四、五、六回收",
+    "days": [
+     1,
+     2,
+     4,
+     5,
+     6
+    ],
+    "recyclable": true
+   },
+   "gloss": "Large furniture, appliances and the four machines: range hoods, spring mattresses, bed sets, hand carts, bicycles, electric fans, gas stoves, large water dispensers, sofas, tables and chairs, cabinets, televisions, refrigerators, washing machines, air conditioners. Collected on Monday, Tuesday, Thursday, Friday and Saturday."
+  }
+ ]
+}

@@ -39,10 +39,13 @@ async function init() {
   const sel = $('#city');
   for (const c of cities) sel.append(el('option', { value: c.id }, c.name));
   sel.value = cities.some((c) => c.id === city) ? city : cities[0].id; city = sel.value;
-  sel.addEventListener('change', () => { city = sel.value; localStorage.setItem('sortsure.city', city); resetAsk(); $('#binResults').replaceChildren(); renderCityNote(); renderExamples(); renderBinRows(); });
+  sel.addEventListener('change', () => { city = sel.value; localStorage.setItem('sortsure.city', city); resetAsk(); $('#text').value = ''; $('#results').replaceChildren(); $('#binResults').replaceChildren(); renderCityNote(); renderExamples(); renderBinRows(); });
   renderCityNote(); renderBinRows();
   const st = await api('/api/status');
-  $('#status').textContent = st.live ? `Live AI is on. Free daily allowance used so far: ${Math.round((st.neuronsToday / st.cap) * 100)}%.` : 'The free AI allowance for today is used up. The examples still work. It resets at 08:00 Taiwan time.';
+  // Plenty left: say nothing. Nearly used up: one plain hint. Used up: a clear notice at the top that points to what still works.
+  const note = $('#notice');
+  if (!st.live) showNotice(FULL_MESSAGE);
+  else if (st.neuronsToday >= st.cap * 0.9) { note.replaceChildren(el('span', {}, 'The AI checks for today are almost used up. The saved examples below and the '), el('a', { href: '/eval.html' }, 'Results page'), el('span', {}, ' always work.')); note.hidden = false; }
   window.__examples = await api('/api/examples');
   renderExamples();
 }
@@ -54,8 +57,15 @@ function renderCityNote() {
 }
 
 function renderExamples() {
-  const list = (window.__examples ?? []).filter((e) => e.city === city);
-  $('#exampleList').replaceChildren(...list.map((e) => el('button', { type: 'button', onclick: () => showExample(e) }, e.label)));
+  const all = (window.__examples ?? []).filter((e) => e.city === city);
+  $('#exampleList').replaceChildren(...all.filter((e) => e.kind !== 'bincheck').map((e) => el('button', { type: 'button', onclick: () => showExample(e) }, e.label)));
+  // Saved bin checks: fill the list with the items and show the recorded result, without calling the AI.
+  $('#binExampleList').replaceChildren(...all.filter((e) => e.kind === 'bincheck').map((e) => el('button', { type: 'button', onclick: () => {
+    renderBinRows();
+    [...document.querySelectorAll('.binrow')].forEach((row, i) => { const it = e.items[i]; if (!it) return; row.querySelector('input').value = it.text; row.querySelector('select').value = it.bin; });
+    showBin(e.response, e.items);
+    $('#binResults').prepend(el('p', { class: 'muted small' }, 'This is a saved answer from a real run, shown without calling the AI.'));
+  } }, e.label)));
 }
 
 function showExample(e) {
@@ -83,6 +93,13 @@ async function shrink(file) {
 // ---- ask ----
 $('#askForm').addEventListener('submit', (ev) => { ev.preventDefault(); resetAsk(); lastText = $('#text').value.trim(); run(); });
 
+const FULL_MESSAGE = "Today's live demo allowance is full. The saved examples on the Check an item tab are real answers. Live checks start again at 08:00 Taiwan time (00:00 UTC).";
+function showNotice(text) {
+  const note = $('#notice');
+  note.replaceChildren(el('span', {}, text), ' ', el('a', { href: '/eval.html' }, 'See the test results'), el('span', {}, '.'));
+  note.hidden = false;
+}
+
 async function run() {
   if (!lastText && !imageDataUrl) { $('#text').focus(); return; }
   $('#busy').hidden = false; $('#go').disabled = true; $('#question').hidden = true;
@@ -97,7 +114,13 @@ function show(r) {
   if (r.status === 'ask') { lastObservation = r.observation; askQuestion(r.question, $('#question'), (v) => { answers[r.question.id] = v; run(); }); return; }
   $('#question').hidden = true;
   if (r.status === 'done') { lastObservation = null; answers = {}; $('#results').replaceChildren(...(r.results.length ? r.results.map(card) : [el('p', {}, r.note ?? 'Nothing to sort.')])); return; }
-  $('#results').replaceChildren(el('p', { class: r.status === 'quota' ? 'muted' : 'bad' }, r.message ?? r.error ?? 'Something went wrong.'));
+  if (r.status === 'quota') {
+    showNotice(r.message ?? FULL_MESSAGE);
+    const closest = r.closest ?? [];
+    $('#results').replaceChildren(...(closest.length ? [el('h3', {}, "Closest entries in the City's list"), el('p', { class: 'muted small' }, 'Found by plain word matching, without the AI. These are entries to read, not a checked answer: the wording may depend on a condition.'), ...closest.map(closestCard)] : []));
+    if (closest.length) return;
+    $('#exampleList').scrollIntoView({ behavior: 'smooth', block: 'center' }); return; }
+    $('#results').replaceChildren(el('p', { class: 'bad' }, r.message ?? r.error ?? 'Something went wrong.'));
 }
 
 function askQuestion(q, box, onAnswer) {
@@ -115,6 +138,16 @@ function highlight(text, quote) {
 }
 
 const DAYS = ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun'];
+// A check on the item itself ("item is yes") says nothing a person can use; only checks on a named detail are shown.
+const shownChecks = (x) => (x.considered ?? []).filter((c) => c.fact && !/^(the )?(item|object|thing)$/i.test(c.fact));
+
+function closestCard(x) {
+  return el('article', { class: 'card' },
+    el('div', { class: 'head', style: `background:${x.bin.color}` }, icon(x.bin.icon), el('div', {}, el('div', { class: 'which' }, x.item), el('div', { class: 'bin' }, x.bin.label))),
+    el('div', { class: 'body' }, el('ol', {}, x.steps.map((s) => el('li', {}, s))),
+      el('p', { class: 'src' }, `Rule ${x.ruleId} - `, el('a', { href: x.source.url, target: '_blank', rel: 'noopener' }, x.source.publisher.split(' ')[0] === 'City' ? 'City of Toronto' : x.source.title), `, ${x.source.license}.`)));
+}
+
 function card(x) {
   if (x.status !== 'verified') {
     const u = x.whenUnsure;
@@ -129,8 +162,9 @@ function card(x) {
   return el('article', { class: 'card' },
     el('div', { class: 'head', style: `background:${color}` }, icon(x.bin.icon), el('div', {}, el('div', { class: 'which' }, x.component), el('div', { class: 'bin' }, x.bin.label), x.bin.hint ? el('div', { class: 'which' }, x.bin.hint) : '')),
     el('div', { class: 'body' },
-      (x.considered ?? []).length ? el('p', { class: 'small muted' }, 'Checked: ', x.considered.map((c) => `"${c.fact}" is ${c.value ? 'yes' : 'no'}${c.applies ? ', so this rule applies' : ', so this rule does not apply'}`).join('; '), '.') : '',
+      shownChecks(x).length ? el('p', { class: 'small muted' }, 'Checked: ', shownChecks(x).map((c) => `"${c.fact}" is ${c.value ? 'yes' : 'no'}${c.applies ? ', so this rule applies' : ', so this rule does not apply'}`).join('; '), '.') : '',
       el('h3', {}, 'What to do'), el('ol', {}, x.steps.map((s) => el('li', {}, s))),
+      x.gloss ? el('p', { class: 'small muted' }, 'In English (our translation): ', x.gloss) : '',
       x.otherParts.length ? [el('h3', {}, 'Other parts'), el('p', {}, x.otherParts.join(' '))] : '',
       x.collection?.recyclable ? [el('h3', {}, 'Collection days'), el('div', { class: 'days' }, DAYS.map((d, i) => el('span', { class: x.collection.days.includes(i + 1) ? 'on' : '' }, d)))] : '',
       el('h3', {}, 'The city\'s own wording'),
@@ -159,6 +193,7 @@ async function runBin() {
     const r = await api('/api/bincheck', { city, items, answers: binQuestionAnswers, observations: binObservations });
     if (r.status === 'ask') { binObservations = r.observations; askQuestion(r.question, $('#binQuestion'), (v) => { binQuestionAnswers[r.question.id] = v; runBin(); }); }
     else if (r.status === 'done') showBin(r, items);
+    else if (r.status === 'quota') { $('#binResults').replaceChildren(); showNotice(r.message ?? FULL_MESSAGE); window.scrollTo({ top: 0, behavior: 'smooth' }); }
     else $('#binResults').replaceChildren(el('p', { class: 'bad' }, r.message ?? r.error ?? 'Something went wrong.'));
   } finally { $('#binBusy').hidden = true; }
 }

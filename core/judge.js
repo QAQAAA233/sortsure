@@ -119,6 +119,7 @@ function shown(rs, component, outcome, proposal, attempts, facts) {
     rule: { id: rule.id, item: rule.item, category: rule.category },
     quote: proposal.quote,
     steps: rule.instructions,        // official wording, copied by code, not written by the model
+    gloss: rule.gloss ?? null,       // our English reading of a non-English rule (data/taipei_gloss.json); shown under the official wording
     otherParts: otherPart,
     collection: rule.collection ?? null,
     because: branches.length ? branches.map((b) => b.sentence) : [],

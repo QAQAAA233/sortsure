@@ -1,0 +1,12 @@
+[
+ { "id": "fb_toronto", "steps": [
+   {"click": "#exampleList button:nth-child(1)", "pause": 6000},
+   {"click": "#exampleList button:nth-child(2)", "pause": 9000},
+   {"scroll": 500, "pause": 6000}
+ ]},
+ { "id": "fb_taipei", "steps": [
+   {"select": ["#city", "taipei"], "pause": 2500},
+   {"click": "#exampleList button:nth-child(2)", "pause": 9000},
+   {"click": "#exampleList button:nth-child(1)", "pause": 9000}
+ ]}
+]

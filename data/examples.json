@@ -352,7 +352,8 @@
       "rule exists",
       "quote is word for word",
       "bin matches the rule and the facts"
-     ]
+     ],
+     "gloss": "Hazardous and special items: all kinds of lamp tubes (cold cathode, induction fluorescent, other mercury-containing lamps), all kinds of bulbs, HID lamps, dry batteries, power banks, empty containers of public-health pesticides, discs, mercury thermometers, lubricating oil, cooking oil. Pack them securely and bring them out separately. Collected on Monday, Tuesday, Thursday, Friday and Saturday."
     }
    ]
   }
@@ -416,7 +417,8 @@
       "rule exists",
       "quote is word for word",
       "bin matches the rule and the facts"
-     ]
+     ],
+     "gloss": "Clean foam: foam tableware, industrial foam (cushioning), plastic netting that wraps fruit. Collected on Tuesday, Thursday and Saturday."
     }
    ]
   }
@@ -482,6 +484,373 @@
       "rule exists",
       "quote is word for word",
       "bin matches the rule and the facts"
+     ],
+     "gloss": "Food waste: fruit peel, food shells, fruit pits, flower material, leaves, tea grounds, coffee grounds, meat, offal, vegetables, fruit, frozen food and seasonings. Note: do not mix coconut or durian shells into food waste; give them separately to the recycling truck. Collected on Monday, Tuesday, Thursday, Friday and Saturday."
+    }
+   ]
+  }
+ },
+ {
+  "kind": "photo",
+  "city": "toronto",
+  "label": "Photo of a takeaway cup",
+  "response": {
+   "status": "done",
+   "results": [
+    {
+     "status": "verified",
+     "component": "coffee cup",
+     "bin": {
+      "id": "garbage",
+      "label": "Garbage Bin",
+      "hint": "Garbage",
+      "color": "#3a3f47",
+      "icon": "trash"
+     },
+     "rule": {
+      "id": "A0711",
+      "item": "disposable coffee cup",
+      "category": "Garbage Bin"
+     },
+     "quote": "Place this item in the Garbage Bin.",
+     "steps": [
+      "Place this item in the Garbage Bin.",
+      "Place paper sleeve and non-black plastic lid in the Blue Bin."
+     ],
+     "gloss": null,
+     "otherParts": [
+      "Place paper sleeve and non-black plastic lid in the Blue Bin."
+     ],
+     "collection": null,
+     "because": [],
+     "considered": [],
+     "facts": {
+      "red": true,
+      "patterned": true
+     },
+     "source": {
+      "publisher": "City of Toronto",
+      "title": "Waste Wizard Data from TOwaste App (Waste Wizard lookup table)",
+      "url": "https://open.toronto.ca/dataset/waste-wizard-lookup-table/",
+      "license": "Open Government Licence - Toronto",
+      "licenseUrl": "https://open.toronto.ca/open-data-license/",
+      "dataVersion": "2023-11-27",
+      "retrievedOn": "2026-12-06",
+      "rawFile": "data/raw/toronto_waste_wizard.json",
+      "rawSha256": "4844d448c0cddc92c58531edd1cedf1e72ebd6ae217165873a43f2c9f0806c44"
+     },
+     "attempts": 1,
+     "checks": [
+      "rule exists",
+      "quote is word for word",
+      "bin matches the rule and the facts"
+     ]
+    },
+    {
+     "status": "verified",
+     "component": "lid",
+     "bin": {
+      "id": "blue",
+      "label": "Blue Bin",
+      "hint": "Recycling",
+      "color": "#1d6fd6",
+      "icon": "recycle"
+     },
+     "rule": {
+      "id": "A0049",
+      "item": "plastic coffee cup lid (non-black)",
+      "category": "Blue Bin"
+     },
+     "quote": "Place this clean item in the Blue Bin.",
+     "steps": [
+      "Place any black or compostable plastic in the Garbage Bin.",
+      "Place this clean item in the Blue Bin."
+     ],
+     "gloss": null,
+     "otherParts": [],
+     "collection": null,
+     "because": [],
+     "considered": [
+      {
+       "sentence": "Place any black or compostable plastic in the Garbage Bin.",
+       "applies": false,
+       "fact": "black",
+       "value": false
+      }
+     ],
+     "facts": {
+      "white": true,
+      "black": false
+     },
+     "source": {
+      "publisher": "City of Toronto",
+      "title": "Waste Wizard Data from TOwaste App (Waste Wizard lookup table)",
+      "url": "https://open.toronto.ca/dataset/waste-wizard-lookup-table/",
+      "license": "Open Government Licence - Toronto",
+      "licenseUrl": "https://open.toronto.ca/open-data-license/",
+      "dataVersion": "2023-11-27",
+      "retrievedOn": "2026-12-06",
+      "rawFile": "data/raw/toronto_waste_wizard.json",
+      "rawSha256": "4844d448c0cddc92c58531edd1cedf1e72ebd6ae217165873a43f2c9f0806c44"
+     },
+     "attempts": 3,
+     "checks": [
+      "rule exists",
+      "quote is word for word",
+      "bin matches the rule and the facts"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "kind": "bincheck",
+  "city": "toronto",
+  "label": "Bin with three items",
+  "items": [
+   {
+    "text": "banana peel",
+    "bin": "blue"
+   },
+   {
+    "text": "clean pizza box",
+    "bin": "blue"
+   },
+   {
+    "text": "AA batteries",
+    "bin": "garbage"
+   }
+  ],
+  "response": {
+   "status": "done",
+   "rows": [
+    {
+     "index": 0,
+     "text": "banana peel",
+     "putIn": "blue",
+     "observation": {
+      "components": [
+       {
+        "name": "banana peel",
+        "names": [
+         "banana peel",
+         "organic waste"
+        ],
+        "features": {
+         "banana": true
+        }
+       }
+      ]
+     },
+     "results": [
+      {
+       "status": "verified",
+       "component": "banana peel",
+       "bin": {
+        "id": "green",
+        "label": "Green Bin",
+        "hint": "Organics",
+        "color": "#2f9e44",
+        "icon": "leaf"
+       },
+       "rule": {
+        "id": "A1392",
+        "item": "fruit peels",
+        "category": "Green Bin"
+       },
+       "quote": "Place this item in the Green Bin.",
+       "steps": [
+        "Place this item in the Green Bin."
+       ],
+       "gloss": null,
+       "otherParts": [],
+       "collection": null,
+       "because": [],
+       "considered": [],
+       "facts": {
+        "banana": true
+       },
+       "source": {
+        "publisher": "City of Toronto",
+        "title": "Waste Wizard Data from TOwaste App (Waste Wizard lookup table)",
+        "url": "https://open.toronto.ca/dataset/waste-wizard-lookup-table/",
+        "license": "Open Government Licence - Toronto",
+        "licenseUrl": "https://open.toronto.ca/open-data-license/",
+        "dataVersion": "2023-11-27",
+        "retrievedOn": "2026-12-06",
+        "rawFile": "data/raw/toronto_waste_wizard.json",
+        "rawSha256": "4844d448c0cddc92c58531edd1cedf1e72ebd6ae217165873a43f2c9f0806c44"
+       },
+       "attempts": 1,
+       "checks": [
+        "rule exists",
+        "quote is word for word",
+        "bin matches the rule and the facts"
+       ]
+      }
+     ]
+    },
+    {
+     "index": 1,
+     "text": "clean pizza box",
+     "putIn": "blue",
+     "observation": {
+      "components": [
+       {
+        "name": "pizza box",
+        "names": [
+         "pizza box",
+         "cardboard box"
+        ],
+        "features": {
+         "clean": true
+        }
+       }
+      ]
+     },
+     "results": [
+      {
+       "status": "verified",
+       "component": "pizza box",
+       "bin": {
+        "id": "blue",
+        "label": "Blue Bin",
+        "hint": "Recycling",
+        "color": "#1d6fd6",
+        "icon": "recycle"
+       },
+       "rule": {
+        "id": "A0138",
+        "item": "pizza boxes (unsoiled)",
+        "category": "Blue Bin"
+       },
+       "quote": "Place empty, unsoiled box in the Blue Bin.",
+       "steps": [
+        "Remove any plastic pieces and place those in the Garbage Bin.",
+        "Place empty, unsoiled box in the Blue Bin."
+       ],
+       "gloss": null,
+       "otherParts": [
+        "Remove any plastic pieces and place those in the Garbage Bin."
+       ],
+       "collection": null,
+       "because": [],
+       "considered": [
+        {
+         "sentence": "Remove any plastic pieces and place those in the Garbage Bin.",
+         "applies": true,
+         "fact": "plastic pieces",
+         "value": "unknown"
+        }
+       ],
+       "facts": {
+        "clean": true
+       },
+       "source": {
+        "publisher": "City of Toronto",
+        "title": "Waste Wizard Data from TOwaste App (Waste Wizard lookup table)",
+        "url": "https://open.toronto.ca/dataset/waste-wizard-lookup-table/",
+        "license": "Open Government Licence - Toronto",
+        "licenseUrl": "https://open.toronto.ca/open-data-license/",
+        "dataVersion": "2023-11-27",
+        "retrievedOn": "2026-12-06",
+        "rawFile": "data/raw/toronto_waste_wizard.json",
+        "rawSha256": "4844d448c0cddc92c58531edd1cedf1e72ebd6ae217165873a43f2c9f0806c44"
+       },
+       "attempts": 1,
+       "checks": [
+        "rule exists",
+        "quote is word for word",
+        "bin matches the rule and the facts"
+       ]
+      }
+     ]
+    },
+    {
+     "index": 2,
+     "text": "AA batteries",
+     "putIn": "garbage",
+     "observation": {
+      "components": [
+       {
+        "name": "AA batteries",
+        "names": [
+         "AA batteries",
+         "batteries"
+        ],
+        "features": {
+         "aa": true
+        }
+       }
+      ]
+     },
+     "results": [
+      {
+       "status": "verified",
+       "component": "AA batteries",
+       "bin": {
+        "id": "hhw",
+        "label": "Household Hazardous Waste",
+        "hint": "Take to a drop-off depot",
+        "color": "#d9480f",
+        "icon": "alert"
+       },
+       "rule": {
+        "id": "A1522",
+        "item": "AA battery/batteries",
+        "category": "HHW"
+       },
+       "quote": "Batteries are Household Hazardous Waste (HHW) and MUST NOT be disposed of in the garbage, Blue Bin (recycling) or Green Bin (organics).",
+       "steps": [
+        "Batteries are Household Hazardous Waste (HHW) and MUST NOT be disposed of in the garbage, Blue Bin (recycling) or Green Bin (organics).",
+        "For safe storage, place used batteries back in packaging or cover the positive terminal with tape or place in a clear plastic bag (wrap many batteries together).",
+        "Take batteries to a City Drop-Off Depot or Community Environment Day. For HHW from 10-50 L/kg, you can request a free pickup online or by calling 311."
+       ],
+       "gloss": null,
+       "otherParts": [],
+       "collection": null,
+       "because": [],
+       "considered": [
+        {
+         "sentence": "For safe storage, place used batteries back in packaging or cover the positive terminal with tape or place in a clear plastic bag (wrap many batteries together).",
+         "applies": false,
+         "fact": "packaging",
+         "value": false
+        },
+        {
+         "sentence": "For safe storage, place used batteries back in packaging or cover the positive terminal with tape or place in a clear plastic bag (wrap many batteries together).",
+         "applies": false,
+         "fact": "tape",
+         "value": false
+        },
+        {
+         "sentence": "For safe storage, place used batteries back in packaging or cover the positive terminal with tape or place in a clear plastic bag (wrap many batteries together).",
+         "applies": false,
+         "fact": "clear plastic bag",
+         "value": false
+        }
+       ],
+       "facts": {
+        "aa": true
+       },
+       "source": {
+        "publisher": "City of Toronto",
+        "title": "Waste Wizard Data from TOwaste App (Waste Wizard lookup table)",
+        "url": "https://open.toronto.ca/dataset/waste-wizard-lookup-table/",
+        "license": "Open Government Licence - Toronto",
+        "licenseUrl": "https://open.toronto.ca/open-data-license/",
+        "dataVersion": "2023-11-27",
+        "retrievedOn": "2026-12-06",
+        "rawFile": "data/raw/toronto_waste_wizard.json",
+        "rawSha256": "4844d448c0cddc92c58531edd1cedf1e72ebd6ae217165873a43f2c9f0806c44"
+       },
+       "attempts": 1,
+       "checks": [
+        "rule exists",
+        "quote is word for word",
+        "bin matches the rule and the facts"
+       ]
+      }
      ]
     }
    ]

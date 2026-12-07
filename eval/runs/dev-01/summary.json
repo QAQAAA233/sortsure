@@ -1,10 +1,18 @@
 {
  "generatedFor": "dev-01",
  "questions": 60,
+ "questionsInSet": null,
+ "stopReason": null,
+ "questionFileSha256": null,
+ "codeSha256": null,
  "sortsure": {
   "correct": 28,
   "wrongShown": 0,
-  "noAnswer": 32
+  "noAnswer": 32,
+  "correctAfterQuestion": 0,
+  "stillAsking": 9,
+  "referredToCity": 15,
+  "serviceError": 8
  },
  "alone": {
   "correct": 31,
@@ -16,7 +24,7 @@
   "sortsureSentToCurbside": 0,
   "aloneSentToCurbside": 3
  },
- "retrievalRecallAt12": 54,
+ "retrievalRecallAt16": 54,
  "avgQuestionsAsked": 0.7666666666666667,
  "avgNeurons": 47.09333333333335,
  "avgSeconds": 11.500516666666666,
@@ -26,7 +34,11 @@
    "sortsure": {
     "correct": 1,
     "wrongShown": 0,
-    "noAnswer": 9
+    "noAnswer": 9,
+    "correctAfterQuestion": 0,
+    "stillAsking": 4,
+    "referredToCity": 5,
+    "serviceError": 0
    },
    "alone": {
     "correct": 5,
@@ -42,7 +54,11 @@
    "sortsure": {
     "correct": 7,
     "wrongShown": 0,
-    "noAnswer": 3
+    "noAnswer": 3,
+    "correctAfterQuestion": 0,
+    "stillAsking": 1,
+    "referredToCity": 1,
+    "serviceError": 1
    },
    "alone": {
     "correct": 7,
@@ -58,7 +74,11 @@
    "sortsure": {
     "correct": 2,
     "wrongShown": 0,
-    "noAnswer": 5
+    "noAnswer": 5,
+    "correctAfterQuestion": 0,
+    "stillAsking": 0,
+    "referredToCity": 2,
+    "serviceError": 3
    },
    "alone": {
     "correct": 5,
@@ -74,7 +94,11 @@
    "sortsure": {
     "correct": 11,
     "wrongShown": 0,
-    "noAnswer": 1
+    "noAnswer": 1,
+    "correctAfterQuestion": 0,
+    "stillAsking": 0,
+    "referredToCity": 1,
+    "serviceError": 0
    },
    "alone": {
     "correct": 8,
@@ -90,7 +114,11 @@
    "sortsure": {
     "correct": 0,
     "wrongShown": 0,
-    "noAnswer": 4
+    "noAnswer": 4,
+    "correctAfterQuestion": 0,
+    "stillAsking": 1,
+    "referredToCity": 3,
+    "serviceError": 0
    },
    "alone": {
     "correct": 4,
@@ -106,7 +134,11 @@
    "sortsure": {
     "correct": 1,
     "wrongShown": 0,
-    "noAnswer": 3
+    "noAnswer": 3,
+    "correctAfterQuestion": 0,
+    "stillAsking": 2,
+    "referredToCity": 0,
+    "serviceError": 1
    },
    "alone": {
     "correct": 1,
@@ -122,7 +154,11 @@
    "sortsure": {
     "correct": 2,
     "wrongShown": 0,
-    "noAnswer": 2
+    "noAnswer": 2,
+    "correctAfterQuestion": 0,
+    "stillAsking": 0,
+    "referredToCity": 0,
+    "serviceError": 2
    },
    "alone": {
     "correct": 0,
@@ -138,7 +174,11 @@
    "sortsure": {
     "correct": 4,
     "wrongShown": 0,
-    "noAnswer": 0
+    "noAnswer": 0,
+    "correctAfterQuestion": 0,
+    "stillAsking": 0,
+    "referredToCity": 0,
+    "serviceError": 0
    },
    "alone": {
     "correct": 1,
@@ -154,7 +194,11 @@
    "sortsure": {
     "correct": 0,
     "wrongShown": 0,
-    "noAnswer": 2
+    "noAnswer": 2,
+    "correctAfterQuestion": 0,
+    "stillAsking": 0,
+    "referredToCity": 2,
+    "serviceError": 0
    },
    "alone": {
     "correct": 0,
@@ -170,7 +214,11 @@
    "sortsure": {
     "correct": 0,
     "wrongShown": 0,
-    "noAnswer": 3
+    "noAnswer": 3,
+    "correctAfterQuestion": 0,
+    "stillAsking": 1,
+    "referredToCity": 1,
+    "serviceError": 1
    },
    "alone": {
     "correct": 0,

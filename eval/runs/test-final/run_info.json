@@ -1,0 +1,21 @@
+{
+ "set": "test",
+ "finishedAt": "2026-12-07T00:37:47.874Z",
+ "neuronsThisRun": 7928,
+ "questionFile": "eval/questions_test.json",
+ "questionFileSha256": "442575ccf77abd2a",
+ "codeSha256": {
+  "core/prompts.js": "f2557af1cba32042",
+  "core/judge.js": "cd75b664bdb0c633",
+  "core/verifier.js": "891e3c49099e044d",
+  "core/ruleset.js": "bff2f9a71557de2e",
+  "core/retrieve.js": "539d62cdcc898b35",
+  "core/models.js": "8f198f6f7bcb4dc5"
+ },
+ "model": "@cf/google/gemma-4-26b-a4b-it",
+ "questionsInSet": 300,
+ "stopReason": "daily AI budget reached (8061 of the 8000 allowed neurons used today, shared with the public site)",
+ "questionsAnsweredInTotal": 253,
+ "questionsThisRun": 253,
+ "serviceErrorsSkipped": 22
+}

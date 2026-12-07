@@ -1,6 +1,69 @@
 [
- { "id": "s1_problem", "visual": { "kind": "slide", "file": "slide_problem.png" }, "narration": "Recycling rules change from city to city. In Toronto, a paper coffee cup goes in the garbage, even when it says recyclable. In Taipei, a clean foam takeout box is recycled, but only on Tuesday, Thursday and Saturday. So the right answer depends on where you live." },
- { "id": "s2_demo", "visual": { "kind": "phone", "file": "clip_test_example.webm" }, "narration": "This is SortSure. Test narration for the pipeline only." },
- { "id": "s3_check", "visual": { "kind": "slide", "file": "slide_check.png" }, "narration": "Before an answer appears, plain code checks it. If the AI quotes a sentence the rule does not contain, the check sends it back." },
- { "id": "s4_close", "visual": { "kind": "slide", "file": "slide_close.png" }, "narration": "It runs in any phone browser, needs no account, and keeps no photos." }
+ {
+  "id": "s0_scale",
+  "visual": {
+   "kind": "slide",
+   "file": "slide_scale.png"
+  },
+  "narration": "In Toronto's 2025 audits, 35.4 percent of what went into blue bins was not meant for recycling."
+ },
+ {
+  "id": "s1_problem",
+  "visual": {
+   "kind": "slide",
+   "file": "slide_problem.png"
+  },
+  "narration": "Recycling rules change from city to city. In Toronto, a paper coffee cup goes in the garbage, even when it says recyclable. In Taipei, a clean foam takeout box is recycled, but only on Tuesday, Thursday and Saturday. So the right answer depends on where you live."
+ },
+ {
+  "id": "s2_toronto",
+  "visual": {
+   "kind": "phone",
+   "file": "clip_toronto.webm",
+   "fallback": "clip_fb_toronto.webm"
+  },
+  "narration": "This is SortSure, open in a phone browser. I choose Toronto and tell it what I have: a takeaway coffee cup with a white plastic lid. It names the two parts and looks for each one in the city's rules. The cup goes in the garbage. The lid is different. The city's rule says black or compostable plastic goes in the garbage, so SortSure needs one fact: is the lid black? It reads that from the photo, or asks me. This lid is white, so it goes in the blue bin. Under every answer is the city's own wording, with the sentence it relied on highlighted, and a link to the source."
+ },
+ {
+  "id": "s3_taipei",
+  "visual": {
+   "kind": "phone",
+   "file": "clip_taipei.webm",
+   "fallback": "clip_fb_taipei.webm"
+  },
+  "narration": "Switch to Taipei, and the same kind of question gets Taipei's rule. A clean foam takeout box is recycled, and the card shows the collection days: Tuesday, Thursday and Saturday. A power bank goes with batteries and lamps, on five days of the week."
+ },
+ {
+  "id": "s4_check",
+  "visual": {
+   "kind": "slide",
+   "file": "slide_check.png"
+  },
+  "narration": "Before an answer appears, plain code checks it. The rule has to exist. The quote has to match the city's text word for word. The bin has to be the rule's bin, and every condition needs a fact behind it. Here the AI quoted a sentence the rule does not contain, so the check sent it back with the reason. If nothing passes, SortSure points to the city's own page. It never guesses."
+ },
+ {
+  "id": "s5_numbers",
+  "visual": {
+   "kind": "slide",
+   "file": "slide_numbers.png"
+  },
+  "narration": "{{spoken}}"
+ },
+ {
+  "id": "s6_bincheck",
+  "optional": true,
+  "visual": {
+   "kind": "phone",
+   "file": "clip_bincheck.webm"
+  },
+  "narration": "The bin check takes a list of what is in your bin and marks what is in the wrong place."
+ },
+ {
+  "id": "s7_close",
+  "visual": {
+   "kind": "slide",
+   "file": "slide_close.png"
+  },
+  "narration": "It runs in any phone browser, needs no account, and keeps no photos. Adding a city takes one import script on that city's open data. The code is open, and the links are in the description."
+ }
 ]

@@ -11,34 +11,51 @@
 <nav class="tabs"><a href="/">Check an item</a><a href="/eval.html" style="color:#fff;border-bottom:3px solid #95d5b2">Results</a></nav></header>
 <main>
   <h2>The test</h2>
-  <p id="intro" class="muted">Results appear here after the frozen test run.</p>
+  <p id="intro" class="muted">The full test runs once on a fixed set of Toronto items, with the code as submitted. Its numbers appear on this page when the run is finished.</p>
   <div id="out"></div>
   <h2>How the test is built</h2>
   <ul>
     <li>Items come from the City of Toronto's official list (2,206 items), sampled across every bin, with household hazardous waste and electronics over-represented on purpose.</li>
-    <li>Each official item name was reworded into everyday speech by the AI before the run, so the text is not a copy of the city's list. The wording is saved in <a href="/eval/questions_test.json">questions_test.json</a>.</li>
+    <li>Each official item name was reworded into everyday speech by the AI before the run, so the text is not a copy of the city's list. <span data-needs-results hidden>The wording is saved in <a href="/eval/questions_test.json">questions_test.json</a>.</span></li>
     <li>A bin counts as right when it is the bin the City lists for that item.</li>
     <li>"The same AI on its own" is the same model asked the same thing directly, with no rules and no checks.</li>
     <li>When SortSure asks a yes/no question, a second AI call answers it from the official item name, standing in for the person holding the item.</li>
   </ul>
-  <p><a href="/eval/results.jsonl">Download every result (JSON lines)</a></p>
+  <p data-needs-results hidden><a href="/eval/results.jsonl">Download every result (JSON lines)</a></p>
 </main>
 <script>
-const pct = (a, b) => b ? `${a} of ${b}` : '0';
-fetch('/eval/summary.json').then((r) => r.ok ? r.json() : null).then((s) => {
-  if (!s) return;
-  const n = s.questions; const t = document.getElementById('out');
-  document.getElementById('intro').textContent = `${n} items from Toronto's official list, reworded the way people say them.`;
+const get = (u) => fetch(u).then((r) => (r.ok ? r.json() : null)).catch(() => null);
+const section = (title, sub, s, sent) => {
+  const sc = s.sortsure; const shown = sc.correct + sc.wrongShown; const aloneWrong = s.alone.wrong + s.alone.invalid;
+  const split = sc.stillAsking !== undefined;
   const rows = [
-    ['Right bin shown', s.sortsure.correct, s.alone.correct],
-    ['Wrong bin shown', s.sortsure.wrongShown, s.alone.wrong + s.alone.invalid],
-    ['No answer (SortSure declines instead of guessing)', s.sortsure.noAnswer, 0],
+    ['Right bin shown', sc.correct, s.alone.correct],
+    ['Wrong bin shown', sc.wrongShown, aloneWrong],
+    ...(split
+      ? [['Ended with a yes/no question still open', sc.stillAsking, 'not applicable'], ["Pointed to the City's own page", sc.referredToCity, 'not applicable']].concat(sc.serviceError ? [['Service error', sc.serviceError, 'not applicable']] : [])
+      : [["No answer (pointed to the City's own page)", sc.noAnswer, 'not applicable']]),
   ];
-  const haz = s.hazardous;
-  t.innerHTML = `<table><thead><tr><th></th><th class="num">SortSure</th><th class="num">Same AI on its own</th></tr></thead><tbody>${rows.map((r) => `<tr><td>${r[0]}</td><td class="num">${r[1]}</td><td class="num">${r[2]}</td></tr>`).join('')}</tbody></table>
-  <p class="sum">Of ${haz.questions} hazardous or electronic items (batteries, paint, bulbs, devices), ${haz.sortsureSentToCurbside} were sent to a curbside bin by SortSure and ${haz.aloneSentToCurbside} by the same AI on its own.</p>
-  <p class="muted small">Average per item: ${s.avgQuestionsAsked.toFixed(2)} follow-up questions, ${s.avgSeconds.toFixed(1)} seconds.</p>`;
-});
+  const el = document.createElement('section');
+  el.innerHTML = `<h3>${title}</h3><p class="muted small">${sub}</p><p>${sent.lead}</p><p class="sum">${sent.rateLine}</p>
+  <table><thead><tr><th>${s.questions} items</th><th class="num">SortSure</th><th class="num">Same AI on its own</th></tr></thead><tbody>${rows.map((r) => `<tr><td>${r[0]}</td><td class="num">${r[1]}</td><td class="num">${r[2]}</td></tr>`).join('')}<tr><td><b>Right, among the bins shown</b></td><td class="num"><b>${sc.correct} of ${shown}</b></td><td class="num"><b>${s.alone.correct} of ${s.questions}</b></td></tr></tbody></table>
+  <p class="sum">${sent.hazard}</p>
+  <p class="muted small">${sent.coverage} Average per item: ${s.avgQuestionsAsked.toFixed(2)} follow-up questions, ${s.avgSeconds.toFixed(1)} seconds.</p>`;
+  return el;
+};
+const describe = (m) => `${m.questions} of the ${m.questionsInSet} test items, run on ${m.date} (Taiwan time), code version ${m.codeVersion}.`;
+(async () => {
+  const [s, sent, meta] = await Promise.all([get('/eval/summary.json'), get('/eval/sentences.json'), get('/eval/meta.json')]);
+  if (!s || !sent || !meta) return;
+  const t = document.getElementById('out');
+  t.append(section('Frozen at submission', describe(meta) + ' These numbers do not change.', s, sent));
+  const [xs, xsent, xmeta] = await Promise.all([get('/eval/extended/summary.json'), get('/eval/extended/sentences.json'), get('/eval/extended/meta.json')]);
+  document.getElementById('intro').textContent = xs && xsent && xmeta ? 'Two parts below: the numbers as they stood when SortSure was submitted, and a longer run of the same test.' : 'The numbers as they stood when SortSure was submitted.';
+  if (xs && xsent && xmeta) t.append(section(`Extended run, completed ${xmeta.date}`, describe(xmeta) + ' Same questions, same code version, run on after submission until every item was answered.', xs, xsent));
+  const note = document.createElement('p'); note.className = 'muted small';
+  note.textContent = 'In the test, a second AI call answers the follow-up questions, so ending with a question still open means that AI said it was not sure.';
+  t.append(note);
+  for (const a of document.querySelectorAll('[data-needs-results]')) a.hidden = false;
+})();
 </script>
 </body>
 </html>

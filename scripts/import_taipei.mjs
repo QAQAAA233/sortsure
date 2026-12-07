@@ -48,6 +48,7 @@ const BIN_BY_SUB = {
   '不可回收': { id: 'notrecyclable', label: '不可回收 (Not recyclable)', color: '#3a3f47', icon: 'trash' },
 };
 
+const GLOSS = JSON.parse(readFileSync(new URL('../data/taipei_gloss.json', import.meta.url), 'utf8'));
 const bins = new Map();
 const rules = body.map((r, n) => {
   const sub = r[col['子類別']].trim();
@@ -67,6 +68,7 @@ const rules = body.map((r, n) => {
     instructions: [desc],
     official: `${desc} ${when}`,
     collection: { text: when, days: parseDays(when), recyclable: when !== '不可回收' },
+    gloss: GLOSS[`TPE${String(r[col['序號']]).padStart(2, '0')}`] ?? null,   // our English reading of the rule, shown under the official wording
   };
 });
 

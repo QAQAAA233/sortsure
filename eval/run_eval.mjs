@@ -15,7 +15,7 @@ const arg = (name, def) => { const i = process.argv.indexOf(`--${name}`); return
 const set = arg('set', 'dev');
 const out = path.resolve(arg('out', `eval/runs/${set}-${new Date().toISOString().slice(0, 10)}`));
 const limit = Number(arg('limit', 100000));
-const stopAt = Number(arg('stop-at', 8000));   // evaluation stops here; the public site's cap is 9,000 of the same shared total
+const stopAt = Number(arg('stop-at', 8000));   // evaluation stops here; the public site's normal cap is 9,000 of the same shared total (src/cap.js)
 const siteUrl = process.env.SORTSURE_URL;       // e.g. https://sortsure.<subdomain>.workers.dev (shared daily counter)
 const adminToken = process.env.SORTSURE_ADMIN_TOKEN;
 mkdirSync(out, { recursive: true });
@@ -75,11 +75,13 @@ async function oracle(official, question) {
   return (await baseline.choose(messages)).answer;
 }
 
-let n = 0;
+let n = 0; let skipped = 0; let consecutiveErrors = 0; let stopReason = 'all questions done';
+const totalQuestions = questions.length;
 for (const q of questions) {
   if (done.has(key(q))) continue;
   const today = await todayTotal();
-  if (today >= stopAt) { console.log(`stopping: ${Math.round(today)} neurons used today (limit ${stopAt}).`); break; }
+  if (today >= stopAt) { stopReason = `daily AI budget reached (${Math.round(today)} of the ${stopAt} allowed neurons used today, shared with the public site)`; console.log('stopping:', stopReason); break; }
+  if (consecutiveErrors >= 5) { stopReason = 'five service errors in a row'; console.log('stopping:', stopReason); break; }
   const t0 = Date.now(); const before = spent;
   const rec = { city: q.city ?? 'toronto', ruleId: q.ruleId, official: q.official, phrase: q.phrase, truth: q.bin, category: q.category };
   try {
@@ -98,12 +100,18 @@ for (const q of questions) {
     rec.trace = trace;
     rec.asked = asked;
     rec.observation = observation;
-  } catch (e) { rec.system = { status: 'error', error: String(e.message).slice(0, 120), free: !!e.free }; if (e.free) { console.log('free allowance exhausted, stopping'); break; } }
+  } catch (e) { rec.system = { status: 'error', error: String(e.message).slice(0, 120), free: !!e.free }; if (e.free) { stopReason = 'Cloudflare reported the daily allowance as used'; console.log('stopping:', stopReason); break; } }
   try { rec.baseline = { bin: await directAnswer(q.phrase, q.city ?? 'toronto') }; } catch (e) { rec.baseline = { bin: null, error: String(e.message).slice(0, 120) }; }
   rec.neurons = Math.round((spent - before) * 10) / 10; rec.ms = Date.now() - t0;
+  // A service error is not an answer: it is not counted, and the question is tried again on the next run.
+  if (rec.system.status === 'error' || rec.baseline.bin === null && rec.baseline.error) { skipped++; consecutiveErrors++; continue; }
+  consecutiveErrors = 0;
   appendFileSync(resultsFile, JSON.stringify(rec) + '\n');
   n++; if (n % 10 === 0) console.log(n, 'done', Math.round(spent), 'neurons this run');
 }
 const sha = (f) => createHash('sha256').update(readFileSync(path.join(root, f))).digest('hex').slice(0, 16);
 writeFileSync(path.join(out, 'run_info.json'), JSON.stringify({ set, finishedAt: new Date().toISOString(), neuronsThisRun: Math.round(spent), questionFile: `eval/questions_${set}.json`, questionFileSha256: sha(`eval/questions_${set}.json`), codeSha256: Object.fromEntries(['core/prompts.js', 'core/judge.js', 'core/verifier.js', 'core/ruleset.js', 'core/retrieve.js', 'core/models.js'].map((f) => [f, sha(f)])), model: '@cf/google/gemma-4-26b-a4b-it' }, null, 1));
-console.log('run finished,', n, 'questions,', Math.round(spent), 'neurons');
+const doneNow = !existsSync(resultsFile) ? 0 : readFileSync(resultsFile, 'utf8').split(String.fromCharCode(10)).filter(Boolean).length;
+const info = JSON.parse(readFileSync(path.join(out, 'run_info.json'), 'utf8')); info.questionsInSet = JSON.parse(readFileSync(path.join(root, 'eval/questions_' + set + '.json'), 'utf8')).length;
+writeFileSync(path.join(out, 'run_info.json'), JSON.stringify({ ...info, stopReason, questionsInSet: JSON.parse(readFileSync(path.join(root, `eval/questions_${set}.json`), 'utf8')).length, questionsAnsweredInTotal: doneNow, questionsThisRun: n, serviceErrorsSkipped: skipped }, null, 1));
+console.log(`RESULT: ${doneNow} of ${info.questionsInSet ?? totalQuestions} questions answered in total (${n} in this run, ${skipped} service errors skipped). Stopped because: ${stopReason}. ${Math.round(spent)} neurons this run.`);

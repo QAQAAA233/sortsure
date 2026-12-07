@@ -1,0 +1,6 @@
+{
+ "lead": "SortSure showed the right bin for 204 of the 218 items where it showed a bin, and a wrong bin for 14. The same AI answering on its own, with no rules and no check, gave a wrong bin for 74 of the same 253 items.",
+ "rateLine": "SortSure showed a bin for 218 of the 253 items (86%). The same AI on its own gave a bin for every item and was right for 179. For the other 35, all 35 ended by pointing to the City's own page.",
+ "hazard": "Of the 77 hazardous or electronic items (batteries, bulbs, aerosol cans, devices), SortSure sent 3 to a curbside bin (blue, green or garbage) and the model on its own sent 2.",
+ "coverage": "The run covers 253 of the 300 test items. It stopped there because the day's AI budget was used up (the test shares that budget with the public site). The items were run in a fixed shuffled order, so the 253 are a fair sample of every bin. The other 47 are run on later days with the same code; that longer run appears on the results page as its own section, and this one stays as submitted."
+}

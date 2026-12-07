@@ -3,12 +3,15 @@ import { createModel } from '../core/models.js';
 import toronto from '../data/rulesets/toronto.json' with { type: 'json' };
 import taipei from '../data/rulesets/taipei.json' with { type: 'json' };
 import examples from '../data/examples.json' with { type: 'json' };
+import { dailyCap } from './cap.js';
+import { openRuleset } from '../core/ruleset.js';
+import { retrieve } from '../core/retrieve.js';
 export { Budget } from './budget.js';
 
 const rulesets = { toronto, taipei };
-// The account is on a paid Workers plan, so anything above 10,000 neurons a day would be billed. The site and the
-// evaluation runs share ONE counter (this Durable Object) and everything stops at 9,000.
-const DAILY_NEURON_CAP = 9000;
+// The account is on a paid Workers plan, so anything above 10,000 neurons a day is billed. The site and the
+// evaluation runs share ONE counter (this Durable Object). The cap is 9,000 on normal days and 30,000 during the
+// judging weeks (src/cap.js); it is checked here, in the server, on every request.
 const PER_VISITOR_DAILY = 25;        // judgments per visitor per day
 const MAX_BODY = 600_000;            // bytes; photos are shrunk in the browser first
 const NEURONS_FALLBACK = { in: 9091, out: 27273 };
@@ -39,7 +42,7 @@ export default {
 
     if (url.pathname === '/api/status') {
       const b = await (await budget.fetch('https://b/read')).json();
-      return json({ ok: true, cities: Object.keys(rulesets), live: b.neurons < DAILY_NEURON_CAP, neuronsToday: Math.round(b.neurons), cap: DAILY_NEURON_CAP, resetsAtUtc: '00:00', perVisitor: PER_VISITOR_DAILY });
+      return json({ ok: true, cities: Object.keys(rulesets), live: b.neurons < dailyCap(), neuronsToday: Math.round(b.neurons), cap: dailyCap(), resetsAtUtc: '00:00', perVisitor: PER_VISITOR_DAILY });
     }
     if (url.pathname === '/api/cities') return json(Object.keys(rulesets).map(cityInfo));
     if (url.pathname === '/api/examples') return json(examples);
@@ -67,11 +70,11 @@ async function readBody(request) {
 
 async function guard(request, budget, cost = 1) {
   const b = await (await budget.fetch('https://b/read')).json();
-  if (b.neurons >= DAILY_NEURON_CAP) return { blocked: 'day', message: 'Today\'s free AI allowance for this demo is used up. It resets at 00:00 UTC (08:00 Taiwan). The example items below still work.' };
+  if (b.neurons >= dailyCap()) return { blocked: 'day', message: "Today's live demo allowance is full. The saved examples on the Check an item tab are real answers. Live checks start again at 08:00 Taiwan time (00:00 UTC)." };
   const ip = request.headers.get('CF-Connecting-IP') ?? 'unknown';
   for (let i = 0; i < cost; i++) {
     const v = await (await budget.fetch('https://b/visit', { method: 'POST', body: JSON.stringify({ key: await sha(`${ip}|${new Date().toISOString().slice(0, 10)}`), limit: PER_VISITOR_DAILY }) })).json();
-    if (!v.allowed) return { blocked: 'visitor', message: `This demo allows ${PER_VISITOR_DAILY} checks per visitor per day so everyone can try it. The example items still work.` };
+    if (!v.allowed) return { blocked: 'visitor', message: `This demo allows ${PER_VISITOR_DAILY} checks per visitor per day so everyone can try it. The saved examples and the Results page still work.` };
   }
   return {};
 }
@@ -86,6 +89,17 @@ function makeModel(env, budget) {
   return { model, finish };
 }
 
+// When the day's AI allowance is used up, typed items still get something: the closest entries in the City's own list,
+// found by plain word matching in code (no AI, no cost). They are entries to read, not a checked answer.
+function closestEntries(city, text) {
+  const q = String(text ?? '').trim().slice(0, 200);
+  if (!q) return [];
+  const rs = openRuleset(rulesets[city]);
+  return retrieve(rs, [q], 3).filter((c) => c.score >= 0.5).map(({ rule }) => ({
+    ruleId: rule.id, item: rule.item, bin: rs.bins.get(rule.bin), steps: rule.instructions, collection: rule.collection ?? null, source: rs.data.source,
+  }));
+}
+
 async function handleJudge(request, env, budget) {
   const { body, error } = await readBody(request);
   if (error) return json({ status: 'error', error }, 400);
@@ -93,7 +107,7 @@ async function handleJudge(request, env, budget) {
   if (!body.text && !body.imageDataUrl) return json({ status: 'error', error: 'Type or photograph an item.' }, 400);
   if (body.imageDataUrl && !/^data:image\/(jpeg|png|webp);base64,/.test(body.imageDataUrl)) return json({ status: 'error', error: 'Unsupported image.' }, 400);
   const g = await guard(request, budget);
-  if (g.blocked) return json({ status: 'quota', reason: g.blocked, message: g.message }, 429);
+  if (g.blocked) return json({ status: 'quota', reason: g.blocked, message: g.message, closest: g.blocked === 'day' ? closestEntries(body.city, body.text) : [] }, 429);
   const { model, finish } = makeModel(env, budget);
   try {
     // Photos live in memory for this request only.

@@ -51,3 +51,6 @@ table { border-collapse:collapse; width:100%; font-size:.92rem; } th, td { text-
 [hidden] { display: none !important; }
 a { color: var(--accent2); }
 .tabs a { color: #d8f3dc; }
+
+.notice { background:#fff8e1; border:1px solid #f0d58a; border-radius:12px; padding:12px 14px; margin:12px 0; font-size:.95rem; }
+.notice a { font-weight:600; }
