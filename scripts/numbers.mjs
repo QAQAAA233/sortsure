@@ -69,9 +69,9 @@ export function phrases(s) {
 
   const spoken = [
     `We tested ${n} items from Toronto's official list, in everyday wording.`,
-    shown === 0 ? `This run showed no bin.` : w === 0 ? `Every bin SortSure showed was right: ${c} of ${c}.` : `SortSure showed the right bin ${c} times out of ${shown}.`,
+    shown === 0 ? `This run showed no bin.` : w === 0 ? `Every bin SortSure showed was right: ${c} of ${c}.` : `SortSure showed a bin for ${shown} of them, and was right ${c} times.`,
     `The same AI answering alone got ${aw} wrong.`,
-    `SortSure showed a bin for ${shown} of the ${n}. For the rest, it asked a question it could not settle, or sent you to the city's page.`,
+    na > 0 ? `For the other ${na}, SortSure sent you to the city's own page, or asked a question it could not settle.` : '',
     hazN > 0 ? `Of ${hazN} hazardous items, SortSure sent ${hs} to a curbside bin. The AI alone sent ${ha}.` : '',
     partial ? `This is a random sample of ${n} of the ${total} items.` : '',
   ].filter(Boolean).join(' ');

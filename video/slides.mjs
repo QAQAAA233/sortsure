@@ -54,15 +54,15 @@ if (sumPath && existsSync(path.resolve(sumPath))) {
   const headline = ph.shown === 0 ? 'No bin was shown in this run' : ph.w === 0 ? `Every bin it showed was right: ${ph.c} of ${ph.c}` : `Right bin shown ${ph.c} times out of ${ph.shown}`;
   const na = '<td class="n" style="color:#8fb3a2">n/a</td>';
   const rows = sc.stillAsking !== undefined
-    ? `<tr><td>Asked a question it could not settle</td><td class="n">${sc.stillAsking}</td>${na}</tr><tr><td>Pointed to the City's own page</td><td class="n">${sc.referredToCity}</td>${na}</tr>${sc.serviceError ? `<tr><td>Service error</td><td class="n">${sc.serviceError}</td>${na}</tr>` : ''}`
+    ? `${sc.stillAsking ? `<tr><td>Asked a question it could not settle</td><td class="n">${sc.stillAsking}</td>${na}</tr>` : ''}${sc.referredToCity ? `<td>Pointed to the City's own page</td><td class="n">${sc.referredToCity}</td>${na}</tr>` : ''}${sc.serviceError ? `<tr><td>Service error</td><td class="n">${sc.serviceError}</td>${na}</tr>` : ''}`
     : `<tr><td>No answer (pointed to the City's page)</td><td class="n">${sc.noAnswer}</td>${na}</tr>`;
   numbers = page(`<h2>${isDraft ? 'DRAFT, development set, not the frozen test: ' : ''}Measured on ${s.questions}${partial ? ' of ' + s.questionsInSet : ''} items from Toronto's official list</h2><h1>${esc(headline)}</h1>
 <table><tr><th></th><th class="n">SortSure</th><th class="n">Same AI on its own</th></tr>
 <tr><td>Wrong bin shown</td><td class="n ok">${sc.wrongShown}</td><td class="n bad">${alone.wrong + alone.invalid}</td></tr>
 <tr><td>Right bin shown</td><td class="n">${sc.correct}</td><td class="n">${alone.correct}</td></tr>
 ${rows}</table>
-<p class="small">SortSure showed a bin for ${ph.shown} of ${s.questions} items (${ph.rate}%). The same AI answered every item, with no rules and no check.</p>
-<p class="small">Hazardous items (batteries, bulbs, paint, devices): ${s.hazardous.questions} tested; sent to a curbside bin by SortSure ${s.hazardous.sortsureSentToCurbside}, by the same AI on its own ${s.hazardous.aloneSentToCurbside}.${partial ? ` Run stopped at ${s.questions} items: the daily AI cap was reached.` : ''}</p>`);
+<p class="small" style="margin-top:6px">SortSure showed a bin for ${ph.shown} of ${s.questions} items (${ph.rate}%). The same AI answered every item, with no rules and no check.</p>
+<p class="small" style="margin-top:6px">Hazardous items (batteries, bulbs, paint, devices): ${s.hazardous.questions} tested; sent to a curbside bin by SortSure ${s.hazardous.sortsureSentToCurbside}, by the same AI on its own ${s.hazardous.aloneSentToCurbside}.${partial ? ` A random ${s.questions} of the ${s.questionsInSet} items so far.` : ''}</p>`);
 }
 slides.numbers = numbers;
 

@@ -22,7 +22,7 @@
    "file": "clip_toronto.webm",
    "fallback": "clip_fb_toronto.webm"
   },
-  "narration": "This is SortSure, open in a phone browser. I choose Toronto and tell it what I have: a takeaway coffee cup with a white plastic lid. It names the two parts and looks for each one in the city's rules. The cup goes in the garbage. The lid is different. The city's rule says black or compostable plastic goes in the garbage, so SortSure needs one fact: is the lid black? It reads that from the photo, or asks me. This lid is white, so it goes in the blue bin. Under every answer is the city's own wording, with the sentence it relied on highlighted, and a link to the source."
+  "narration": "This is SortSure, open in a phone browser. I choose Toronto and give it a takeaway coffee cup with a white plastic lid. It names the two parts. The cup goes in the garbage. The lid is different: the city's rule says black or compostable plastic goes in the garbage, so it needs one fact, is the lid black? It reads that from the photo, or asks me. This lid is white, so it goes in the blue bin. Under every answer is the sentence from the city's own rule that it relied on, and a link to the source."
  },
  {
   "id": "s3_taipei",
@@ -39,7 +39,7 @@
    "kind": "slide",
    "file": "slide_check.png"
   },
-  "narration": "Before an answer appears, plain code checks it. The rule has to exist. The quote has to match the city's text word for word. The bin has to be the rule's bin, and every condition needs a fact behind it. Here the AI quoted a sentence the rule does not contain, so the check sent it back with the reason. If nothing passes, SortSure points to the city's own page. It never guesses."
+  "narration": "Before an answer appears, plain code checks it. The rule has to exist. The quote has to match the city's text word for word. The bin has to be the rule's bin, and every condition needs a fact behind it. Here the AI quoted a sentence the rule does not contain, so the check sent it back. If nothing passes, SortSure points to the city's own page. It never guesses."
  },
  {
   "id": "s5_numbers",

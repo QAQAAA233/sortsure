@@ -23,121 +23,113 @@ So the right answer depends on where you live.
 This is SortSure, open in a phone browser.
 
 7
-00:00:33,300 --> 00:00:39,563
-I choose Toronto and tell it what I have: a takeaway coffee cup with a white plastic lid.
+00:00:33,300 --> 00:00:38,586
+I choose Toronto and give it a takeaway coffee cup with a white plastic lid.
 
 8
-00:00:39,563 --> 00:00:43,990
-It names the two parts and looks for each one in the city's rules.
+00:00:38,586 --> 00:00:40,943
+It names the two parts.
 
 9
-00:00:43,990 --> 00:00:46,451
+00:00:40,943 --> 00:00:43,404
 The cup goes in the garbage.
 
 10
-00:00:46,451 --> 00:00:48,521
-The lid is different.
+00:00:43,404 --> 00:00:52,011
+The lid is different: the city's rule says black or compostable plastic goes in the garbage, so it needs one fact, is the lid black?
 
 11
-00:00:48,521 --> 00:00:56,516
-The city's rule says black or compostable plastic goes in the garbage, so SortSure needs one fact: is the lid black?
-
-12
-00:00:56,516 --> 00:01:00,018
+00:00:52,011 --> 00:00:55,513
 It reads that from the photo, or asks me.
 
-13
-00:01:00,018 --> 00:01:03,573
+12
+00:00:55,513 --> 00:00:59,068
 This lid is white, so it goes in the blue bin.
 
-14
-00:01:03,573 --> 00:01:10,722
-Under every answer is the city's own wording, with the sentence it relied on highlighted, and a link to the source.
+13
+00:00:59,068 --> 00:01:05,617
+Under every answer is the sentence from the city's own rule that it relied on, and a link to the source.
 
-15
-00:01:11,476 --> 00:01:16,439
+14
+00:01:06,388 --> 00:01:11,351
 Switch to Taipei, and the same kind of question gets Taipei's rule.
 
-16
-00:01:16,389 --> 00:01:24,436
+15
+00:01:11,301 --> 00:01:19,348
 A clean foam takeout box is recycled, and the card shows the collection days: Tuesday, Thursday and Saturday.
 
-17
-00:01:24,436 --> 00:01:29,345
+16
+00:01:19,348 --> 00:01:24,257
 A power bank goes with batteries and lamps, on five days of the week.
 
-18
-00:01:30,100 --> 00:01:33,956
+17
+00:01:25,012 --> 00:01:28,868
 Before an answer appears, plain code checks it.
 
-19
-00:01:33,906 --> 00:01:36,341
+18
+00:01:28,818 --> 00:01:31,253
 The rule has to exist.
 
-20
-00:01:36,341 --> 00:01:40,234
+19
+00:01:31,253 --> 00:01:35,146
 The quote has to match the city's text word for word.
 
-21
-00:01:40,234 --> 00:01:45,638
+20
+00:01:35,146 --> 00:01:40,550
 The bin has to be the rule's bin, and every condition needs a fact behind it.
 
-22
-00:01:45,638 --> 00:01:52,227
-Here the AI quoted a sentence the rule does not contain, so the check sent it back with the reason.
+21
+00:01:40,550 --> 00:01:46,501
+Here the AI quoted a sentence the rule does not contain, so the check sent it back.
 
-23
-00:01:52,227 --> 00:01:56,745
+22
+00:01:46,501 --> 00:01:51,019
 If nothing passes, SortSure points to the city's own page.
 
-24
-00:01:56,745 --> 00:01:58,854
+23
+00:01:51,019 --> 00:01:53,128
 It never guesses.
 
-25
-00:01:59,620 --> 00:02:05,885
+24
+00:01:53,884 --> 00:02:00,149
 We tested 253 items from Toronto's official list, in everyday wording.
 
-26
-00:02:05,835 --> 00:02:10,874
-SortSure showed the right bin 204 times out of 218.
+25
+00:02:00,099 --> 00:02:05,919
+SortSure showed a bin for 218 of them, and was right 204 times.
 
-27
-00:02:10,874 --> 00:02:15,028
+26
+00:02:05,919 --> 00:02:10,073
 The same AI answering alone got 74 wrong.
 
+27
+00:02:10,073 --> 00:02:17,391
+For the other 35, SortSure sent you to the city's own page, or asked a question it could not settle.
+
 28
-00:02:15,028 --> 00:02:19,976
-SortSure showed a bin for 218 of the 253.
-
-29
-00:02:19,976 --> 00:02:25,679
-For the rest, it asked a question it could not settle, or sent you to the city's page.
-
-30
-00:02:25,679 --> 00:02:31,083
+00:02:17,391 --> 00:02:22,794
 Of 77 hazardous items, SortSure sent 3 to a curbside bin.
 
-31
-00:02:31,083 --> 00:02:33,791
+29
+00:02:22,794 --> 00:02:25,503
 The AI alone sent 2.
 
-32
-00:02:33,791 --> 00:02:38,921
+30
+00:02:25,503 --> 00:02:30,633
 This is a random sample of 253 of the 300 items.
 
-33
-00:02:39,676 --> 00:02:44,899
+31
+00:02:31,396 --> 00:02:36,619
 The bin check takes a list of what is in your bin and marks what is in the wrong place.
 
-34
-00:02:45,604 --> 00:02:50,919
+32
+00:02:37,324 --> 00:02:42,639
 It runs in any phone browser, needs no account, and keeps no photos.
 
-35
-00:02:50,869 --> 00:02:55,621
+33
+00:02:42,589 --> 00:02:47,341
 Adding a city takes one import script on that city's open data.
 
-36
-00:02:55,621 --> 00:02:59,384
+34
+00:02:47,341 --> 00:02:51,104
 The code is open, and the links are in the description.
